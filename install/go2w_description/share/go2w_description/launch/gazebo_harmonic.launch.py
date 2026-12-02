@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/src/unitree_go2w_ros2/go2w_description/launch/gazebo_harmonic.launch.py

@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/champ_description/ament_cmake_core/champ_descriptionConfig-version.cmake

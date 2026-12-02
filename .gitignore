@@ -1,0 +1,8 @@
+# colcon build output (generated: run `colcon build` after cloning)
+build/
+install/
+log/
+# Python environment for presentation/ (recreate: python3 -m venv tools/pptx_venv; tools/pptx_venv/bin/pip install python-pptx python-docx)
+tools/pptx_venv/
+__pycache__/
+*.pyc

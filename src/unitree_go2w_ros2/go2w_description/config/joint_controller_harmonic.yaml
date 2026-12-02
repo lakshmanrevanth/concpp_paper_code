@@ -1,0 +1,100 @@
+controller_manager:
+  ros__parameters:
+    use_sim_time: true
+    update_rate: 200 # Hz
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    # Legs (12 joints). The URDF only exposes "effort" command interfaces for these.
+    joint_group_effort_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    # Wheels, mode 1: drive like a differential/skid-steer base (used by Nav2).
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+    # Wheels, mode 2: raw wheel speeds (GUI / walking mode).
+    # Both wheel controllers claim the same joints, so only ONE may be active at a time.
+    joint_group_velocity_controller:
+      type: velocity_controllers/JointGroupVelocityController
+
+joint_group_effort_controller:
+  ros__parameters:
+    use_sim_time: true
+    joints:
+      - FL_hip_joint
+      - FL_thigh_joint
+      - FL_calf_joint
+      - FR_hip_joint
+      - FR_thigh_joint
+      - FR_calf_joint
+      - RL_hip_joint
+      - RL_thigh_joint
+      - RL_calf_joint
+      - RR_hip_joint
+      - RR_thigh_joint
+      - RR_calf_joint
+
+    command_interfaces:
+      - effort
+    state_interfaces:
+      - position
+      - velocity
+
+    allow_nonzero_velocity_at_trajectory_end: true
+    open_loop_control: false
+
+    gains:
+      FL_hip_joint:   {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      FL_thigh_joint: {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      FL_calf_joint:  {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      FR_hip_joint:   {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      FR_thigh_joint: {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      FR_calf_joint:  {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      RL_hip_joint:   {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      RL_thigh_joint: {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      RL_calf_joint:  {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      RR_hip_joint:   {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      RR_thigh_joint: {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+      RR_calf_joint:  {p: 300.0, i: 0.0, d: 6.0, i_clamp: 0.0}
+
+joint_group_velocity_controller:
+  ros__parameters:
+    use_sim_time: true
+    joints:
+      - FL_foot_joint
+      - FR_foot_joint
+      - RL_foot_joint
+      - RR_foot_joint
+
+diff_drive_controller:
+  ros__parameters:
+    use_sim_time: true
+    left_wheel_names: ["FL_foot_joint", "RL_foot_joint"]
+    right_wheel_names: ["FR_foot_joint", "RR_foot_joint"]
+    wheel_separation: 0.384  # wheel contact centres are at y = +-0.192
+    wheel_radius: 0.085
+    publish_rate: 50.0
+    base_frame_id: base
+    odom_frame_id: odom
+    # The EKF (robot_localization) publishes odom -> base, fusing these wheel
+    # velocities with the IMU gyro. Set to true only if you run without the EKF.
+    enable_odom_tf: false
+    cmd_vel_timeout: 0.5
+    position_feedback: true
+    open_loop: false
+    pose_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 0.01]
+    twist_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 0.01]
+    linear.x.has_velocity_limits: true
+    linear.x.has_acceleration_limits: true
+    linear.x.max_velocity: 0.6
+    linear.x.min_velocity: -0.6
+    linear.x.max_acceleration: 1.5
+    linear.x.min_acceleration: -1.5
+    angular.z.has_velocity_limits: true
+    angular.z.has_acceleration_limits: true
+    angular.z.max_velocity: 1.5
+    angular.z.min_velocity: -1.5
+    angular.z.max_acceleration: 3.0
+    angular.z.min_acceleration: -3.0

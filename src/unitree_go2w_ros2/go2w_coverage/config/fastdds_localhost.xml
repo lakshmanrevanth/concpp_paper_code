@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fast DDS profile for many ROS processes on one machine (10 TurtleBots = ~65 participants).
+
+     Problem: when a process joins, every other participant sends it its endpoint lists at
+     once (a Nav2 container alone has hundreds of topics/services). With the default UDP
+     receive buffer (net.core.rmem_default = 208 KB) most of that burst was dropped
+     (~440k drops per minute at start-up): processes saw random, incomplete node sets, and
+     late starters (slam_toolbox + its lifecycle activator) never found each other, so the
+     coordinator watchdog restarted SLAM in a loop.
+
+     Fix: an explicit UDPv4 transport with 4 MB socket buffers (= net.core.rmem_max on this
+     machine; more needs sudo sysctl). The participant-level listenSocketBufferSize is NOT
+     applied to the builtin transports (checked with `ss -uampn`: still rb212992); only a
+     transport descriptor works. Bound to 127.0.0.1 (same scope as
+     ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST, no traffic on Wi-Fi), no shared memory
+     (as FASTDDS_BUILTIN_TRANSPORTS=UDPv4: stale SHM locks froze nodes before). -->
+<dds xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+  <profiles>
+    <transport_descriptors>
+      <transport_descriptor>
+        <transport_id>udp_localhost_4mb</transport_id>
+        <type>UDPv4</type>
+        <sendBufferSize>4194304</sendBufferSize>
+        <receiveBufferSize>4194304</receiveBufferSize>
+        <interfaceWhiteList><address>127.0.0.1</address></interfaceWhiteList>
+      </transport_descriptor>
+    </transport_descriptors>
+    <participant profile_name="many_local_participants" is_default_profile="true">
+      <rtps>
+        <useBuiltinTransports>false</useBuiltinTransports>
+        <userTransports><transport_id>udp_localhost_4mb</transport_id></userTransports>
+        <builtin>
+          <initialPeersList>
+            <locator><udpv4><address>127.0.0.1</address></udpv4></locator>
+          </initialPeersList>
+        </builtin>
+      </rtps>
+    </participant>
+  </profiles>
+</dds>

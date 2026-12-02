@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/champ_msgs/rosidl_generator_c/champ_msgs/msg/imu.h

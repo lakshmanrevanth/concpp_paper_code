@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/champ_msgs/rosidl_typesupport_introspection_c/champ_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h

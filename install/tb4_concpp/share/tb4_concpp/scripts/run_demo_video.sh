@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/tb4_concpp/scripts/run_demo_video.sh

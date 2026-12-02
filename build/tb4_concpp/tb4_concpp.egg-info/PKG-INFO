@@ -1,5 +1,0 @@
-Metadata-Version: 2.1
-Name: tb4-concpp
-Version: 0.1.0
-Summary: 10 TurtleBot 4 robots, ConCPP online multi-robot coverage (Gazebo + SLAM + Nav2)
-License: Apache-2.0

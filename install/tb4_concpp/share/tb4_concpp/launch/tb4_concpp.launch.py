@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/tb4_concpp/launch/tb4_concpp.launch.py

@@ -1,9 +1,0 @@
-source;share/tb4_concpp/hook/pythonpath.ps1
-source;share/tb4_concpp/hook/pythonpath.dsv
-source;share/tb4_concpp/hook/pythonpath.sh
-source;share/tb4_concpp/hook/ament_prefix_path.ps1
-source;share/tb4_concpp/hook/ament_prefix_path.dsv
-source;share/tb4_concpp/hook/ament_prefix_path.sh
-source;../../build/tb4_concpp/share/tb4_concpp/hook/pythonpath_develop.ps1
-source;../../build/tb4_concpp/share/tb4_concpp/hook/pythonpath_develop.dsv
-source;../../build/tb4_concpp/share/tb4_concpp/hook/pythonpath_develop.sh

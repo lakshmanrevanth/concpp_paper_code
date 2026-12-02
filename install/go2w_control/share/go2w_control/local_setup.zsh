@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/go2w_control/ament_cmake_environment_hooks/local_setup.zsh

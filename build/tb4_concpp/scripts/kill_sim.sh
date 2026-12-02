@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/src/tb4_concpp/scripts/kill_sim.sh

@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/go2w_coverage/launch/coverage_demo.launch.py

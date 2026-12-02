@@ -1,1 +1,0 @@
-/home/dell/go2w_ws/build/go2w_description/ament_cmake_core/go2w_descriptionConfig.cmake
