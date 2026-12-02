@@ -1,0 +1,1033 @@
+[
+ {
+  "t": 0.21,
+  "clk": 0,
+  "t_start": 1,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    3,
+    0
+   ],
+   "robot2": [
+    7,
+    0
+   ],
+   "robot3": [
+    11,
+    0
+   ]
+  },
+  "waits": 0,
+  "ms": 2.67
+ },
+ {
+  "t": 0.6,
+  "clk": 1,
+  "t_start": 2,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    4,
+    0
+   ],
+   "robot2": [
+    8,
+    0
+   ],
+   "robot3": [
+    11,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 1.82
+ },
+ {
+  "t": 3.01,
+  "clk": 2,
+  "t_start": 3,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    0
+   ],
+   "robot2": [
+    9,
+    0
+   ],
+   "robot3": [
+    10,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 3.6
+ },
+ {
+  "t": 6.81,
+  "clk": 3,
+  "t_start": 4,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    1
+   ],
+   "robot2": [
+    9,
+    1
+   ],
+   "robot3": [
+    8,
+    1
+   ]
+  },
+  "waits": 1,
+  "ms": 3.25
+ },
+ {
+  "t": 10.6,
+  "clk": 4,
+  "t_start": 5,
+  "la": 1,
+  "participants": [
+   "robot1"
+  ],
+  "active": [
+   "robot1"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    2
+   ]
+  },
+  "waits": 0,
+  "ms": 1.58
+ },
+ {
+  "t": 14.41,
+  "clk": 5,
+  "t_start": 6,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    3
+   ],
+   "robot2": [
+    7,
+    1
+   ],
+   "robot3": [
+    6,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 2.76
+ },
+ {
+  "t": 25.21,
+  "clk": 7,
+  "t_start": 8,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    4
+   ],
+   "robot2": [
+    6,
+    2
+   ],
+   "robot3": [
+    4,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 3.68
+ },
+ {
+  "t": 29.61,
+  "clk": 8,
+  "t_start": 9,
+  "la": 1,
+  "participants": [
+   "robot1"
+  ],
+  "active": [
+   "robot1"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 1.13
+ },
+ {
+  "t": 34.0,
+  "clk": 9,
+  "t_start": 10,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    6
+   ],
+   "robot2": [
+    6,
+    3
+   ],
+   "robot3": [
+    3,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 2.95
+ },
+ {
+  "t": 37.61,
+  "clk": 10,
+  "t_start": 11,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    7
+   ],
+   "robot2": [
+    6,
+    4
+   ],
+   "robot3": [
+    2,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 3.55
+ },
+ {
+  "t": 40.21,
+  "clk": 11,
+  "t_start": 12,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    8
+   ],
+   "robot2": [
+    6,
+    5
+   ],
+   "robot3": [
+    1,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 3.62
+ },
+ {
+  "t": 42.81,
+  "clk": 12,
+  "t_start": 13,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    9
+   ],
+   "robot2": [
+    6,
+    6
+   ],
+   "robot3": [
+    0,
+    1
+   ]
+  },
+  "waits": 0,
+  "ms": 2.99
+ },
+ {
+  "t": 45.41,
+  "clk": 13,
+  "t_start": 14,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    10
+   ],
+   "robot2": [
+    6,
+    7
+   ],
+   "robot3": [
+    0,
+    0
+   ]
+  },
+  "waits": 0,
+  "ms": 3.65
+ },
+ {
+  "t": 48.01,
+  "clk": 14,
+  "t_start": 15,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    5,
+    11
+   ],
+   "robot2": [
+    6,
+    8
+   ],
+   "robot3": [
+    1,
+    0
+   ]
+  },
+  "waits": 0,
+  "ms": 3.16
+ },
+ {
+  "t": 51.81,
+  "clk": 15,
+  "t_start": 16,
+  "la": 1,
+  "participants": [
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot2": [
+    6,
+    9
+   ],
+   "robot3": [
+    4,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 3.82
+ },
+ {
+  "t": 55.61,
+  "clk": 16,
+  "t_start": 17,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    6,
+    11
+   ],
+   "robot2": [
+    6,
+    10
+   ]
+  },
+  "waits": 0,
+  "ms": 3.49
+ },
+ {
+  "t": 58.21,
+  "clk": 17,
+  "t_start": 18,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    7,
+    9
+   ],
+   "robot2": [
+    4,
+    9
+   ]
+  },
+  "waits": 0,
+  "ms": 3.93
+ },
+ {
+  "t": 72.4,
+  "clk": 20,
+  "t_start": 21,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    8,
+    9
+   ],
+   "robot2": [
+    3,
+    9
+   ]
+  },
+  "waits": 0,
+  "ms": 2.67
+ },
+ {
+  "t": 76.21,
+  "clk": 21,
+  "t_start": 22,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    9,
+    9
+   ],
+   "robot2": [
+    2,
+    9
+   ]
+  },
+  "waits": 0,
+  "ms": 4.19
+ },
+ {
+  "t": 78.81,
+  "clk": 22,
+  "t_start": 23,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    10,
+    9
+   ],
+   "robot2": [
+    1,
+    9
+   ]
+  },
+  "waits": 0,
+  "ms": 2.69
+ },
+ {
+  "t": 81.41,
+  "clk": 23,
+  "t_start": 24,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    11,
+    9
+   ],
+   "robot2": [
+    0,
+    9
+   ]
+  },
+  "waits": 0,
+  "ms": 2.7
+ },
+ {
+  "t": 84.01,
+  "clk": 24,
+  "t_start": 25,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    11,
+    8
+   ],
+   "robot2": [
+    0,
+    8
+   ],
+   "robot3": [
+    3,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 3.54
+ },
+ {
+  "t": 87.81,
+  "clk": 25,
+  "t_start": 26,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    10,
+    8
+   ],
+   "robot2": [
+    1,
+    8
+   ],
+   "robot3": [
+    2,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 4.37
+ },
+ {
+  "t": 91.61,
+  "clk": 26,
+  "t_start": 27,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    9,
+    8
+   ],
+   "robot2": [
+    2,
+    8
+   ],
+   "robot3": [
+    1,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 4.14
+ },
+ {
+  "t": 95.61,
+  "clk": 27,
+  "t_start": 28,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    8,
+    8
+   ],
+   "robot2": [
+    3,
+    8
+   ],
+   "robot3": [
+    0,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 4.73
+ },
+ {
+  "t": 98.21,
+  "clk": 28,
+  "t_start": 29,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    7,
+    8
+   ],
+   "robot2": [
+    4,
+    8
+   ],
+   "robot3": [
+    0,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 6.03
+ },
+ {
+  "t": 100.81,
+  "clk": 29,
+  "t_start": 30,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    7,
+    5
+   ],
+   "robot2": [
+    4,
+    5
+   ],
+   "robot3": [
+    1,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 4.09
+ },
+ {
+  "t": 104.61,
+  "clk": 30,
+  "t_start": 31,
+  "la": 1,
+  "participants": [
+   "robot3"
+  ],
+  "active": [
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot3": [
+    2,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 2.16
+ },
+ {
+  "t": 108.41,
+  "clk": 31,
+  "t_start": 32,
+  "la": 1,
+  "participants": [
+   "robot3"
+  ],
+  "active": [
+   "robot3"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot3": [
+    3,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 2.16
+ },
+ {
+  "t": 112.01,
+  "clk": 32,
+  "t_start": 33,
+  "la": 1,
+  "participants": [
+   "robot3"
+  ],
+  "active": [],
+  "inactive": [
+   "robot3"
+  ],
+  "goals": {},
+  "waits": 0,
+  "ms": 1.69
+ },
+ {
+  "t": 114.6,
+  "clk": 33,
+  "t_start": 34,
+  "la": 1,
+  "participants": [
+   "robot3"
+  ],
+  "active": [],
+  "inactive": [
+   "robot3"
+  ],
+  "goals": {},
+  "waits": 0,
+  "ms": 2.01
+ },
+ {
+  "t": 117.21,
+  "clk": 34,
+  "t_start": 35,
+  "la": 1,
+  "participants": [
+   "robot3",
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot3",
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    9,
+    5
+   ],
+   "robot2": [
+    7,
+    4
+   ],
+   "robot3": [
+    8,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 4.11
+ },
+ {
+  "t": 128.21,
+  "clk": 36,
+  "t_start": 37,
+  "la": 1,
+  "participants": [
+   "robot1"
+  ],
+  "active": [
+   "robot1"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    10,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 1.68
+ },
+ {
+  "t": 132.0,
+  "clk": 37,
+  "t_start": 38,
+  "la": 1,
+  "participants": [
+   "robot1"
+  ],
+  "active": [
+   "robot1"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    11,
+    5
+   ]
+  },
+  "waits": 0,
+  "ms": 2.23
+ },
+ {
+  "t": 134.6,
+  "clk": 38,
+  "t_start": 39,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [],
+  "goals": {
+   "robot1": [
+    11,
+    4
+   ],
+   "robot2": [
+    8,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 1.75
+ },
+ {
+  "t": 137.41,
+  "clk": 39,
+  "t_start": 40,
+  "la": 1,
+  "participants": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "active": [
+   "robot1",
+   "robot2"
+  ],
+  "inactive": [
+   "robot3"
+  ],
+  "goals": {
+   "robot1": [
+    10,
+    4
+   ],
+   "robot2": [
+    9,
+    4
+   ]
+  },
+  "waits": 0,
+  "ms": 3.5
+ }
+]

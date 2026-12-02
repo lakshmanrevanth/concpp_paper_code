@@ -1,0 +1,1 @@
+/home/dell/go2w_ws/build/champ_msgs/rosidl_generator_cpp/champ_msgs/msg/detail/contacts__type_support.hpp

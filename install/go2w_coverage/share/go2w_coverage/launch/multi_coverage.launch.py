@@ -1,0 +1,1 @@
+/home/dell/go2w_ws/build/go2w_coverage/launch/multi_coverage.launch.py

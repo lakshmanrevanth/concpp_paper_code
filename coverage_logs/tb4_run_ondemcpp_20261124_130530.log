@@ -1,0 +1,665 @@
+[INFO] [launch]: All log files can be found below /home/dell/.ros/log/2026-11-24-13-05-31-062213-dell-Alienware-18-Area-51-AA18250-39126
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [39148]
+[INFO] [parameter_bridge-2]: process started with pid [39149]
+[parameter_bridge-2] [INFO] [1795505732.704400257] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1795505732.705339529] [ros_gz_bridge]: Creating GZ->ROS Bridge: [robot1/scan (gz.msgs.LaserScan) -> /robot1/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1795505732.706404367] [ros_gz_bridge]: Creating GZ->ROS Bridge: [robot2/scan (gz.msgs.LaserScan) -> /robot2/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1795505732.706530313] [ros_gz_bridge]: Creating GZ->ROS Bridge: [robot3/scan (gz.msgs.LaserScan) -> /robot3/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[INFO] [robot_state_publisher-3]: process started with pid [39179]
+[INFO] [create-4]: process started with pid [39180]
+[INFO] [twist_to_stamped.py-5]: process started with pid [39181]
+[robot_state_publisher-3] [WARN] [1795505734.708131972] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-3] [INFO] [1795505734.708225945] [robot1.robot_state_publisher]: Robot initialized
+[create-4] [INFO] [1795505734.718705136] [ros_gz_sim]: Requesting list of world names.
+[create-4] [INFO] [1795505735.144770704] [ros_gz_sim]: Waiting messages on topic [/robot1/robot_description].
+[create-4] [INFO] [1795505735.226880064] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/link[@name="rplidar_link"]/sensor[@name="rplidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/joint[@name="wheel_drop_left_joint"]/physics/ode/provide_feedback:<urdf-string>:L0]: XML Element[provide_feedback], child of element[ode], not defined in SDF. Copying[provide_feedback] as children of [ode].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/joint[@name="wheel_drop_right_joint"]/physics/ode/provide_feedback:<urdf-string>:L0]: XML Element[provide_feedback], child of element[ode], not defined in SDF. Copying[provide_feedback] as children of [ode].
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[INFO] [create-4]: process has finished cleanly [pid 39180]
+[INFO] [spawner-6]: process started with pid [39231]
+[gazebo-1] [INFO] [1795505735.350127000] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['bumper_joint'] (Entity='197') is skipped.
+[gazebo-1] [INFO] [1795505735.350177821] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_caster_joint'] (Entity='198') is skipped.
+[gazebo-1] [INFO] [1795505735.350181057] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_bottom_weight_block_joint'] (Entity='199') is skipped.
+[gazebo-1] [INFO] [1795505735.350183383] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_top_weight_block_joint'] (Entity='200') is skipped.
+[gazebo-1] [INFO] [1795505735.350185418] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_bottom_weight_block_joint'] (Entity='201') is skipped.
+[gazebo-1] [INFO] [1795505735.350187367] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_top_weight_block_joint'] (Entity='202') is skipped.
+[gazebo-1] [INFO] [1795505735.350189309] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['imu_joint'] (Entity='203') is skipped.
+[gazebo-1] [INFO] [1795505735.350190876] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_left_joint'] (Entity='204') is skipped.
+[gazebo-1] [INFO] [1795505735.350192610] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_right_joint'] (Entity='205') is skipped.
+[gazebo-1] [INFO] [1795505735.350194214] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_left_joint'] (Entity='206') is skipped.
+[gazebo-1] [INFO] [1795505735.350195855] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_right_joint'] (Entity='207') is skipped.
+[gazebo-1] [INFO] [1795505735.350197563] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_left_joint'] (Entity='208') is skipped.
+[gazebo-1] [INFO] [1795505735.350199069] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_right_joint'] (Entity='209') is skipped.
+[gazebo-1] [INFO] [1795505735.350200643] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_side_left_joint'] (Entity='210') is skipped.
+[gazebo-1] [INFO] [1795505735.350202295] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_omni_joint'] (Entity='211') is skipped.
+[gazebo-1] [INFO] [1795505735.350203811] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['mouse_joint'] (Entity='212') is skipped.
+[gazebo-1] [INFO] [1795505735.350205412] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_tower_standoff_joint'] (Entity='213') is skipped.
+[gazebo-1] [INFO] [1795505735.350206992] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_tower_standoff_joint'] (Entity='214') is skipped.
+[gazebo-1] [INFO] [1795505735.350208483] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_camera_bracket_joint'] (Entity='215') is skipped.
+[gazebo-1] [INFO] [1795505735.350209875] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_joint'] (Entity='216') is skipped.
+[gazebo-1] [INFO] [1795505735.350211408] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_imu_joint'] (Entity='217') is skipped.
+[gazebo-1] [INFO] [1795505735.350213214] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_joint'] (Entity='218') is skipped.
+[gazebo-1] [INFO] [1795505735.350214758] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_optical_joint'] (Entity='219') is skipped.
+[gazebo-1] [INFO] [1795505735.350216315] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_joint'] (Entity='220') is skipped.
+[gazebo-1] [INFO] [1795505735.350217876] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_optical_joint'] (Entity='221') is skipped.
+[gazebo-1] [INFO] [1795505735.350219485] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_joint'] (Entity='222') is skipped.
+[gazebo-1] [INFO] [1795505735.350221041] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_optical_joint'] (Entity='223') is skipped.
+[gazebo-1] [INFO] [1795505735.350222573] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['rear_left_tower_standoff_joint'] (Entity='224') is skipped.
+[gazebo-1] [INFO] [1795505735.350224073] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['rear_right_tower_standoff_joint'] (Entity='225') is skipped.
+[gazebo-1] [INFO] [1795505735.350236829] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['rplidar_joint'] (Entity='226') is skipped.
+[gazebo-1] [INFO] [1795505735.350238509] [robot1.gz_ros_control]: [gz_ros2_control] Fixed joint ['tower_sensor_plate_joint'] (Entity='227') is skipped.
+[gazebo-1] [INFO] [1795505735.363431207] [robot1.gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1795505735.368946967] [robot1.controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1795505735.368962127] [robot1.controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1795505735.371825134] [robot1.controller_manager]: Subscribing to '/robot1/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1795505735.371846171] [robot1.gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1795505735.535770476] [robot1.controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1795505735.535838246] [robot1.controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1795505735.539349877] [robot1.gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1795505735.539408616] [robot1.gz_ros_control]: Loading joint: left_wheel_joint
+[gazebo-1] [INFO] [1795505735.539414914] [robot1.gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1795505735.539419654] [robot1.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505735.539422823] [robot1.gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1795505735.539428217] [robot1.gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1795505735.539433021] [robot1.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505735.539595751] [robot1.controller_manager]: Initialize hardware 'left_wheel_controller' 
+[gazebo-1] [WARN] [1795505735.539609714] [robot1.controller_manager.hardware_component.system.left_wheel_controller]: Executor is not available during hardware component initialization for 'left_wheel_controller'. Skipping node creation!
+[gazebo-1] [INFO] [1795505735.539654553] [robot1.controller_manager]: Successful initialization of hardware 'left_wheel_controller'
+[gazebo-1] [INFO] [1795505735.539740145] [robot1.gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1795505735.539755113] [robot1.gz_ros_control]: Loading joint: right_wheel_joint
+[gazebo-1] [INFO] [1795505735.539758009] [robot1.gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1795505735.539760483] [robot1.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505735.539762968] [robot1.gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1795505735.539765869] [robot1.gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1795505735.539768433] [robot1.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505735.539788345] [robot1.controller_manager]: Initialize hardware 'right_wheel_controller' 
+[gazebo-1] [WARN] [1795505735.539791842] [robot1.controller_manager.hardware_component.system.right_wheel_controller]: Executor is not available during hardware component initialization for 'right_wheel_controller'. Skipping node creation!
+[gazebo-1] [INFO] [1795505735.539800097] [robot1.controller_manager]: Successful initialization of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505735.539845055] [robot1.controller_manager]: Activating component 'right_wheel_controller'.
+[gazebo-1] [INFO] [1795505735.539852985] [resource_manager]: 'configure' hardware 'right_wheel_controller' 
+[gazebo-1] [INFO] [1795505735.539856710] [robot1.gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1795505735.539859832] [resource_manager]: Successful 'configure' of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505735.539864813] [resource_manager]: 'activate' hardware 'right_wheel_controller' 
+[gazebo-1] [INFO] [1795505735.539876181] [resource_manager]: Successful 'activate' of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505735.539933881] [robot1.controller_manager]: Activating component 'left_wheel_controller'.
+[gazebo-1] [INFO] [1795505735.539936930] [resource_manager]: 'configure' hardware 'left_wheel_controller' 
+[gazebo-1] [INFO] [1795505735.539938035] [robot1.gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1795505735.539940276] [resource_manager]: Successful 'configure' of hardware 'left_wheel_controller'
+[gazebo-1] [INFO] [1795505735.539941587] [resource_manager]: 'activate' hardware 'left_wheel_controller' 
+[gazebo-1] [INFO] [1795505735.539959558] [resource_manager]: Successful 'activate' of hardware 'left_wheel_controller'
+[gazebo-1] [WARN] [1795505735.539966955] [robot1.controller_manager]: Component 'right_wheel_controller' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [WARN] [1795505735.539969982] [robot1.controller_manager]: Component 'left_wheel_controller' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1795505735.539973286] [robot1.controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[spawner-6] [INFO] [1795505735.541489631] [robot1.spawner_joint_state_broadcaster]: waiting for service /robot1/controller_manager/list_controllers to become available...
+[spawner-6] [INFO] [1795505735.795786009] [robot1.spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_r6m2y3da']" for joint_state_broadcaster
+[gazebo-1] [INFO] [1795505735.877591404] [robot1.controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1795505735.877632311] [robot1.controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [WARN] [1795505735.880845727] [robot1.controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[gazebo-1] [INFO] [1795505735.880864651] [robot1.controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --ros-args --remap ~/odom:=odom --remap /tf:=tf --remap /tf_static:=tf_static --remap /diagnostics:=diagnostics -p use_sim_time:=true --params-file /tmp/launch_params_r6m2y3da --param use_sim_time:=true 
+[spawner-6] [INFO] [1795505735.886268685] [robot1.spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1795505735.886655757] [robot1.controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1795505735.886773815] [robot1.joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1795505735.975198366] [robot1.controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [WARN] [1795505737.436625615] [robot1.gz_ros_control]:  Desired controller update period (0.005 s) is slower than the gazebo simulation period (0.001 s).
+[gazebo-1] [INFO] [1795505737.437308274] [robot1.controller_manager]: Successfully switched controllers!
+[spawner-6] [INFO] [1795505740.173358541] [robot1.spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[INFO] [spawner-6]: process has finished cleanly [pid 39231]
+[INFO] [spawner-7]: process started with pid [39290]
+[spawner-7] [INFO] [1795505740.507216114] [robot1.spawner_diffdrive_controller]: waiting for service /robot1/controller_manager/list_controllers to become available...
+[spawner-7] [INFO] [1795505740.767616240] [robot1.spawner_diffdrive_controller]: Setting controller param "params_file" to "['/home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml', '/tmp/launch_params_us7l0l80']" for diffdrive_controller
+[gazebo-1] [INFO] [1795505740.851408631] [robot1.controller_manager]: Loading controller : 'diffdrive_controller' of type 'diff_drive_controller/DiffDriveController'
+[gazebo-1] [INFO] [1795505740.851437682] [robot1.controller_manager]: Loading controller 'diffdrive_controller'
+[gazebo-1] [WARN] [1795505740.854473322] [robot1.controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[gazebo-1] [INFO] [1795505740.854490959] [robot1.controller_manager]: Controller 'diffdrive_controller' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --ros-args --remap ~/odom:=odom --remap /tf:=tf --remap /tf_static:=tf_static --remap /diagnostics:=diagnostics -p use_sim_time:=true --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --params-file /tmp/launch_params_us7l0l80 --param use_sim_time:=true 
+[spawner-7] [INFO] [1795505740.863336724] [robot1.spawner_diffdrive_controller]: Loaded diffdrive_controller
+[gazebo-1] [INFO] [1795505740.863817244] [robot1.controller_manager]: Configuring controller: 'diffdrive_controller'
+[gazebo-1] [WARN] [1795505740.863902023] [robot1.diffdrive_controller]: [deprecated] has_jerk_limits parameter is deprecated, instead set the respective limits to NAN
+[gazebo-1] [WARN] [1795505740.863916679] [robot1.diffdrive_controller]: [deprecated] has_jerk_limits parameter is deprecated, instead set the respective limits to NAN
+[gazebo-1] [INFO] [1795505740.868599588] [robot1.controller_manager]: Activating controllers: [ diffdrive_controller ]
+[gazebo-1] [INFO] [1795505740.872826745] [robot1.controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1795505740.878603258] [robot1.spawner_diffdrive_controller]: Configured and activated diffdrive_controller
+[INFO] [spawner-7]: process has finished cleanly [pid 39290]
+[INFO] [robot_state_publisher-8]: process started with pid [39314]
+[INFO] [create-9]: process started with pid [39315]
+[INFO] [twist_to_stamped.py-10]: process started with pid [39316]
+[robot_state_publisher-8] [WARN] [1795505742.070987353] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-8] [INFO] [1795505742.071109569] [robot2.robot_state_publisher]: Robot initialized
+[create-9] [INFO] [1795505742.080129468] [ros_gz_sim]: Requesting list of world names.
+[create-9] [INFO] [1795505742.281644408] [ros_gz_sim]: Waiting messages on topic [/robot2/robot_description].
+[create-9] [INFO] [1795505743.187873445] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/link[@name="rplidar_link"]/sensor[@name="rplidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/joint[@name="wheel_drop_left_joint"]/physics/ode/provide_feedback:<urdf-string>:L0]: XML Element[provide_feedback], child of element[ode], not defined in SDF. Copying[provide_feedback] as children of [ode].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/joint[@name="wheel_drop_right_joint"]/physics/ode/provide_feedback:<urdf-string>:L0]: XML Element[provide_feedback], child of element[ode], not defined in SDF. Copying[provide_feedback] as children of [ode].
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [INFO] [1795505743.246518874] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['bumper_joint'] (Entity='301') is skipped.
+[gazebo-1] [INFO] [1795505743.246536140] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_caster_joint'] (Entity='302') is skipped.
+[gazebo-1] [INFO] [1795505743.246538390] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_bottom_weight_block_joint'] (Entity='303') is skipped.
+[gazebo-1] [INFO] [1795505743.246541090] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_top_weight_block_joint'] (Entity='304') is skipped.
+[gazebo-1] [INFO] [1795505743.246542882] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_bottom_weight_block_joint'] (Entity='305') is skipped.
+[gazebo-1] [INFO] [1795505743.246544650] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_top_weight_block_joint'] (Entity='306') is skipped.
+[gazebo-1] [INFO] [1795505743.246546365] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['imu_joint'] (Entity='307') is skipped.
+[gazebo-1] [INFO] [1795505743.246547868] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_left_joint'] (Entity='308') is skipped.
+[gazebo-1] [INFO] [1795505743.246549611] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_right_joint'] (Entity='309') is skipped.
+[gazebo-1] [INFO] [1795505743.246551354] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_left_joint'] (Entity='310') is skipped.
+[gazebo-1] [INFO] [1795505743.246552909] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_right_joint'] (Entity='311') is skipped.
+[gazebo-1] [INFO] [1795505743.246554465] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_left_joint'] (Entity='312') is skipped.
+[gazebo-1] [INFO] [1795505743.246556076] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_right_joint'] (Entity='313') is skipped.
+[gazebo-1] [INFO] [1795505743.246557818] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_side_left_joint'] (Entity='314') is skipped.
+[gazebo-1] [INFO] [1795505743.246559638] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_omni_joint'] (Entity='315') is skipped.
+[gazebo-1] [INFO] [1795505743.246561266] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['mouse_joint'] (Entity='316') is skipped.
+[gazebo-1] [INFO] [1795505743.246564081] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_tower_standoff_joint'] (Entity='317') is skipped.
+[gazebo-1] [INFO] [1795505743.246565763] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_tower_standoff_joint'] (Entity='318') is skipped.
+[gazebo-1] [INFO] [1795505743.246577265] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_camera_bracket_joint'] (Entity='319') is skipped.
+[gazebo-1] [INFO] [1795505743.246578968] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_joint'] (Entity='320') is skipped.
+[gazebo-1] [INFO] [1795505743.246580663] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_imu_joint'] (Entity='321') is skipped.
+[gazebo-1] [INFO] [1795505743.246582121] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_joint'] (Entity='322') is skipped.
+[gazebo-1] [INFO] [1795505743.246583672] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_optical_joint'] (Entity='323') is skipped.
+[gazebo-1] [INFO] [1795505743.246585360] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_joint'] (Entity='324') is skipped.
+[gazebo-1] [INFO] [1795505743.246586896] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_optical_joint'] (Entity='325') is skipped.
+[gazebo-1] [INFO] [1795505743.246588420] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_joint'] (Entity='326') is skipped.
+[gazebo-1] [INFO] [1795505743.246589804] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_optical_joint'] (Entity='327') is skipped.
+[gazebo-1] [INFO] [1795505743.246591307] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['rear_left_tower_standoff_joint'] (Entity='328') is skipped.
+[gazebo-1] [INFO] [1795505743.246592753] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['rear_right_tower_standoff_joint'] (Entity='329') is skipped.
+[gazebo-1] [INFO] [1795505743.246594276] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['rplidar_joint'] (Entity='330') is skipped.
+[gazebo-1] [INFO] [1795505743.246596202] [robot2.gz_ros_control]: [gz_ros2_control] Fixed joint ['tower_sensor_plate_joint'] (Entity='331') is skipped.
+[gazebo-1] [INFO] [1795505743.246965427] [robot2.gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1795505743.251944706] [robot2.controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1795505743.251956844] [robot2.controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1795505743.252799840] [robot2.controller_manager]: Subscribing to '/robot2/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1795505743.252811323] [robot2.gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1795505743.263510213] [robot2.controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1795505743.263561638] [robot2.controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1795505743.264787761] [robot2.gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1795505743.264823169] [robot2.gz_ros_control]: Loading joint: left_wheel_joint
+[gazebo-1] [INFO] [1795505743.264826071] [robot2.gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1795505743.264828017] [robot2.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505743.264829887] [robot2.gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1795505743.264832504] [robot2.gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1795505743.264833804] [robot2.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505743.264859513] [robot2.controller_manager]: Initialize hardware 'left_wheel_controller' 
+[gazebo-1] [WARN] [1795505743.264864160] [robot2.controller_manager.hardware_component.system.left_wheel_controller]: Executor is not available during hardware component initialization for 'left_wheel_controller'. Skipping node creation!
+[gazebo-1] [INFO] [1795505743.264875640] [robot2.controller_manager]: Successful initialization of hardware 'left_wheel_controller'
+[gazebo-1] [INFO] [1795505743.264916761] [robot2.gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1795505743.264929782] [robot2.gz_ros_control]: Loading joint: right_wheel_joint
+[gazebo-1] [INFO] [1795505743.264931819] [robot2.gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1795505743.264933167] [robot2.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505743.264934666] [robot2.gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1795505743.264944416] [robot2.gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1795505743.264945860] [robot2.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505743.264963235] [robot2.controller_manager]: Initialize hardware 'right_wheel_controller' 
+[gazebo-1] [WARN] [1795505743.264965579] [robot2.controller_manager.hardware_component.system.right_wheel_controller]: Executor is not available during hardware component initialization for 'right_wheel_controller'. Skipping node creation!
+[gazebo-1] [INFO] [1795505743.264970952] [robot2.controller_manager]: Successful initialization of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505743.264981879] [robot2.controller_manager]: Activating component 'right_wheel_controller'.
+[gazebo-1] [INFO] [1795505743.264984565] [resource_manager]: 'configure' hardware 'right_wheel_controller' 
+[gazebo-1] [INFO] [1795505743.264986031] [robot2.gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1795505743.264987931] [resource_manager]: Successful 'configure' of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505743.264989314] [resource_manager]: 'activate' hardware 'right_wheel_controller' 
+[gazebo-1] [INFO] [1795505743.264990805] [resource_manager]: Successful 'activate' of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505743.264999010] [robot2.controller_manager]: Activating component 'left_wheel_controller'.
+[gazebo-1] [INFO] [1795505743.265000489] [resource_manager]: 'configure' hardware 'left_wheel_controller' 
+[gazebo-1] [INFO] [1795505743.265001282] [robot2.gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1795505743.265002684] [resource_manager]: Successful 'configure' of hardware 'left_wheel_controller'
+[gazebo-1] [INFO] [1795505743.265003623] [resource_manager]: 'activate' hardware 'left_wheel_controller' 
+[gazebo-1] [INFO] [1795505743.265004685] [resource_manager]: Successful 'activate' of hardware 'left_wheel_controller'
+[gazebo-1] [WARN] [1795505743.265009666] [robot2.controller_manager]: Component 'right_wheel_controller' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [WARN] [1795505743.265011700] [robot2.controller_manager]: Component 'left_wheel_controller' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1795505743.265013846] [robot2.controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[INFO] [create-9]: process has finished cleanly [pid 39315]
+[INFO] [spawner-11]: process started with pid [39386]
+[spawner-11] [INFO] [1795505743.502127319] [robot2.spawner_joint_state_broadcaster]: waiting for service /robot2/controller_manager/list_controllers to become available...
+[spawner-11] [INFO] [1795505743.755941557] [robot2.spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_1ol5jlui']" for joint_state_broadcaster
+[gazebo-1] [INFO] [1795505743.837658750] [robot2.controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1795505743.837684923] [robot2.controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [WARN] [1795505743.838056253] [robot2.controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[gazebo-1] [INFO] [1795505743.838067834] [robot2.controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --ros-args --remap ~/odom:=odom --remap /tf:=tf --remap /tf_static:=tf_static --remap /diagnostics:=diagnostics -p use_sim_time:=true --params-file /tmp/launch_params_1ol5jlui --param use_sim_time:=true 
+[spawner-11] [INFO] [1795505743.843057296] [robot2.spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1795505743.924418924] [robot2.controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1795505743.924465498] [robot2.joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1795505743.926969340] [robot2.controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [WARN] [1795505745.285423269] [robot2.gz_ros_control]:  Desired controller update period (0.005 s) is slower than the gazebo simulation period (0.001 s).
+[gazebo-1] [INFO] [1795505745.286023872] [robot2.controller_manager]: Successfully switched controllers!
+[spawner-11] [INFO] [1795505745.294326695] [robot2.spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[INFO] [spawner-11]: process has finished cleanly [pid 39386]
+[INFO] [spawner-12]: process started with pid [39407]
+[spawner-12] [INFO] [1795505745.634582794] [robot2.spawner_diffdrive_controller]: waiting for service /robot2/controller_manager/list_controllers to become available...
+[spawner-12] [INFO] [1795505746.968688472] [robot2.spawner_diffdrive_controller]: Setting controller param "params_file" to "['/home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml', '/tmp/launch_params_f1_wky6k']" for diffdrive_controller
+[gazebo-1] [INFO] [1795505746.971867344] [robot2.controller_manager]: Loading controller : 'diffdrive_controller' of type 'diff_drive_controller/DiffDriveController'
+[gazebo-1] [INFO] [1795505746.971892397] [robot2.controller_manager]: Loading controller 'diffdrive_controller'
+[gazebo-1] [WARN] [1795505746.972148659] [robot2.controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[gazebo-1] [INFO] [1795505746.972166132] [robot2.controller_manager]: Controller 'diffdrive_controller' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --ros-args --remap ~/odom:=odom --remap /tf:=tf --remap /tf_static:=tf_static --remap /diagnostics:=diagnostics -p use_sim_time:=true --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --params-file /tmp/launch_params_f1_wky6k --param use_sim_time:=true 
+[spawner-12] [INFO] [1795505746.979189630] [robot2.spawner_diffdrive_controller]: Loaded diffdrive_controller
+[gazebo-1] [INFO] [1795505746.979591757] [robot2.controller_manager]: Configuring controller: 'diffdrive_controller'
+[gazebo-1] [WARN] [1795505746.979623829] [robot2.diffdrive_controller]: [deprecated] has_jerk_limits parameter is deprecated, instead set the respective limits to NAN
+[gazebo-1] [WARN] [1795505746.979629159] [robot2.diffdrive_controller]: [deprecated] has_jerk_limits parameter is deprecated, instead set the respective limits to NAN
+[gazebo-1] [INFO] [1795505746.983847265] [robot2.controller_manager]: Activating controllers: [ diffdrive_controller ]
+[gazebo-1] [INFO] [1795505746.988354875] [robot2.controller_manager]: Successfully switched controllers!
+[gazebo-1] [WARN] [1795505746.993313872] [robot2.diffdrive_controller]: Command message contains NaNs. Not updating reference interfaces.
+[spawner-12] [INFO] [1795505746.994013097] [robot2.spawner_diffdrive_controller]: Configured and activated diffdrive_controller
+[INFO] [spawner-12]: process has finished cleanly [pid 39407]
+[INFO] [robot_state_publisher-13]: process started with pid [39426]
+[INFO] [create-14]: process started with pid [39427]
+[INFO] [twist_to_stamped.py-15]: process started with pid [39428]
+[robot_state_publisher-13] [WARN] [1795505748.176612532] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-13] [INFO] [1795505748.176708397] [robot3.robot_state_publisher]: Robot initialized
+[create-14] [INFO] [1795505748.187737049] [ros_gz_sim]: Requesting list of world names.
+[create-14] [INFO] [1795505748.389419572] [ros_gz_sim]: Waiting messages on topic [/robot3/robot_description].
+[create-14] [INFO] [1795505749.389510154] [ros_gz_sim]: Waiting messages on topic [/robot3/robot_description].
+[create-14] [INFO] [1795505749.391208570] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/link[@name="rplidar_link"]/sensor[@name="rplidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/joint[@name="wheel_drop_left_joint"]/physics/ode/provide_feedback:<urdf-string>:L0]: XML Element[provide_feedback], child of element[ode], not defined in SDF. Copying[provide_feedback] as children of [ode].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot4"]/joint[@name="wheel_drop_right_joint"]/physics/ode/provide_feedback:<urdf-string>:L0]: XML Element[provide_feedback], child of element[ode], not defined in SDF. Copying[provide_feedback] as children of [ode].
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:933] [0m[1;33mGazebo does not support Ogre material scripts. See [0m[1;33mhttps://gazebosim.org/api/sim/8/migrationsdf.html#:~:text=Materials [0m[1;33mfor details.[0m[1;33m[0m
+[gazebo-1] [1;33m[Wrn] [SdfEntityCreator.cc:949] [0m[1;33mUsing an internal gazebo.material to parse [0m[1;33mGazebo/DarkGrey[0m[1;33m[0m
+[gazebo-1] [INFO] [1795505749.454860809] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['bumper_joint'] (Entity='405') is skipped.
+[gazebo-1] [INFO] [1795505749.454878348] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_caster_joint'] (Entity='406') is skipped.
+[gazebo-1] [INFO] [1795505749.454880857] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_bottom_weight_block_joint'] (Entity='407') is skipped.
+[gazebo-1] [INFO] [1795505749.454882957] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_top_weight_block_joint'] (Entity='408') is skipped.
+[gazebo-1] [INFO] [1795505749.454884770] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_bottom_weight_block_joint'] (Entity='409') is skipped.
+[gazebo-1] [INFO] [1795505749.454886434] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_top_weight_block_joint'] (Entity='410') is skipped.
+[gazebo-1] [INFO] [1795505749.454888041] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['imu_joint'] (Entity='411') is skipped.
+[gazebo-1] [INFO] [1795505749.454889568] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_left_joint'] (Entity='412') is skipped.
+[gazebo-1] [INFO] [1795505749.454891298] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_right_joint'] (Entity='413') is skipped.
+[gazebo-1] [INFO] [1795505749.454892966] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_left_joint'] (Entity='414') is skipped.
+[gazebo-1] [INFO] [1795505749.454894773] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_right_joint'] (Entity='415') is skipped.
+[gazebo-1] [INFO] [1795505749.454896385] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_left_joint'] (Entity='416') is skipped.
+[gazebo-1] [INFO] [1795505749.454898208] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_right_joint'] (Entity='417') is skipped.
+[gazebo-1] [INFO] [1795505749.454899713] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_intensity_side_left_joint'] (Entity='418') is skipped.
+[gazebo-1] [INFO] [1795505749.454901203] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['ir_omni_joint'] (Entity='419') is skipped.
+[gazebo-1] [INFO] [1795505749.454902858] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['mouse_joint'] (Entity='420') is skipped.
+[gazebo-1] [INFO] [1795505749.454904271] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_left_tower_standoff_joint'] (Entity='421') is skipped.
+[gazebo-1] [INFO] [1795505749.454916716] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['front_right_tower_standoff_joint'] (Entity='422') is skipped.
+[gazebo-1] [INFO] [1795505749.454918738] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_camera_bracket_joint'] (Entity='423') is skipped.
+[gazebo-1] [INFO] [1795505749.454921466] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_joint'] (Entity='424') is skipped.
+[gazebo-1] [INFO] [1795505749.454922921] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_imu_joint'] (Entity='425') is skipped.
+[gazebo-1] [INFO] [1795505749.454924628] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_joint'] (Entity='426') is skipped.
+[gazebo-1] [INFO] [1795505749.454926240] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_optical_joint'] (Entity='427') is skipped.
+[gazebo-1] [INFO] [1795505749.454927828] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_joint'] (Entity='428') is skipped.
+[gazebo-1] [INFO] [1795505749.454929486] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_optical_joint'] (Entity='429') is skipped.
+[gazebo-1] [INFO] [1795505749.454931082] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_joint'] (Entity='430') is skipped.
+[gazebo-1] [INFO] [1795505749.454932660] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_optical_joint'] (Entity='431') is skipped.
+[gazebo-1] [INFO] [1795505749.454934089] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['rear_left_tower_standoff_joint'] (Entity='432') is skipped.
+[gazebo-1] [INFO] [1795505749.454935560] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['rear_right_tower_standoff_joint'] (Entity='433') is skipped.
+[gazebo-1] [INFO] [1795505749.454937069] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['rplidar_joint'] (Entity='434') is skipped.
+[gazebo-1] [INFO] [1795505749.454938633] [robot3.gz_ros_control]: [gz_ros2_control] Fixed joint ['tower_sensor_plate_joint'] (Entity='435') is skipped.
+[gazebo-1] [INFO] [1795505749.455331013] [robot3.gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1795505749.461446992] [robot3.controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1795505749.461458246] [robot3.controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1795505749.462579378] [robot3.controller_manager]: Subscribing to '/robot3/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1795505749.462591682] [robot3.gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1795505749.473399150] [robot3.controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1795505749.473450696] [robot3.controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1795505749.474703841] [robot3.gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1795505749.474741880] [robot3.gz_ros_control]: Loading joint: left_wheel_joint
+[gazebo-1] [INFO] [1795505749.474744654] [robot3.gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1795505749.474746706] [robot3.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505749.474748795] [robot3.gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1795505749.474751600] [robot3.gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1795505749.474753040] [robot3.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505749.474776956] [robot3.controller_manager]: Initialize hardware 'left_wheel_controller' 
+[gazebo-1] [WARN] [1795505749.474781816] [robot3.controller_manager.hardware_component.system.left_wheel_controller]: Executor is not available during hardware component initialization for 'left_wheel_controller'. Skipping node creation!
+[gazebo-1] [INFO] [1795505749.474793561] [robot3.controller_manager]: Successful initialization of hardware 'left_wheel_controller'
+[gazebo-1] [INFO] [1795505749.474835046] [robot3.gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1795505749.474849278] [robot3.gz_ros_control]: Loading joint: right_wheel_joint
+[gazebo-1] [INFO] [1795505749.474851023] [robot3.gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1795505749.474860997] [robot3.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505749.474862625] [robot3.gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1795505749.474864324] [robot3.gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1795505749.474865608] [robot3.gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1795505749.474879402] [robot3.controller_manager]: Initialize hardware 'right_wheel_controller' 
+[gazebo-1] [WARN] [1795505749.474881997] [robot3.controller_manager.hardware_component.system.right_wheel_controller]: Executor is not available during hardware component initialization for 'right_wheel_controller'. Skipping node creation!
+[gazebo-1] [INFO] [1795505749.474887108] [robot3.controller_manager]: Successful initialization of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505749.474897859] [robot3.controller_manager]: Activating component 'right_wheel_controller'.
+[gazebo-1] [INFO] [1795505749.474900579] [resource_manager]: 'configure' hardware 'right_wheel_controller' 
+[gazebo-1] [INFO] [1795505749.474901840] [robot3.gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1795505749.474904000] [resource_manager]: Successful 'configure' of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505749.474905474] [resource_manager]: 'activate' hardware 'right_wheel_controller' 
+[gazebo-1] [INFO] [1795505749.474907125] [resource_manager]: Successful 'activate' of hardware 'right_wheel_controller'
+[gazebo-1] [INFO] [1795505749.474915759] [robot3.controller_manager]: Activating component 'left_wheel_controller'.
+[gazebo-1] [INFO] [1795505749.474917340] [resource_manager]: 'configure' hardware 'left_wheel_controller' 
+[gazebo-1] [INFO] [1795505749.474918129] [robot3.gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1795505749.474919687] [resource_manager]: Successful 'configure' of hardware 'left_wheel_controller'
+[gazebo-1] [INFO] [1795505749.474920666] [resource_manager]: 'activate' hardware 'left_wheel_controller' 
+[gazebo-1] [INFO] [1795505749.474921761] [resource_manager]: Successful 'activate' of hardware 'left_wheel_controller'
+[gazebo-1] [WARN] [1795505749.474926271] [robot3.controller_manager]: Component 'right_wheel_controller' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [WARN] [1795505749.474928544] [robot3.controller_manager]: Component 'left_wheel_controller' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1795505749.474930710] [robot3.controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[INFO] [create-14]: process has finished cleanly [pid 39427]
+[INFO] [spawner-16]: process started with pid [39498]
+[spawner-16] [INFO] [1795505749.706370033] [robot3.spawner_joint_state_broadcaster]: waiting for service /robot3/controller_manager/list_controllers to become available...
+[spawner-16] [INFO] [1795505751.461454916] [robot3.spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_b8kobt5h']" for joint_state_broadcaster
+[gazebo-1] [WARN] [1795505751.494512371] [robot3.gz_ros_control]:  Desired controller update period (0.005 s) is slower than the gazebo simulation period (0.001 s).
+[gazebo-1] [INFO] [1795505751.542825530] [robot3.controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1795505751.542857530] [robot3.controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [WARN] [1795505751.543234190] [robot3.controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[gazebo-1] [INFO] [1795505751.543244734] [robot3.controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --ros-args --remap ~/odom:=odom --remap /tf:=tf --remap /tf_static:=tf_static --remap /diagnostics:=diagnostics -p use_sim_time:=true --params-file /tmp/launch_params_b8kobt5h --param use_sim_time:=true 
+[spawner-16] [INFO] [1795505751.553307545] [robot3.spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1795505751.634629709] [robot3.controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1795505751.634696033] [robot3.joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1795505751.638524470] [robot3.controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [INFO] [1795505751.642642964] [robot3.controller_manager]: Successfully switched controllers!
+[spawner-16] [INFO] [1795505751.648165191] [robot3.spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[INFO] [spawner-16]: process has finished cleanly [pid 39498]
+[INFO] [spawner-17]: process started with pid [39523]
+[spawner-17] [INFO] [1795505751.986300201] [robot3.spawner_diffdrive_controller]: waiting for service /robot3/controller_manager/list_controllers to become available...
+[spawner-17] [INFO] [1795505753.820813693] [robot3.spawner_diffdrive_controller]: Setting controller param "params_file" to "['/home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml', '/tmp/launch_params_x98nrzlt']" for diffdrive_controller
+[gazebo-1] [INFO] [1795505753.824988991] [robot3.controller_manager]: Loading controller : 'diffdrive_controller' of type 'diff_drive_controller/DiffDriveController'
+[gazebo-1] [INFO] [1795505753.825008351] [robot3.controller_manager]: Loading controller 'diffdrive_controller'
+[gazebo-1] [WARN] [1795505753.825237354] [robot3.controller_manager]: The use of remapping arguments to the controller_manager node is deprecated. Please use the '--controller-ros-args' argument of the spawner to pass remapping arguments to the controller node.
+[gazebo-1] [INFO] [1795505753.825248196] [robot3.controller_manager]: Controller 'diffdrive_controller' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --ros-args --remap ~/odom:=odom --remap /tf:=tf --remap /tf_static:=tf_static --remap /diagnostics:=diagnostics -p use_sim_time:=true --params-file /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config/tb4_control.yaml --params-file /tmp/launch_params_x98nrzlt --param use_sim_time:=true 
+[spawner-17] [INFO] [1795505753.833387686] [robot3.spawner_diffdrive_controller]: Loaded diffdrive_controller
+[gazebo-1] [INFO] [1795505753.833934962] [robot3.controller_manager]: Configuring controller: 'diffdrive_controller'
+[gazebo-1] [WARN] [1795505753.833972787] [robot3.diffdrive_controller]: [deprecated] has_jerk_limits parameter is deprecated, instead set the respective limits to NAN
+[gazebo-1] [WARN] [1795505753.833977705] [robot3.diffdrive_controller]: [deprecated] has_jerk_limits parameter is deprecated, instead set the respective limits to NAN
+[gazebo-1] [INFO] [1795505753.838195379] [robot3.controller_manager]: Activating controllers: [ diffdrive_controller ]
+[gazebo-1] [INFO] [1795505753.842481356] [robot3.controller_manager]: Successfully switched controllers!
+[gazebo-1] [WARN] [1795505753.847447123] [robot3.diffdrive_controller]: Command message contains NaNs. Not updating reference interfaces.
+[spawner-17] [INFO] [1795505753.848031727] [robot3.spawner_diffdrive_controller]: Configured and activated diffdrive_controller
+[INFO] [spawner-17]: process has finished cleanly [pid 39523]
+[INFO] [async_slam_toolbox_node-18]: process started with pid [39564]
+[INFO] [lifecycle_activator-19]: process started with pid [39565]
+[INFO] [async_slam_toolbox_node-20]: process started with pid [39566]
+[INFO] [lifecycle_activator-21]: process started with pid [39567]
+[INFO] [async_slam_toolbox_node-22]: process started with pid [39568]
+[INFO] [lifecycle_activator-23]: process started with pid [39569]
+[INFO] [multi_coverage_node-24]: process started with pid [39570]
+[INFO] [component_container_isolated-25]: process started with pid [39571]
+[INFO] [nav2_loader-26]: process started with pid [39572]
+[async_slam_toolbox_node-22] [INFO] [1795505757.150235920] [robot3.slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-20] [INFO] [1795505757.153024241] [robot2.slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-18] [INFO] [1795505757.153044577] [robot1.slam_toolbox]: Node using stack size 40000000
+[multi_coverage_node-24] [INFO] [1795505757.916334342] [multi_coverage]: OnDemCPP coordinator: 3 robots, 12 x 12 cells of 0.6 m, sensing=slam
+[multi_coverage_node-24] [INFO] [1795505757.921619549] [multi_coverage]: waiting for robot1:odom, robot1:map, robot1:nav2, robot2:odom, robot2:map, robot2:nav2, robot3:odom, robot3:map, robot3:nav2
+[async_slam_toolbox_node-20] [INFO] [1795505758.102732307] [robot2.slam_toolbox]: Configuring
+[async_slam_toolbox_node-22] [INFO] [1795505758.104466036] [robot3.slam_toolbox]: Configuring
+[async_slam_toolbox_node-18] [INFO] [1795505758.105072481] [robot1.slam_toolbox]: Configuring
+[async_slam_toolbox_node-20] [INFO] [1795505758.105654219] [robot2.slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-20] [INFO] [1795505758.105786435] [robot2.slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[async_slam_toolbox_node-22] [INFO] [1795505758.107043459] [robot3.slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-22] [INFO] [1795505758.107211400] [robot3.slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[async_slam_toolbox_node-18] [INFO] [1795505758.108204175] [robot1.slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-18] [INFO] [1795505758.108325555] [robot1.slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[async_slam_toolbox_node-20] [INFO] [1795505758.117088926] [robot2.slam_toolbox]: Activating
+[async_slam_toolbox_node-18] [INFO] [1795505758.119467533] [robot1.slam_toolbox]: Activating
+[async_slam_toolbox_node-22] [INFO] [1795505758.120012415] [robot3.slam_toolbox]: Activating
+[lifecycle_activator-21] [INFO] [1795505758.129938754] [lifecycle_activator]: /robot2/slam_toolbox is active
+[lifecycle_activator-23] [INFO] [1795505758.130139716] [lifecycle_activator]: /robot3/slam_toolbox is active
+[lifecycle_activator-19] [INFO] [1795505758.131543892] [lifecycle_activator]: /robot1/slam_toolbox is active
+[nav2_loader-26] [INFO] [1795505758.324485799] [robot1.nav2_loader]: all Nav2 servers loaded
+[component_container_isolated-25] [WARN] [1795505758.509863477] [robot1.docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[nav2_loader-26] [INFO] [1795505762.328433286] [robot1.nav2_loader]: Nav2 is active
+[INFO] [nav2_loader-26]: process has finished cleanly [pid 39572]
+[multi_coverage_node-24] [INFO] [1795505762.981024380] [multi_coverage]: waiting for robot2:nav2, robot3:nav2
+[INFO] [component_container_isolated-27]: process started with pid [39761]
+[INFO] [nav2_loader-28]: process started with pid [39762]
+[nav2_loader-28] [INFO] [1795505763.764462249] [robot2.nav2_loader]: all Nav2 servers loaded
+[component_container_isolated-27] [WARN] [1795505763.987215224] [robot2.docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[nav2_loader-28] [INFO] [1795505767.768364230] [robot2.nav2_loader]: Nav2 is active
+[INFO] [nav2_loader-28]: process has finished cleanly [pid 39762]
+[multi_coverage_node-24] [INFO] [1795505767.981182499] [multi_coverage]: waiting for robot3:nav2
+[INFO] [component_container_isolated-29]: process started with pid [39842]
+[INFO] [nav2_loader-30]: process started with pid [39843]
+[nav2_loader-30] [INFO] [1795505770.036105462] [robot3.nav2_loader]: all Nav2 servers loaded
+[component_container_isolated-29] [WARN] [1795505770.282269749] [robot3.docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[async_slam_toolbox_node-18] [INFO] [1795505771.566416224] [robot1.slam_toolbox]: Message Filter dropping message: frame 'rplidar_link' at time 28.200 for reason 'discarding message because the queue is full'
+[multi_coverage_node-24] [INFO] [1795505772.983422955] [multi_coverage]: waiting for robot3:nav2
+[multi_coverage_node-24] [INFO] [1795505774.982547149] [multi_coverage]: robot1: start pose corrected by 0.00 m, 0.0 deg
+[multi_coverage_node-24] [INFO] [1795505774.982723347] [multi_coverage]: robot2: start pose corrected by 0.00 m, 0.0 deg
+[multi_coverage_node-24] [INFO] [1795505774.982871251] [multi_coverage]: robot3: start pose corrected by 0.00 m, 0.0 deg
+[multi_coverage_node-24] [INFO] [1795505774.985043268] [multi_coverage]: all robots ready, starting coverage from cells [(2, 0), (6, 0), (10, 0)]
+[multi_coverage_node-24] [INFO] [1795505775.185598042] [multi_coverage]: planner call 1: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (1, 0), 'robot2': (5, 0), 'robot3': (9, 0)}, horizon 1 steps, waits 0, 0.4 ms
+[component_container_isolated-25] [WARN] [1795505775.206639746] [robot1.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[component_container_isolated-25] [WARN] [1795505775.206672544] [robot1.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[component_container_isolated-27] [WARN] [1795505775.206642118] [robot2.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[component_container_isolated-27] [WARN] [1795505775.206672496] [robot2.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[component_container_isolated-29] [WARN] [1795505775.206734403] [robot3.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[component_container_isolated-29] [WARN] [1795505775.206764532] [robot3.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[nav2_loader-30] [INFO] [1795505776.152736545] [robot3.nav2_loader]: Nav2 is active
+[INFO] [nav2_loader-30]: process has finished cleanly [pid 39843]
+[multi_coverage_node-24] [INFO] [1795505780.384428146] [multi_coverage]: planner call 2: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (0, 0), 'robot2': (4, 0), 'robot3': (8, 0)}, horizon 1 steps, waits 0, 0.7 ms
+[multi_coverage_node-24] [INFO] [1795505782.983726276] [multi_coverage]: planner call 3: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (0, 1), 'robot2': (3, 0), 'robot3': (7, 0)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505786.783882742] [multi_coverage]: planner call 4: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (1, 1), 'robot2': (3, 1), 'robot3': (7, 1)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505790.584393554] [multi_coverage]: planner call 5: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (2, 1), 'robot2': (4, 1), 'robot3': (6, 1)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505796.583698579] [multi_coverage]: planner call 6: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (5, 1), 'robot2': (5, 2), 'robot3': (6, 2)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505800.187815151] [multi_coverage]: planner call 7: requesters ['robot3'] -> goals {'robot3': (6, 3)}, horizon 1 steps, waits 0, 0.4 ms
+[multi_coverage_node-24] [INFO] [1795505803.984342544] [multi_coverage]: planner call 8: requesters ['robot2', 'robot3'] -> goals {'robot2': (5, 3), 'robot3': (6, 4)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505806.584585042] [multi_coverage]: planner call 9: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (8, 1), 'robot2': (5, 4), 'robot3': (6, 5)}, horizon 1 steps, waits 0, 0.9 ms
+[multi_coverage_node-24] [INFO] [1795505809.187024024] [multi_coverage]: planner call 10: requesters ['robot2', 'robot3'] -> goals {'robot2': (4, 4), 'robot3': (5, 5)}, horizon 1 steps, waits 0, 0.7 ms
+[multi_coverage_node-24] [INFO] [1795505813.187077308] [multi_coverage]: planner call 11: requesters ['robot2', 'robot3'] -> goals {'robot2': (3, 4), 'robot3': (4, 5)}, horizon 1 steps, waits 0, 0.7 ms
+[multi_coverage_node-24] [INFO] [1795505815.784622954] [multi_coverage]: planner call 12: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (9, 1), 'robot2': (2, 4), 'robot3': (3, 5)}, horizon 1 steps, waits 0, 0.9 ms
+[multi_coverage_node-24] [INFO] [1795505818.384543607] [multi_coverage]: planner call 13: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (10, 1), 'robot2': (1, 4), 'robot3': (2, 5)}, horizon 1 steps, waits 0, 0.9 ms
+[multi_coverage_node-24] [INFO] [1795505820.984587051] [multi_coverage]: planner call 14: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (11, 1), 'robot2': (0, 4), 'robot3': (1, 5)}, horizon 1 steps, waits 0, 1.0 ms
+[multi_coverage_node-24] [INFO] [1795505823.584606344] [multi_coverage]: planner call 15: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (11, 0), 'robot2': (0, 5), 'robot3': (5, 6)}, horizon 1 steps, waits 0, 1.0 ms
+[multi_coverage_node-24] [INFO] [1795505828.384737483] [multi_coverage]: planner call 16: requesters ['robot1', 'robot2'] -> goals {'robot1': (7, 4)}, horizon 4 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505844.587850094] [multi_coverage]: planner call 17: requesters ['robot2', 'robot3'] -> goals {'robot2': (5, 7), 'robot3': (6, 6)}, horizon 1 steps, waits 0, 0.7 ms
+[multi_coverage_node-24] [INFO] [1795505849.188907125] [multi_coverage]: planner call 18: requesters ['robot3'] -> goals {'robot3': (6, 7)}, horizon 1 steps, waits 0, 0.3 ms
+[multi_coverage_node-24] [INFO] [1795505852.787558457] [multi_coverage]: planner call 19: requesters ['robot3'] -> goals {'robot3': (6, 8)}, horizon 1 steps, waits 0, 0.4 ms
+[multi_coverage_node-24] [INFO] [1795505856.587583941] [multi_coverage]: planner call 20: requesters ['robot3'] -> goals {'robot3': (5, 8)}, horizon 1 steps, waits 0, 0.5 ms
+[multi_coverage_node-24] [INFO] [1795505860.387583249] [multi_coverage]: planner call 21: requesters ['robot3'] -> goals {'robot3': (4, 8)}, horizon 1 steps, waits 0, 0.5 ms
+[multi_coverage_node-24] [INFO] [1795505862.987478031] [multi_coverage]: planner call 22: requesters ['robot3'] -> goals {'robot3': (3, 8)}, horizon 1 steps, waits 0, 0.5 ms
+[multi_coverage_node-24] [INFO] [1795505866.787832469] [multi_coverage]: planner call 23: requesters ['robot1', 'robot3'] -> goals {'robot1': (7, 5), 'robot3': (2, 8)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505869.388134792] [multi_coverage]: planner call 24: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (8, 5), 'robot2': (5, 9), 'robot3': (1, 8)}, horizon 1 steps, waits 0, 1.1 ms
+[multi_coverage_node-24] [INFO] [1795505873.388126075] [multi_coverage]: planner call 25: requesters ['robot1', 'robot3'] -> goals {'robot1': (8, 4), 'robot3': (0, 8)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505877.787411101] [multi_coverage]: planner call 26: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (9, 4), 'robot2': (4, 9), 'robot3': (0, 9)}, horizon 1 steps, waits 0, 0.9 ms
+[multi_coverage_node-24] [INFO] [1795505881.587417091] [multi_coverage]: planner call 27: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (9, 5), 'robot2': (3, 9), 'robot3': (1, 9)}, horizon 1 steps, waits 0, 0.9 ms
+[multi_coverage_node-24] [INFO] [1795505885.588414490] [multi_coverage]: planner call 28: requesters ['robot1', 'robot2', 'robot3'] -> goals {'robot1': (10, 5), 'robot2': (5, 10), 'robot3': (2, 9)}, horizon 1 steps, waits 0, 1.1 ms
+[multi_coverage_node-24] [INFO] [1795505890.591063375] [multi_coverage]: planner call 29: requesters ['robot1', 'robot3'] -> goals {'robot1': (10, 4), 'robot3': (6, 9)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505894.391470150] [multi_coverage]: planner call 30: requesters ['robot1'] -> goals {'robot1': (11, 4)}, horizon 1 steps, waits 0, 0.5 ms
+[multi_coverage_node-24] [INFO] [1795505898.193138117] [multi_coverage]: planner call 31: requesters ['robot1', 'robot2'] -> goals {'robot1': (11, 5), 'robot2': (5, 11)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505903.194464011] [multi_coverage]: planner call 32: requesters ['robot1', 'robot2'] -> goals {'robot1': (7, 8), 'robot2': (6, 11)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505907.392020416] [multi_coverage]: planner call 33: requesters ['robot2', 'robot3'] -> goals {'robot2': (6, 10), 'robot3': (7, 9)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505911.194713396] [multi_coverage]: planner call 34: requesters ['robot2', 'robot3'] -> goals {'robot2': (8, 9), 'robot3': (8, 8)}, horizon 2 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505913.990790523] [multi_coverage]: planner call 35: requesters ['robot3'] -> goals {'robot3': (9, 8)}, horizon 1 steps, waits 0, 0.4 ms
+[multi_coverage_node-24] [INFO] [1795505919.994534911] [multi_coverage]: planner call 36: requesters ['robot2', 'robot3'] -> goals {'robot2': (9, 9), 'robot3': (10, 8)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505923.593803245] [multi_coverage]: planner call 37: requesters ['robot2', 'robot3'] -> goals {'robot2': (10, 9), 'robot3': (11, 8)}, horizon 1 steps, waits 0, 0.6 ms
+[multi_coverage_node-24] [INFO] [1795505926.394421191] [multi_coverage]: planner call 38: requesters ['robot2', 'robot3'] -> goals {'robot2': (11, 9)}, horizon 1 steps, waits 0, 0.8 ms
+[multi_coverage_node-24] [INFO] [1795505932.794600398] [multi_coverage]: coverage complete, parking the robots on their cell centres
+[multi_coverage_node-24] [INFO] [1795505934.593448289] [multi_coverage]: COVERAGE COMPLETE: 84/84 cells (100.0%), 157.8 s sim time, 43 cell steps, 38 planner calls (23.7 ms total), moves per robot [43, 38, 41], collisions in plan: 0; robots physically drove over 82 cells (97.6%)
+[multi_coverage_node-24] [INFO] [1795505934.598565184] [multi_coverage]: report saved to /home/dell/go2w_ws/coverage_logs/tb4_ondemcpp_20261124_130854_3robots
+[async_slam_toolbox_node-22] [INFO] [1795505937.756936802] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-13] [INFO] [1795505937.756945537] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-3] [INFO] [1795505937.756952508] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1795505937.756955614] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-18] [INFO] [1795505937.756952011] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-20] [INFO] [1795505937.756956844] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-8] [INFO] [1795505937.757294333] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[multi_coverage_node-24] Traceback (most recent call last):
+[multi_coverage_node-24]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/multi_coverage_node", line 33, in <module>
+[multi_coverage_node-24]     sys.exit(load_entry_point('go2w-coverage==0.1.0', 'console_scripts', 'multi_coverage_node')())
+[multi_coverage_node-24]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[multi_coverage_node-24]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/multi_coverage_node.py", line 1049, in main
+[multi_coverage_node-24]     rclpy.spin(node)
+[multi_coverage_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[multi_coverage_node-24]     executor.spin_once()
+[multi_coverage_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[multi_coverage_node-24]     self._spin_once_impl(timeout_sec)
+[multi_coverage_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[multi_coverage_node-24]     handler, entity, node = self.wait_for_ready_callbacks(
+[multi_coverage_node-24]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[multi_coverage_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[multi_coverage_node-24]     return next(self._cb_iter)
+[multi_coverage_node-24]            ^^^^^^^^^^^^^^^^^^^
+[multi_coverage_node-24]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 765, in _wait_for_ready_callbacks
+[multi_coverage_node-24]     wait_set = _rclpy.WaitSet(
+[multi_coverage_node-24]                ^^^^^^^^^^^^^^^
+[multi_coverage_node-24] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[twist_to_stamped.py-15] Traceback (most recent call last):
+[twist_to_stamped.py-15]   File "/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py", line 57, in <module>
+[twist_to_stamped.py-15]     main()
+[twist_to_stamped.py-15]   File "/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py", line 48, in main
+[twist_to_stamped.py-15]     rclpy.spin(node)
+[twist_to_stamped.py-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[twist_to_stamped.py-15]     executor.spin_once()
+[twist_to_stamped.py-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[twist_to_stamped.py-15]     self._spin_once_impl(timeout_sec)
+[twist_to_stamped.py-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[twist_to_stamped.py-15]     handler, entity, node = self.wait_for_ready_callbacks(
+[twist_to_stamped.py-15]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[twist_to_stamped.py-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[twist_to_stamped.py-15]     return next(self._cb_iter)
+[twist_to_stamped.py-15]            ^^^^^^^^^^^^^^^^^^^
+[twist_to_stamped.py-15]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 765, in _wait_for_ready_callbacks
+[twist_to_stamped.py-15]     wait_set = _rclpy.WaitSet(
+[twist_to_stamped.py-15]                ^^^^^^^^^^^^^^^
+[twist_to_stamped.py-15] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[twist_to_stamped.py-5] Traceback (most recent call last):
+[twist_to_stamped.py-5]   File "/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py", line 57, in <module>
+[twist_to_stamped.py-5]     main()
+[twist_to_stamped.py-5]   File "/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py", line 48, in main
+[twist_to_stamped.py-5]     rclpy.spin(node)
+[twist_to_stamped.py-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[twist_to_stamped.py-5]     executor.spin_once()
+[twist_to_stamped.py-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[twist_to_stamped.py-5]     self._spin_once_impl(timeout_sec)
+[twist_to_stamped.py-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[twist_to_stamped.py-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[twist_to_stamped.py-5]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[twist_to_stamped.py-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[twist_to_stamped.py-5]     return next(self._cb_iter)
+[twist_to_stamped.py-5]            ^^^^^^^^^^^^^^^^^^^
+[twist_to_stamped.py-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[twist_to_stamped.py-5]     raise ExternalShutdownException()
+[twist_to_stamped.py-5] rclpy.executors.ExternalShutdownException
+[INFO] [robot_state_publisher-8]: process has finished cleanly [pid 39314]
+[INFO] [robot_state_publisher-3]: process has finished cleanly [pid 39179]
+[INFO] [robot_state_publisher-13]: process has finished cleanly [pid 39426]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 39149]
+[INFO] [async_slam_toolbox_node-18]: process has finished cleanly [pid 39564]
+[INFO] [async_slam_toolbox_node-20]: process has finished cleanly [pid 39566]
+[INFO] [async_slam_toolbox_node-22]: process has finished cleanly [pid 39568]
+[INFO] [twist_to_stamped.py-10]: process has finished cleanly [pid 39316]
+[component_container_isolated-27] [ERROR] [1795505937.913358870] [robot2.lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER controller_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[component_container_isolated-29] [ERROR] [1795505937.940798764] [robot3.lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER controller_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[ERROR] [twist_to_stamped.py-15]: process has died [pid 39428, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py --ros-args -r __ns:=/robot3 --params-file /tmp/launch_params_i0_dljh7'].
+[ERROR] [twist_to_stamped.py-5]: process has died [pid 39181, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py --ros-args -r __ns:=/robot1 --params-file /tmp/launch_params_ft12j0ox'].
+[ERROR] [multi_coverage_node-24]: process has died [pid 39570, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/multi_coverage_node --ros-args --params-file /tmp/launch_params_cnb2klc1'].
+[gazebo-1] [INFO] [1795505937.999085530] [robot1.controller_manager.pal_statistics]: Async messages lost 0
+[gazebo-1] [INFO] [1795505937.999115623] [robot1.controller_manager.pal_statistics]: publish_async_failures_ 7985
+[gazebo-1] [INFO] [1795505938.000896705] [robot1.controller_manager.pal_statistics]: Async messages lost 0
+[gazebo-1] [INFO] [1795505938.000903282] [robot1.controller_manager.pal_statistics]: publish_async_failures_ 97
+[component_container_isolated-25] [ERROR] [1795505938.003208179] [robot1.lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER controller_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [gazebo-1]: process has finished cleanly [pid 39148]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[INFO] [component_container_isolated-29]: sending signal 'SIGINT' to process[component_container_isolated-29]
+[ERROR] [component_container_isolated-29]: process has died [pid 39842, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args --log-level warn --ros-args -r __node:=nav2_container -r __ns:=/robot3 --params-file /tmp/tb4_multi_pd47qpmf/nav2_robot3_rooted.yaml --params-file /tmp/launch_params_m9_rwabr -r /tf:=/robot3/tf -r /tf_static:=/robot3/tf_static'].
+[ERROR] [component_container_isolated-27]: process has died [pid 39761, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args --log-level warn --ros-args -r __node:=nav2_container -r __ns:=/robot2 --params-file /tmp/tb4_multi_pd47qpmf/nav2_robot2_rooted.yaml --params-file /tmp/launch_params_azqf8qk3 -r /tf:=/robot2/tf -r /tf_static:=/robot2/tf_static'].
+[ERROR] [lifecycle_activator-21]: process has died [pid 39567, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/lifecycle_activator /robot2/slam_toolbox --keep --ros-args'].
+[ERROR] [lifecycle_activator-19]: process has died [pid 39565, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/lifecycle_activator /robot1/slam_toolbox --keep --ros-args'].
+[ERROR] [lifecycle_activator-23]: process has died [pid 39569, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/lifecycle_activator /robot3/slam_toolbox --keep --ros-args'].
+[ERROR] [component_container_isolated-25]: process has died [pid 39571, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args --log-level warn --ros-args -r __node:=nav2_container -r __ns:=/robot1 --params-file /tmp/tb4_multi_pd47qpmf/nav2_robot1_rooted.yaml --params-file /tmp/launch_params_scfj08mq -r /tf:=/robot1/tf -r /tf_static:=/robot1/tf_static'].
+[lifecycle_activator-21] Traceback (most recent call last):
+[lifecycle_activator-21]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py", line 76, in main
+[lifecycle_activator-21]     get = node.create_client(GetState, f'{n}/get_state')
+[lifecycle_activator-21]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lifecycle_activator-21]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1687, in create_client
+[lifecycle_activator-21]     client_impl = _rclpy.Client(
+[lifecycle_activator-21]                   ^^^^^^^^^^^^^^
+[lifecycle_activator-21] rclpy._rclpy_pybind11.RCLError: failed to create client: rcl node's context is invalid, at ./src/rcl/node.c:404
+[lifecycle_activator-21] 
+[lifecycle_activator-21] During handling of the above exception, another exception occurred:
+[lifecycle_activator-21] 
+[lifecycle_activator-21] Traceback (most recent call last):
+[lifecycle_activator-21]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/lifecycle_activator", line 33, in <module>
+[lifecycle_activator-21]     sys.exit(load_entry_point('go2w-coverage==0.1.0', 'console_scripts', 'lifecycle_activator')())
+[lifecycle_activator-21]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lifecycle_activator-21]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py", line 88, in main
+[lifecycle_activator-21]     rclpy.shutdown()
+[lifecycle_activator-21]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[lifecycle_activator-21]     _shutdown(context=context)
+[lifecycle_activator-21]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[lifecycle_activator-21]     context.shutdown()
+[lifecycle_activator-21]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[lifecycle_activator-21]     self.__context.shutdown()
+[lifecycle_activator-21] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[lifecycle_activator-19] Traceback (most recent call last):
+[lifecycle_activator-19]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py", line 76, in main
+[lifecycle_activator-19]     get = node.create_client(GetState, f'{n}/get_state')
+[lifecycle_activator-19]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lifecycle_activator-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1687, in create_client
+[lifecycle_activator-19]     client_impl = _rclpy.Client(
+[lifecycle_activator-19]                   ^^^^^^^^^^^^^^
+[lifecycle_activator-19] rclpy._rclpy_pybind11.RCLError: failed to create client: rcl node's context is invalid, at ./src/rcl/node.c:404
+[lifecycle_activator-19] 
+[lifecycle_activator-19] During handling of the above exception, another exception occurred:
+[lifecycle_activator-19] 
+[lifecycle_activator-19] Traceback (most recent call last):
+[lifecycle_activator-19]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/lifecycle_activator", line 33, in <module>
+[lifecycle_activator-19]     sys.exit(load_entry_point('go2w-coverage==0.1.0', 'console_scripts', 'lifecycle_activator')())
+[lifecycle_activator-19]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lifecycle_activator-19]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py", line 88, in main
+[lifecycle_activator-19]     rclpy.shutdown()
+[lifecycle_activator-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[lifecycle_activator-19]     _shutdown(context=context)
+[lifecycle_activator-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[lifecycle_activator-19]     context.shutdown()
+[lifecycle_activator-19]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[lifecycle_activator-19]     self.__context.shutdown()
+[lifecycle_activator-19] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[lifecycle_activator-23] Traceback (most recent call last):
+[lifecycle_activator-23]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py", line 76, in main
+[lifecycle_activator-23]     get = node.create_client(GetState, f'{n}/get_state')
+[lifecycle_activator-23]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lifecycle_activator-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1687, in create_client
+[lifecycle_activator-23]     client_impl = _rclpy.Client(
+[lifecycle_activator-23]                   ^^^^^^^^^^^^^^
+[lifecycle_activator-23] rclpy._rclpy_pybind11.RCLError: failed to create client: rcl node's context is invalid, at ./src/rcl/node.c:404
+[lifecycle_activator-23] 
+[lifecycle_activator-23] During handling of the above exception, another exception occurred:
+[lifecycle_activator-23] 
+[lifecycle_activator-23] Traceback (most recent call last):
+[lifecycle_activator-23]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/lifecycle_activator", line 33, in <module>
+[lifecycle_activator-23]     sys.exit(load_entry_point('go2w-coverage==0.1.0', 'console_scripts', 'lifecycle_activator')())
+[lifecycle_activator-23]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lifecycle_activator-23]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py", line 88, in main
+[lifecycle_activator-23]     rclpy.shutdown()
+[lifecycle_activator-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[lifecycle_activator-23]     _shutdown(context=context)
+[lifecycle_activator-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[lifecycle_activator-23]     context.shutdown()
+[lifecycle_activator-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[lifecycle_activator-23]     self.__context.shutdown()
+[lifecycle_activator-23] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[component_container_isolated-25] [WARN] [1795505938.801557426] [rcl_lifecycle]: No transition matching 4 found for current state deactivating
+[component_container_isolated-25] [WARN] [1795505938.801573640] [rcl_lifecycle]: No transition matching 4 found for current state deactivating
+[component_container_isolated-25] [ERROR] [1795505938.801579723] [robot1.planner_server]: Unable to start transition 4 from current state deactivating: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-25] [ERROR] [1795505938.802017322] [robot1.lifecycle_manager_navigation]: Failed to change state for node: planner_server
+[component_container_isolated-25] [WARN] [1795505938.802267656] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-25] [WARN] [1795505938.802283461] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-25] [ERROR] [1795505938.802287462] [robot1.smoother_server]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-25] [ERROR] [1795505938.802706127] [robot1.lifecycle_manager_navigation]: Failed to change state for node: smoother_server
+[component_container_isolated-25] [WARN] [1795505938.804619518] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-25] [WARN] [1795505938.804626247] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-25] [ERROR] [1795505938.804627995] [robot1.controller_server]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-25] [ERROR] [1795505938.804894912] [robot1.lifecycle_manager_navigation]: Failed to change state for node: controller_server
+[component_container_isolated-25] [WARN] [1795505938.921326961] [rcl_lifecycle]: No transition matching 2 found for current state deactivating
+[component_container_isolated-25] [WARN] [1795505938.921338571] [rcl_lifecycle]: No transition matching 2 found for current state deactivating
+[component_container_isolated-25] [ERROR] [1795505938.921340925] [robot1.planner_server]: Unable to start transition 2 from current state deactivating: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-25] [ERROR] [1795505938.921534534] [robot1.lifecycle_manager_navigation]: Failed to change state for node: planner_server
+[component_container_isolated-25] [WARN] [1795505938.921710728] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-25] [WARN] [1795505938.921726469] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-25] [ERROR] [1795505938.921730689] [robot1.smoother_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-25] [WARN] [1795505938.922055275] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-25] [WARN] [1795505938.922062356] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-25] [ERROR] [1795505938.922064110] [robot1.controller_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355

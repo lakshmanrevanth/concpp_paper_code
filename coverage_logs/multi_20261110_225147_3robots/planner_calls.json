@@ -1,0 +1,105 @@
+[
+ {
+  "t": 0.2,
+  "requesters": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "goals": {
+   "robot1": [
+    1,
+    1
+   ],
+   "robot2": [
+    2,
+    0
+   ],
+   "robot3": [
+    2,
+    2
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.62
+ },
+ {
+  "t": 0.6,
+  "requesters": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "goals": {
+   "robot1": [
+    1,
+    2
+   ],
+   "robot2": [
+    3,
+    0
+   ],
+   "robot3": [
+    2,
+    3
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.59
+ },
+ {
+  "t": 1.0,
+  "requesters": [
+   "robot1",
+   "robot2",
+   "robot3"
+  ],
+  "goals": {
+   "robot1": [
+    4,
+    2
+   ],
+   "robot2": [
+    3,
+    1
+   ],
+   "robot3": [
+    3,
+    3
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.36
+ },
+ {
+  "t": 1.4,
+  "requesters": [
+   "robot2",
+   "robot3"
+  ],
+  "goals": {
+   "robot2": [
+    4,
+    1
+   ],
+   "robot3": [
+    4,
+    3
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.44
+ }
+]

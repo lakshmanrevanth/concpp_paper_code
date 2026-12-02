@@ -1,0 +1,38 @@
+[0.008s] Invoking command in '/home/dell/go2w_ws/build/go2w_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dell/go2w_ws/build/go2w_control -- -j20 -l20
+[0.041s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.169s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.178s] -- Found rclpy: 7.1.12 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.229s] -- Configuring done (0.2s)
+[0.232s] -- Generating done (0.0s)
+[0.232s] -- Build files have been written to: /home/dell/go2w_ws/build/go2w_control
+[0.244s] Invoked command in '/home/dell/go2w_ws/build/go2w_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dell/go2w_ws/build/go2w_control -- -j20 -l20
+[0.245s] Invoking command in '/home/dell/go2w_ws/build/go2w_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dell/go2w_ws/build/go2w_control
+[0.250s] -- Install configuration: ""
+[0.250s] -- Execute custom install script
+[0.250s] -- Symlinking: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/launch/gazebo_harmonic_walk.launch.py
+[0.256s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/launch/gazebo_with_high_level.launch.py
+[0.256s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/launch/gazebo_with_low_level.launch.py
+[0.256s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/launch/high_level_publisher.launch.py
+[0.256s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/launch/joint_publisher.launch.py
+[0.256s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/src/high_level_publisher_IHM.py
+[0.256s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/src/joint_publisher_IHM.py
+[0.256s] -- Symlinking: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/src/stand_pose.py
+[0.261s] -- Symlinking: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/src/twist_to_stamped.py
+[0.266s] -- Symlinking: /home/dell/go2w_ws/install/go2w_control/lib/go2w_control/stand_pose.py
+[0.275s] -- Symlinking: /home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py
+[0.275s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/ament_index/resource_index/package_run_dependencies/go2w_control
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/ament_index/resource_index/parent_prefix_path/go2w_control
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/environment/ament_prefix_path.sh
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/environment/ament_prefix_path.dsv
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/environment/path.sh
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/environment/path.dsv
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/local_setup.bash
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/local_setup.sh
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/local_setup.zsh
+[0.276s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/local_setup.dsv
+[0.276s] -- Symlinking: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/package.dsv
+[0.280s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/ament_index/resource_index/packages/go2w_control
+[0.280s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/cmake/go2w_controlConfig.cmake
+[0.280s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/cmake/go2w_controlConfig-version.cmake
+[0.280s] -- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_control/share/go2w_control/package.xml
+[0.282s] Invoked command in '/home/dell/go2w_ws/build/go2w_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dell/go2w_ws/build/go2w_control

@@ -1,0 +1,61 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/dell/go2w_ws/build/go2w_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller.yaml
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/rviz_config.rviz
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/launch/gazebo.launch.py
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/launch/go2w_rviz.launch.py
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/base.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/calf.stl
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/calf_mirror.stl
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/foot.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/hip.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/left_wheel.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/right_wheel.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/thigh.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/thigh_mirror.dae
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/const.xacro
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/go2w_description.urdf
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/go2w_description.urdf.xacro
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/ament_index/resource_index/package_run_dependencies/go2w_description
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/ament_index/resource_index/parent_prefix_path/go2w_description
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/path.sh
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/path.dsv
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.bash
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.sh
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.zsh
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.dsv
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/package.dsv
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/ament_index/resource_index/packages/go2w_description
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/cmake/go2w_descriptionConfig.cmake
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/cmake/go2w_descriptionConfig-version.cmake
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/package.xml

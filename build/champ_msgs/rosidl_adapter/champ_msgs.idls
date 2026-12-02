@@ -1,0 +1,9 @@
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Velocities.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/PID.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Imu.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Point.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/PointArray.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Joints.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Contacts.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/ContactsStamped.idl
+/home/dell/go2w_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Pose.idl

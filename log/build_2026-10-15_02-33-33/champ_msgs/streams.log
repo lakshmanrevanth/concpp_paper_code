@@ -1,0 +1,442 @@
+[0.010s] Invoking command in '/home/dell/go2w_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/dell/go2w_ws/src/unitree_go2w_ros2/champ/champ_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dell/go2w_ws/install/champ_msgs
+[0.041s] -- The C compiler identification is GNU 13.3.0
+[0.073s] -- The CXX compiler identification is GNU 13.3.0
+[0.081s] -- Detecting C compiler ABI info
+[0.131s] -- Detecting C compiler ABI info - done
+[0.136s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.136s] -- Detecting C compile features
+[0.136s] -- Detecting C compile features - done
+[0.141s] -- Detecting CXX compiler ABI info
+[0.196s] -- Detecting CXX compiler ABI info - done
+[0.202s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.202s] -- Detecting CXX compile features
+[0.203s] -- Detecting CXX compile features - done
+[0.204s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.293s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.337s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.365s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.368s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.397s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.423s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.425s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.443s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.827s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.112s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.484s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.487s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.563s] -- Found PythonExtra: /usr/bin/python3  
+[1.806s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.870s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.874s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.880s] -- Configuring done (1.9s)
+[1.907s] -- Generating done (0.0s)
+[1.914s] -- Build files have been written to: /home/dell/go2w_ws/build/champ_msgs
+[1.921s] Invoked command in '/home/dell/go2w_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/dell/go2w_ws/src/unitree_go2w_ros2/champ/champ_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dell/go2w_ws/install/champ_msgs
+[1.921s] Invoking command in '/home/dell/go2w_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dell/go2w_ws/build/champ_msgs -- -j20 -l20
+[1.951s] [  1%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.951s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[1.956s] [  2%] Built target ament_cmake_python_symlink_champ_msgs
+[2.060s] running egg_info
+[2.060s] creating champ_msgs.egg-info
+[2.068s] writing champ_msgs.egg-info/PKG-INFO
+[2.068s] writing dependency_links to champ_msgs.egg-info/dependency_links.txt
+[2.068s] writing top-level names to champ_msgs.egg-info/top_level.txt
+[2.068s] writing manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[2.073s] [  2%] Built target champ_msgs__rosidl_generator_type_description
+[2.079s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.082s] [  3%] Built target champ_msgs__rs
+[2.084s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.091s] reading manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[2.091s] writing manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[2.105s] [  3%] Built target ament_cmake_python_build_champ_msgs_egg
+[2.301s] [  3%] Built target champ_msgs__cpp
+[2.350s] [  4%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/velocities__description.c.o[0m
+[2.350s] [  6%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/velocities__functions.c.o[0m
+[2.350s] [  6%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/velocities__type_support.c.o[0m
+[2.350s] [  7%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pid__description.c.o[0m
+[2.350s] [  8%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point__description.c.o[0m
+[2.350s] [  8%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pid__functions.c.o[0m
+[2.350s] [ 10%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point__functions.c.o[0m
+[2.350s] [ 10%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pid__type_support.c.o[0m
+[2.350s] [ 11%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point__type_support.c.o[0m
+[2.350s] [ 11%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point_array__description.c.o[0m
+[2.350s] [ 12%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point_array__functions.c.o[0m
+[2.350s] [ 13%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/imu__description.c.o[0m
+[2.350s] [ 15%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/imu__functions.c.o[0m
+[2.350s] [ 15%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/imu__type_support.c.o[0m
+[2.350s] [ 16%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/joints__description.c.o[0m
+[2.350s] [ 17%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/joints__functions.c.o[0m
+[2.351s] [ 18%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/joints__type_support.c.o[0m
+[2.351s] [ 19%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/point_array__type_support.c.o[0m
+[2.352s] [ 20%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts__description.c.o[0m
+[2.355s] [ 21%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts__functions.c.o[0m
+[2.368s] [ 21%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts__type_support.c.o[0m
+[2.368s] [ 22%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts_stamped__type_support.c.o[0m
+[2.369s] [ 23%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts_stamped__description.c.o[0m
+[2.369s] [ 24%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pose__description.c.o[0m
+[2.370s] [ 26%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pose__functions.c.o[0m
+[2.370s] [ 26%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/contacts_stamped__functions.c.o[0m
+[2.372s] [ 27%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_c.dir/rosidl_generator_c/champ_msgs/msg/detail/pose__type_support.c.o[0m
+[2.397s] [ 27%] [32m[1mLinking C shared library libchamp_msgs__rosidl_generator_c.so[0m
+[2.421s] [ 27%] Built target champ_msgs__rosidl_generator_c
+[2.427s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.427s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.427s] [ 29%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.428s] [ 31%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.428s] [ 31%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.428s] [ 32%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.588s] [ 34%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/contacts__type_support.cpp.o[0m
+[2.588s] [ 34%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/imu__type_support.cpp.o[0m
+[2.589s] [ 34%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/point__type_support.cpp.o[0m
+[2.589s] [ 35%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/imu__type_support.cpp.o[0m
+[2.589s] [ 38%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/point__type_support.cpp.o[0m
+[2.589s] [ 38%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/velocities__type_support.cpp.o[0m
+[2.589s] [ 38%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/pid__type_support.cpp.o[0m
+[2.589s] [ 39%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/point_array__type_support.cpp.o[0m
+[2.589s] [ 40%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/joints__type_support.cpp.o[0m
+[2.589s] [ 41%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/contacts_stamped__type_support.cpp.o[0m
+[2.589s] [ 43%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/velocities__type_support.cpp.o[0m
+[2.589s] [ 43%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/champ_msgs/msg/pose__type_support.cpp.o[0m
+[2.589s] [ 44%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/pid__type_support.cpp.o[0m
+[2.590s] [ 46%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/point_array__type_support.cpp.o[0m
+[2.590s] [ 45%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/joints__type_support.cpp.o[0m
+[2.593s] [ 47%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/contacts__type_support.cpp.o[0m
+[2.613s] [ 47%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/contacts_stamped__type_support.cpp.o[0m
+[2.614s] [ 49%] [32m[1mLinking CXX shared library libchamp_msgs__rosidl_typesupport_c.so[0m
+[2.614s] [ 49%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/champ_msgs/msg/pose__type_support.cpp.o[0m
+[2.632s] [ 52%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/joints__type_support.cpp.o[0m
+[2.632s] [ 52%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/point_array__type_support.cpp.o[0m
+[2.632s] [ 52%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/point__type_support.cpp.o[0m
+[2.632s] [ 53%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/pid__type_support.cpp.o[0m
+[2.632s] [ 53%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/velocities__type_support.cpp.o[0m
+[2.632s] [ 54%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/imu__type_support.cpp.o[0m
+[2.633s] [ 54%] Built target champ_msgs__rosidl_typesupport_c
+[2.636s] [ 55%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/contacts__type_support.cpp.o[0m
+[2.636s] [ 56%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/velocities__type_support.c.o[0m
+[2.637s] [ 57%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/contacts_stamped__type_support.cpp.o[0m
+[2.654s] [ 58%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/pid__type_support.c.o[0m
+[2.673s] [ 59%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/imu__type_support.c.o[0m
+[2.696s] [ 60%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/point__type_support.c.o[0m
+[2.719s] [ 61%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/point_array__type_support.c.o[0m
+[2.740s] [ 61%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/velocities__type_support.cpp.o[0m
+[2.741s] [ 61%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/joints__type_support.c.o[0m
+[2.744s] [ 62%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/velocities__type_support_c.cpp.o[0m
+[2.745s] [ 63%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/pid__type_support.cpp.o[0m
+[2.757s] [ 64%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/contacts__type_support.c.o[0m
+[2.763s] [ 65%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/imu__type_support.cpp.o[0m
+[2.765s] [ 66%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/point__type_support.cpp.o[0m
+[2.773s] [ 67%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/contacts_stamped__type_support.c.o[0m
+[2.785s] [ 68%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/point_array__type_support.cpp.o[0m
+[2.785s] [ 70%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/joints__type_support.cpp.o[0m
+[2.785s] [ 70%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/contacts__type_support.cpp.o[0m
+[2.785s] [ 71%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/champ_msgs/msg/detail/pose__type_support.c.o[0m
+[2.788s] [ 73%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/pose__type_support.cpp.o[0m
+[2.788s] [ 73%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/pid__type_support_c.cpp.o[0m
+[2.793s] [ 74%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/contacts_stamped__type_support.cpp.o[0m
+[2.800s] [ 74%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/champ_msgs/msg/detail/dds_fastrtps/pose__type_support.cpp.o[0m
+[2.803s] [ 75%] [32m[1mLinking CXX shared library libchamp_msgs__rosidl_typesupport_cpp.so[0m
+[2.805s] [ 76%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/imu__type_support_c.cpp.o[0m
+[2.805s] [ 77%] [32m[1mLinking C shared library libchamp_msgs__rosidl_typesupport_introspection_c.so[0m
+[2.806s] [ 77%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/point_array__type_support_c.cpp.o[0m
+[2.806s] [ 78%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/point__type_support_c.cpp.o[0m
+[2.807s] [ 79%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/joints__type_support_c.cpp.o[0m
+[2.816s] [ 80%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/contacts__type_support_c.cpp.o[0m
+[2.824s] [ 81%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/contacts_stamped__type_support_c.cpp.o[0m
+[2.825s] [ 81%] Built target champ_msgs__rosidl_typesupport_introspection_c
+[2.831s] [ 82%] [32mBuilding CXX object CMakeFiles/champ_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/champ_msgs/msg/detail/pose__type_support_c.cpp.o[0m
+[2.833s] [ 82%] Built target champ_msgs__rosidl_typesupport_cpp
+[2.975s] [ 82%] [32m[1mLinking CXX shared library libchamp_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[3.026s] [ 82%] Built target champ_msgs__rosidl_typesupport_introspection_cpp
+[3.055s] [ 83%] [32m[1mLinking CXX shared library libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.069s] [ 84%] [32m[1mLinking CXX shared library libchamp_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[3.098s] [ 84%] Built target champ_msgs__rosidl_typesupport_fastrtps_c
+[3.100s] [ 84%] Built target champ_msgs__rosidl_typesupport_fastrtps_cpp
+[3.110s] [ 84%] Built target champ_msgs
+[3.121s] [ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.427s] [ 85%] Built target champ_msgs__py
+[3.439s] [ 86%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_velocities_s.c.o[0m
+[3.439s] [ 87%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_pid_s.c.o[0m
+[3.439s] [ 89%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_imu_s.c.o[0m
+[3.439s] [ 89%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_point_s.c.o[0m
+[3.439s] [ 90%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_point_array_s.c.o[0m
+[3.439s] [ 92%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_contacts_stamped_s.c.o[0m
+[3.440s] [ 92%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_joints_s.c.o[0m
+[3.440s] [ 92%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_contacts_s.c.o[0m
+[3.440s] [ 93%] [32mBuilding C object CMakeFiles/champ_msgs__rosidl_generator_py.dir/rosidl_generator_py/champ_msgs/msg/_pose_s.c.o[0m
+[3.522s] [ 94%] [32m[1mLinking C shared library libchamp_msgs__rosidl_generator_py.so[0m
+[3.549s] [ 94%] Built target champ_msgs__rosidl_generator_py
+[3.560s] [ 96%] [32mBuilding C object CMakeFiles/champ_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.560s] [ 96%] [32mBuilding C object CMakeFiles/champ_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[3.561s] [ 97%] [32mBuilding C object CMakeFiles/champ_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.626s] [100%] [32m[1mLinking C shared module rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[3.626s] [100%] [32m[1mLinking C shared module rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[3.626s] [100%] [32m[1mLinking C shared module rosidl_generator_py/champ_msgs/champ_msgs_s__rosidl_typesupport_c.so[0m
+[3.643s] [100%] Built target champ_msgs_s__rosidl_typesupport_c
+[3.643s] [100%] Built target champ_msgs_s__rosidl_typesupport_introspection_c
+[3.643s] [100%] Built target champ_msgs_s__rosidl_typesupport_fastrtps_c
+[3.650s] Invoked command in '/home/dell/go2w_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dell/go2w_ws/build/champ_msgs -- -j20 -l20
+[3.651s] Invoking command in '/home/dell/go2w_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dell/go2w_ws/build/champ_msgs
+[3.655s] -- Install configuration: ""
+[3.655s] -- Execute custom install script
+[3.655s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/ament_index/resource_index/rosidl_interfaces/champ_msgs
+[3.660s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Velocities.json
+[3.664s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/PID.json
+[3.668s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Imu.json
+[3.672s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Point.json
+[3.677s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/PointArray.json
+[3.681s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Joints.json
+[3.685s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Contacts.json
+[3.689s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.json
+[3.693s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Pose.json
+[3.698s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts.h
+[3.702s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts_stamped.h
+[3.706s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__functions.h
+[3.710s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__struct.h
+[3.714s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.h
+[3.718s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__functions.h
+[3.723s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__struct.h
+[3.727s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.h
+[3.731s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__functions.h
+[3.735s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__struct.h
+[3.739s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.h
+[3.743s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__functions.h
+[3.747s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__struct.h
+[3.752s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.h
+[3.756s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__functions.h
+[3.760s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__struct.h
+[3.764s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.h
+[3.768s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__functions.h
+[3.772s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__struct.h
+[3.776s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.h
+[3.780s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__functions.h
+[3.784s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__struct.h
+[3.789s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.h
+[3.793s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__functions.h
+[3.797s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__struct.h
+[3.801s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.h
+[3.805s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__functions.h
+[3.809s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__struct.h
+[3.813s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.h
+[3.817s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/imu.h
+[3.821s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/joints.h
+[3.825s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pid.h
+[3.830s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point.h
+[3.834s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point_array.h
+[3.838s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pose.h
+[3.842s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.846s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/velocities.h
+[3.850s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/library_path.sh
+[3.855s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/library_path.dsv
+[3.859s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_fastrtps_c.h
+[3.863s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_fastrtps_c.h
+[3.867s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_fastrtps_c.h
+[3.871s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_fastrtps_c.h
+[3.875s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_fastrtps_c.h
+[3.880s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_fastrtps_c.h
+[3.883s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_fastrtps_c.h
+[3.888s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_c.h
+[3.892s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_c.h
+[3.896s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.900s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_introspection_c.h
+[3.904s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_introspection_c.h
+[3.908s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_c.h
+[3.913s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_introspection_c.h
+[3.917s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_introspection_c.h
+[3.921s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_introspection_c.h
+[3.925s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_introspection_c.h
+[3.929s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_c.h
+[3.933s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_introspection_c.h
+[3.937s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.942s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts.hpp
+[3.946s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts_stamped.hpp
+[3.950s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__builder.hpp
+[3.954s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__struct.hpp
+[3.958s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__traits.hpp
+[3.963s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.hpp
+[3.967s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__builder.hpp
+[3.971s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__struct.hpp
+[3.975s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__traits.hpp
+[3.979s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.hpp
+[3.983s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__builder.hpp
+[3.987s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__struct.hpp
+[3.991s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__traits.hpp
+[3.995s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.hpp
+[3.999s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__builder.hpp
+[4.004s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__struct.hpp
+[4.008s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__traits.hpp
+[4.012s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.hpp
+[4.016s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__builder.hpp
+[4.020s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__struct.hpp
+[4.024s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__traits.hpp
+[4.029s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.hpp
+[4.033s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__builder.hpp
+[4.037s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__struct.hpp
+[4.041s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__traits.hpp
+[4.045s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.hpp
+[4.049s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__builder.hpp
+[4.053s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__struct.hpp
+[4.057s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__traits.hpp
+[4.061s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.hpp
+[4.066s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__builder.hpp
+[4.070s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__struct.hpp
+[4.074s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__traits.hpp
+[4.078s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.hpp
+[4.082s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__builder.hpp
+[4.086s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__struct.hpp
+[4.090s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__traits.hpp
+[4.094s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.hpp
+[4.098s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/imu.hpp
+[4.102s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/joints.hpp
+[4.107s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pid.hpp
+[4.111s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point.hpp
+[4.115s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point_array.hpp
+[4.119s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pose.hpp
+[4.123s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.127s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/velocities.hpp
+[4.132s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_fastrtps_cpp.hpp
+[4.136s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[4.140s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_fastrtps_cpp.hpp
+[4.144s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_fastrtps_cpp.hpp
+[4.148s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_fastrtps_cpp.hpp
+[4.152s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_fastrtps_cpp.hpp
+[4.156s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_fastrtps_cpp.hpp
+[4.160s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp
+[4.165s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_cpp.hpp
+[4.169s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.173s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_introspection_cpp.hpp
+[4.177s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_introspection_cpp.hpp
+[4.181s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_cpp.hpp
+[4.185s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_introspection_cpp.hpp
+[4.189s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_introspection_cpp.hpp
+[4.194s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_introspection_cpp.hpp
+[4.198s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_introspection_cpp.hpp
+[4.202s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp
+[4.206s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_introspection_cpp.hpp
+[4.210s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/pythonpath.sh
+[4.214s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/pythonpath.dsv
+[4.219s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs-0.1.0-py3.12.egg-info/PKG-INFO
+[4.223s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs-0.1.0-py3.12.egg-info/SOURCES.txt
+[4.227s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs-0.1.0-py3.12.egg-info/dependency_links.txt
+[4.231s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs-0.1.0-py3.12.egg-info/top_level.txt
+[4.236s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/__init__.py
+[4.240s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_c.c
+[4.244s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.248s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.252s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_c.so
+[4.256s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.261s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so
+[4.265s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/__init__.py
+[4.269s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_contacts.py
+[4.273s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_contacts_s.c
+[4.278s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_contacts_stamped.py
+[4.282s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_contacts_stamped_s.c
+[4.286s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_imu.py
+[4.290s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_imu_s.c
+[4.294s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_joints.py
+[4.299s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_joints_s.c
+[4.303s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_pid.py
+[4.307s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_pid_s.c
+[4.311s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_point.py
+[4.315s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_point_array.py
+[4.319s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_point_array_s.c
+[4.324s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_point_s.c
+[4.328s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_pose.py
+[4.332s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_pose_s.c
+[4.336s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_velocities.py
+[4.340s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_velocities_s.c
+[4.344s] -- Up-to-date symlink: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.345s] -- Up-to-date symlink: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.so
+[4.345s] -- Up-to-date symlink: /home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_c.so
+[4.345s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/rust/Cargo.toml
+[4.349s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/rust/build.rs
+[4.353s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/rust/src/lib.rs
+[4.357s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/rust/src/msg.rs
+[4.361s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/rust/src/msg/rmw.rs
+[4.366s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Velocities.idl
+[4.370s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/PID.idl
+[4.374s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Imu.idl
+[4.378s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Point.idl
+[4.382s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/PointArray.idl
+[4.386s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Joints.idl
+[4.390s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Contacts.idl
+[4.395s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.idl
+[4.399s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Pose.idl
+[4.403s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Velocities.msg
+[4.407s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/PID.msg
+[4.411s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Imu.msg
+[4.415s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Point.msg
+[4.419s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/PointArray.msg
+[4.424s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Joints.msg
+[4.428s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Contacts.msg
+[4.432s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.msg
+[4.436s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/msg/Pose.msg
+[4.441s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/ament_index/resource_index/package_run_dependencies/champ_msgs
+[4.445s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/ament_index/resource_index/parent_prefix_path/champ_msgs
+[4.449s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/ament_prefix_path.sh
+[4.453s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/ament_prefix_path.dsv
+[4.457s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/path.sh
+[4.461s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/environment/path.dsv
+[4.465s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/local_setup.bash
+[4.470s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/local_setup.sh
+[4.474s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/local_setup.zsh
+[4.478s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/local_setup.dsv
+[4.482s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/package.dsv
+[4.486s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/ament_index/resource_index/packages/champ_msgs
+[4.490s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake-extras.cmake
+[4.494s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.499s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.503s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.507s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.511s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.516s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.520s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[4.524s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgsConfig.cmake
+[4.528s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgsConfig-version.cmake
+[4.532s] -- Symlinking: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/package.xml
+[4.536s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_c.so
+[4.536s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_c.so" to ""
+[4.537s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_c.so
+[4.537s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[4.537s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_c.so
+[4.537s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_c.so" to ""
+[4.537s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_c.so
+[4.537s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_c.so" to ""
+[4.537s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.537s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.537s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_cpp.so
+[4.537s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[4.538s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_cpp.so
+[4.538s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_cpp.so" to ""
+[4.567s] Listing '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/__init__.py'...
+[4.567s] Listing '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/__init__.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_contacts.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_contacts_stamped.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_imu.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_joints.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_pid.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_point.py'...
+[4.567s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_point_array.py'...
+[4.568s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_pose.py'...
+[4.568s] Compiling '/home/dell/go2w_ws/install/champ_msgs/lib/python3.12/site-packages/champ_msgs/msg/_velocities.py'...
+[4.570s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_py.so
+[4.570s] -- Set non-toolchain portion of runtime path of "/home/dell/go2w_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_py.so" to ""
+[4.570s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cExport.cmake
+[4.570s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.570s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.570s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cppExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cppExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_pyExport.cmake
+[4.571s] -- Installing: /home/dell/go2w_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.572s] Invoked command in '/home/dell/go2w_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dell/go2w_ws/build/champ_msgs

@@ -1,0 +1,52 @@
+{
+  "planner": "ConCPP",
+  "robots": 3,
+  "grid": 8,
+  "free_cells": 64,
+  "covered_cells": 64,
+  "coverage_pct": 100.0,
+  "mission_steps": 46,
+  "mission_time_s": 256.2,
+  "plan_calls": 30,
+  "reattempts": 0,
+  "comp_time_ms": 18.16827500169893,
+  "overlap_pct": 47.71479956848259,
+  "intervals_PF_F_P": [
+    17,
+    16,
+    13
+  ],
+  "moves": [
+    25,
+    23,
+    23
+  ],
+  "total_moves": 71,
+  "halts": [
+    21,
+    23,
+    23
+  ],
+  "revisits": 10,
+  "collisions": 0,
+  "stuck": false,
+  "nav2_failures": {
+    "robot1": 0,
+    "robot2": 0,
+    "robot3": 0
+  },
+  "self_rightings": {
+    "robot1": 0,
+    "robot2": 0,
+    "robot3": 0
+  },
+  "physically_visited_cells": 64,
+  "physical_coverage_pct": 100.0,
+  "cell_size": 2.0,
+  "sensing": "slam",
+  "robots_names": [
+    "robot1",
+    "robot2",
+    "robot3"
+  ]
+}

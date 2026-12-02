@@ -1,0 +1,87 @@
+{
+  "planner": "ConCPP+",
+  "robots": 3,
+  "grid": 8,
+  "free_cells": 64,
+  "covered_cells": 64,
+  "coverage_pct": 100.0,
+  "mission_steps": 34,
+  "mission_time_s": 220.0,
+  "plan_calls": 31,
+  "reattempts": 0,
+  "comp_time_ms": 15.081439998539281,
+  "overlap_pct": 93.6530662861103,
+  "intervals_PF_F_P": [
+    28,
+    3,
+    3
+  ],
+  "moves": [
+    25,
+    24,
+    24
+  ],
+  "total_moves": 73,
+  "halts": [
+    9,
+    10,
+    10
+  ],
+  "revisits": 12,
+  "collisions": 0,
+  "stuck": false,
+  "nav2_failures": {
+    "robot1": 0,
+    "robot2": 0,
+    "robot3": 0
+  },
+  "self_rightings": {
+    "robot1": 0,
+    "robot2": 0,
+    "robot3": 0
+  },
+  "physically_visited_cells": 64,
+  "physical_coverage_pct": 100.0,
+  "true_visited_cells": 64,
+  "true_coverage_pct": 100.0,
+  "slam_error_m": {
+    "robot1": {
+      "mean": 0.026,
+      "max": 0.091
+    },
+    "robot2": {
+      "mean": 0.025,
+      "max": 0.084
+    },
+    "robot3": {
+      "mean": 0.056,
+      "max": 0.31
+    }
+  },
+  "final_offset_from_cell_centre_m": {
+    "robot1": 0.072,
+    "robot2": 0.058,
+    "robot3": 0.352
+  },
+  "start_pose_correction": {
+    "robot1": {
+      "dxy_m": 0.004,
+      "dyaw_deg": 0.0
+    },
+    "robot2": {
+      "dxy_m": 0.004,
+      "dyaw_deg": 0.01
+    },
+    "robot3": {
+      "dxy_m": 0.004,
+      "dyaw_deg": 0.0
+    }
+  },
+  "cell_size": 2.0,
+  "sensing": "slam",
+  "robots_names": [
+    "robot1",
+    "robot2",
+    "robot3"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "label": "improved",
+  "settings": {
+    "preplan": true,
+    "max_run": 6,
+    "goal_clearance": 0.6,
+    "cell_size": 1.0
+  },
+  "total_time_s": 542.5,
+  "cells_covered": 81,
+  "coverage_pct": 81.8,
+  "plan_requests": 49,
+  "early_requests": 32,
+  "planning_ms_total": 29.5,
+  "distance_m": 97.7,
+  "avg_speed_mps": 0.18,
+  "stopped_time_s": 328.2,
+  "nav_failures": 8,
+  "cells_skipped": 4
+}

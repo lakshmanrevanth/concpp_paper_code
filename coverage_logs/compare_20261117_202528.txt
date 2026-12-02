@@ -1,0 +1,3 @@
+concpp FAILED /tmp/compare_concpp_DoDE.log
+concpp_plus /home/dell/go2w_ws/coverage_logs/multi_concpp_plus_20261117_214612_3robots obstacles:=shelves
+concpp /home/dell/go2w_ws/coverage_logs/multi_concpp_20261117_215910_3robots obstacles:=shelves

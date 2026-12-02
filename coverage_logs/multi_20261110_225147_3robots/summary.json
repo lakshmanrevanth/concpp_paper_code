@@ -1,0 +1,40 @@
+{
+  "robots": 3,
+  "grid": 8,
+  "free_cells": 62,
+  "covered_cells": 14,
+  "coverage_pct": 22.580645161290324,
+  "mission_steps": 5,
+  "plan_calls": 4,
+  "horizons": 5,
+  "comp_time_ms": 2.0089760005248536,
+  "moves": [
+    5,
+    4,
+    4
+  ],
+  "total_moves": 13,
+  "waits": [
+    0,
+    0,
+    0
+  ],
+  "revisits": 2,
+  "collisions": 0,
+  "stuck": false,
+  "mission_time_s": 2.2,
+  "nav2_failures": {
+    "robot1": 25,
+    "robot2": 20,
+    "robot3": 20
+  },
+  "physically_visited_cells": 3,
+  "physical_coverage_pct": 4.8,
+  "cell_size": 1.2,
+  "sensing": "slam",
+  "robots_names": [
+    "robot1",
+    "robot2",
+    "robot3"
+  ]
+}

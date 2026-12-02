@@ -1,0 +1,1 @@
+/home/dell/go2w_ws/build/champ_msgs/rosidl_generator_rs/champ_msgs/rust/build.rs

@@ -1,0 +1,57 @@
+[0.013s] Invoking command in '/home/dell/go2w_ws/build/champ_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/dell/go2w_ws/src/unitree_go2w_ros2/champ/champ_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dell/go2w_ws/install/champ_config
+[0.057s] -- The C compiler identification is GNU 13.3.0
+[0.104s] -- The CXX compiler identification is GNU 13.3.0
+[0.114s] -- Detecting C compiler ABI info
+[0.162s] -- Detecting C compiler ABI info - done
+[0.167s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.168s] -- Detecting C compile features
+[0.169s] -- Detecting C compile features - done
+[0.174s] -- Detecting CXX compiler ABI info
+[0.228s] -- Detecting CXX compiler ABI info - done
+[0.232s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.232s] -- Detecting CXX compile features
+[0.232s] -- Detecting CXX compile features - done
+[0.236s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.321s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.366s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.442s] -- Configuring done (0.4s)
+[0.444s] -- Generating done (0.0s)
+[0.444s] -- Build files have been written to: /home/dell/go2w_ws/build/champ_config
+[0.448s] Invoked command in '/home/dell/go2w_ws/build/champ_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/dell/go2w_ws/src/unitree_go2w_ros2/champ/champ_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dell/go2w_ws/install/champ_config
+[0.448s] Invoking command in '/home/dell/go2w_ws/build/champ_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dell/go2w_ws/build/champ_config -- -j20 -l20
+[0.468s] Invoked command in '/home/dell/go2w_ws/build/champ_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dell/go2w_ws/build/champ_config -- -j20 -l20
+[0.469s] Invoking command in '/home/dell/go2w_ws/build/champ_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dell/go2w_ws/build/champ_config
+[0.472s] -- Install configuration: ""
+[0.473s] -- Execute custom install script
+[0.473s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/launch/bringup.launch.py
+[0.478s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/launch/gazebo.launch.py
+[0.482s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/launch/navigate.launch.py
+[0.486s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/launch/slam.launch.py
+[0.491s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/config/autonomy/navigation.yaml
+[0.495s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/config/autonomy/slam.yaml
+[0.500s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/config/gait/gait.yaml
+[0.504s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/config/joints/joints.yaml
+[0.508s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/config/links/links.yaml
+[0.513s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/maps/map.pgm
+[0.518s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/maps/map.yaml
+[0.524s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/maps/playground.pgm
+[0.529s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/maps/playground.yaml
+[0.535s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/worlds/default.world
+[0.541s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/worlds/outdoor.world
+[0.547s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/worlds/playground.world
+[0.553s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/ament_index/resource_index/package_run_dependencies/champ_config
+[0.559s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/ament_index/resource_index/parent_prefix_path/champ_config
+[0.564s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/environment/ament_prefix_path.sh
+[0.569s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/environment/ament_prefix_path.dsv
+[0.574s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/environment/path.sh
+[0.578s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/environment/path.dsv
+[0.583s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/local_setup.bash
+[0.588s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/local_setup.sh
+[0.593s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/local_setup.zsh
+[0.598s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/local_setup.dsv
+[0.602s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/package.dsv
+[0.607s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/ament_index/resource_index/packages/champ_config
+[0.611s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/cmake/champ_configConfig.cmake
+[0.616s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/cmake/champ_configConfig-version.cmake
+[0.620s] -- Symlinking: /home/dell/go2w_ws/install/champ_config/share/champ_config/package.xml
+[0.626s] Invoked command in '/home/dell/go2w_ws/build/champ_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dell/go2w_ws/build/champ_config

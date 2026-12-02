@@ -1,0 +1,27 @@
+from controller import Robot
+
+robot = Robot()
+timestep = int(robot.getBasicTimeStep())
+
+motor_names = [
+    "FL_hip_joint", "FL_thigh_joint", "FL_calf_joint", "FL_foot_joint",
+    "FR_hip_joint", "FR_thigh_joint", "FR_calf_joint", "FR_foot_joint",
+    "RL_hip_joint", "RL_thigh_joint", "RL_calf_joint", "RL_foot_joint",
+    "RR_hip_joint", "RR_thigh_joint", "RR_calf_joint", "RR_foot_joint",
+]
+
+motors = []
+for name in motor_names:
+    motor = robot.getDevice(name)
+    if motor:
+        motor.setPosition(float("inf"))
+        motor.setVelocity(0.0)
+        motors.append(name)
+        print(f"Found motor: {name}")
+    else:
+        print(f"Missing motor: {name}")
+
+print(f"Found {len(motors)} of {len(motor_names)} motors")
+
+while robot.step(timestep) != -1:
+    pass

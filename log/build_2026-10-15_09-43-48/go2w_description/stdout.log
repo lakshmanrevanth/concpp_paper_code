@@ -1,0 +1,36 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller.yaml
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/rviz_config.rviz
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/launch/gazebo.launch.py
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/launch/gazebo_harmonic.launch.py
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/launch/go2w_rviz.launch.py
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/base.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/calf.stl
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/calf_mirror.stl
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/foot.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/hip.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/left_wheel.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/right_wheel.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/thigh.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/meshes/thigh_mirror.dae
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/const.xacro
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/go2w_description.harmonic.urdf.xacro
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/go2w_description.urdf
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/urdf/go2w_description.urdf.xacro
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/ament_index/resource_index/package_run_dependencies/go2w_description
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/ament_index/resource_index/parent_prefix_path/go2w_description
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/path.sh
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/environment/path.dsv
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.bash
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.sh
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.zsh
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/local_setup.dsv
+-- Symlinking: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/package.dsv
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/ament_index/resource_index/packages/go2w_description
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/cmake/go2w_descriptionConfig.cmake
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/cmake/go2w_descriptionConfig-version.cmake
+-- Up-to-date symlink: /home/dell/go2w_ws/install/go2w_description/share/go2w_description/package.xml

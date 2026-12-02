@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+b52e02e3c1c569ab66e3210a1012019c CMakeFiles/go2w_config_uninstall

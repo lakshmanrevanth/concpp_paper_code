@@ -1,0 +1,30 @@
+{
+  "robots": 1,
+  "grid": 4,
+  "free_cells": 16,
+  "covered_cells": 5,
+  "coverage_pct": 31.25,
+  "mission_steps": 5,
+  "plan_calls": 4,
+  "horizons": 4,
+  "comp_time_ms": 0.4791440001099545,
+  "moves": [
+    5
+  ],
+  "total_moves": 5,
+  "waits": [
+    0
+  ],
+  "revisits": 1,
+  "collisions": 0,
+  "stuck": false,
+  "mission_time_s": 361.8,
+  "nav2_failures": {
+    "robot1": 11
+  },
+  "cell_size": 1.2,
+  "sensing": "slam",
+  "robots_names": [
+    "robot1"
+  ]
+}

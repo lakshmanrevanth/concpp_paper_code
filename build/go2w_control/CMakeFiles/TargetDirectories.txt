@@ -1,0 +1,9 @@
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/uninstall.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/go2w_control_uninstall.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/test.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/edit_cache.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/rebuild_cache.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/list_install_components.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/install.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/install/local.dir
+/home/dell/go2w_ws/build/go2w_control/CMakeFiles/install/strip.dir

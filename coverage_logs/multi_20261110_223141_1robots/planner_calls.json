@@ -1,0 +1,70 @@
+[
+ {
+  "t": 0.2,
+  "requesters": [
+   "robot1"
+  ],
+  "goals": {
+   "robot1": [
+    0,
+    0
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.13
+ },
+ {
+  "t": 90.6,
+  "requesters": [
+   "robot1"
+  ],
+  "goals": {
+   "robot1": [
+    1,
+    1
+   ]
+  },
+  "hor_len": 2,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.12
+ },
+ {
+  "t": 181.0,
+  "requesters": [
+   "robot1"
+  ],
+  "goals": {
+   "robot1": [
+    2,
+    1
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.11
+ },
+ {
+  "t": 271.4,
+  "requesters": [
+   "robot1"
+  ],
+  "goals": {
+   "robot1": [
+    2,
+    0
+   ]
+  },
+  "hor_len": 1,
+  "waits": 0,
+  "killed": 0,
+  "revived": 0,
+  "ms": 0.12
+ }
+]

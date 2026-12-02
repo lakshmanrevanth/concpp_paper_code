@@ -1,0 +1,1 @@
+/home/dell/go2w_ws/build/champ_bringup/ament_cmake_core/champ_bringupConfig-version.cmake

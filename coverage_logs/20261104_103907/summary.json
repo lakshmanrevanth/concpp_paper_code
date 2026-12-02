@@ -1,0 +1,22 @@
+{
+  "label": "ondemcpp",
+  "settings": {
+    "algorithm": "ondemcpp",
+    "turn_cost": 0.0,
+    "preplan": false,
+    "max_run": 0,
+    "goal_clearance": 0.6,
+    "cell_size": 1.0
+  },
+  "total_time_s": 641.0,
+  "cells_covered": 117,
+  "coverage_pct": 99.2,
+  "plan_requests": 126,
+  "early_requests": 0,
+  "planning_ms_total": 263.4,
+  "distance_m": 166.2,
+  "avg_speed_mps": 0.259,
+  "stopped_time_s": 216.3,
+  "nav_failures": 4,
+  "cells_skipped": 2
+}

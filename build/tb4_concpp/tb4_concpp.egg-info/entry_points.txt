@@ -1,0 +1,5 @@
+[console_scripts]
+lifecycle_activator = tb4_concpp.lifecycle_activator:main
+multi_coverage_node = tb4_concpp.multi_coverage_node:main
+nav2_loader = tb4_concpp.nav2_loader:main
+twist_to_stamped = tb4_concpp.twist_to_stamped:main

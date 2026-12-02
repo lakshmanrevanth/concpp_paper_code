@@ -1,0 +1,11 @@
+[console_scripts]
+benchmark = go2w_coverage.benchmark:main
+compare_runs = go2w_coverage.compare_runs:main
+coverage_node = go2w_coverage.coverage_node:main
+grid_demo = go2w_coverage.grid_demo:main
+lifecycle_activator = go2w_coverage.lifecycle_activator:main
+multi_coverage_node = go2w_coverage.multi_coverage_node:main
+nav2_loader = go2w_coverage.nav2_loader:main
+ondemcpp_demo = go2w_coverage.ondemcpp_demo:main
+paper_bench = go2w_coverage.paper_bench:main
+route_bench = go2w_coverage.route_bench:main

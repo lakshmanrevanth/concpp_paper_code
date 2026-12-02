@@ -1,0 +1,84 @@
+[0.472s] Invoking command in '/home/dell/go2w_ws/build/go2w_coverage': AMENT_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dell/go2w_ws/build/go2w_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/dell/go2w_ws/build/go2w_coverage/build
+[0.620s] running develop
+[0.711s] Removing /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w-coverage.egg-link (link to .)
+[0.727s] Invoked command in '/home/dell/go2w_ws/build/go2w_coverage' returned '0': AMENT_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dell/go2w_ws/build/go2w_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/dell/go2w_ws/build/go2w_coverage/build
+[0.727s] Invoking command in '/home/dell/go2w_ws/src/unitree_go2w_ros2/go2w_coverage': AMENT_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dell/go2w_ws/build/go2w_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/go2w_coverage build --build-base /home/dell/go2w_ws/build/go2w_coverage/build install --record /home/dell/go2w_ws/build/go2w_coverage/install.log --install-scripts $base/lib/go2w_coverage --single-version-externally-managed install_data --force
+[0.854s] running egg_info
+[0.862s] writing ../../../build/go2w_coverage/go2w_coverage.egg-info/PKG-INFO
+[0.862s] writing dependency_links to ../../../build/go2w_coverage/go2w_coverage.egg-info/dependency_links.txt
+[0.863s] writing entry points to ../../../build/go2w_coverage/go2w_coverage.egg-info/entry_points.txt
+[0.863s] writing requirements to ../../../build/go2w_coverage/go2w_coverage.egg-info/requires.txt
+[0.863s] writing top-level names to ../../../build/go2w_coverage/go2w_coverage.egg-info/top_level.txt
+[0.879s] reading manifest file '../../../build/go2w_coverage/go2w_coverage.egg-info/SOURCES.txt'
+[0.881s] writing manifest file '../../../build/go2w_coverage/go2w_coverage.egg-info/SOURCES.txt'
+[0.882s] running build
+[0.882s] running build_py
+[0.882s] copying go2w_coverage/nav2_loader.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/ondemcpp_multi.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/multi_coverage_node.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/concpp.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/paper_bench.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/ondemcpp_demo.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/route_bench.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/warehouse.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] copying go2w_coverage/lifecycle_activator.py -> /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage
+[0.882s] running install
+[0.885s] running install_lib
+[0.893s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/benchmark.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.895s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/nav2_loader.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.895s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/coverage_node.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/ondemcpp_multi.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/coverage_core.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/ondemcpp_baseline.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/multi_coverage_node.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/grid_demo.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/concpp.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/compare_runs.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/paper_bench.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/ondemcpp_demo.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/route_bench.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/warehouse.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/__init__.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.896s] copying /home/dell/go2w_ws/build/go2w_coverage/build/lib/go2w_coverage/lifecycle_activator.py -> /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage
+[0.897s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/benchmark.py to benchmark.cpython-312.pyc
+[0.898s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/nav2_loader.py to nav2_loader.cpython-312.pyc
+[0.899s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/coverage_node.py to coverage_node.cpython-312.pyc
+[0.903s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/ondemcpp_multi.py to ondemcpp_multi.cpython-312.pyc
+[0.906s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/coverage_core.py to coverage_core.cpython-312.pyc
+[0.907s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/ondemcpp_baseline.py to ondemcpp_baseline.cpython-312.pyc
+[0.907s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/multi_coverage_node.py to multi_coverage_node.cpython-312.pyc
+[0.913s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/grid_demo.py to grid_demo.cpython-312.pyc
+[0.914s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/concpp.py to concpp.cpython-312.pyc
+[0.917s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/compare_runs.py to compare_runs.cpython-312.pyc
+[0.918s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/paper_bench.py to paper_bench.cpython-312.pyc
+[0.919s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/ondemcpp_demo.py to ondemcpp_demo.cpython-312.pyc
+[0.921s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/route_bench.py to route_bench.cpython-312.pyc
+[0.922s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/warehouse.py to warehouse.cpython-312.pyc
+[0.922s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/__init__.py to __init__.cpython-312.pyc
+[0.922s] byte-compiling /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/lifecycle_activator.py to lifecycle_activator.cpython-312.pyc
+[0.923s] running install_data
+[0.923s] copying resource/go2w_coverage -> /home/dell/go2w_ws/install/go2w_coverage/share/ament_index/resource_index/packages
+[0.923s] copying package.xml -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage
+[0.923s] copying launch/tb4_coverage.launch.py -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/launch
+[0.923s] copying launch/multi_coverage.launch.py -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/launch
+[0.923s] copying launch/coverage_demo.launch.py -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/launch
+[0.923s] copying rviz/coverage_demo.rviz -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/rviz
+[0.923s] copying config/tb4_control.yaml -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config
+[0.923s] copying config/nav2_coverage_fast.yaml -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config
+[0.923s] copying config/multi_controllers.yaml -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config
+[0.923s] copying config/nav2_multi.yaml -> /home/dell/go2w_ws/install/go2w_coverage/share/go2w_coverage/config
+[0.923s] running install_egg_info
+[0.933s] Copying ../../../build/go2w_coverage/go2w_coverage.egg-info to /home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage-0.1.0-py3.12.egg-info
+[0.934s] running install_scripts
+[0.993s] Installing benchmark script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.993s] Installing compare_runs script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.993s] Installing coverage_node script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.993s] Installing grid_demo script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] Installing lifecycle_activator script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] Installing multi_coverage_node script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] Installing nav2_loader script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] Installing ondemcpp_demo script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] Installing paper_bench script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] Installing route_bench script to /home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage
+[0.994s] writing list of installed files to '/home/dell/go2w_ws/build/go2w_coverage/install.log'
+[1.007s] Invoked command in '/home/dell/go2w_ws/src/unitree_go2w_ros2/go2w_coverage' returned '0': AMENT_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dell/go2w_ws/install/go2w_description:/home/dell/go2w_ws/install/go2w_config:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dell/go2w_ws/build/go2w_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/go2w_coverage build --build-base /home/dell/go2w_ws/build/go2w_coverage/build install --record /home/dell/go2w_ws/build/go2w_coverage/install.log --install-scripts $base/lib/go2w_coverage --single-version-externally-managed install_data --force

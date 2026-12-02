@@ -1,0 +1,172 @@
+{
+  "planner": "ConCPP",
+  "robots": 3,
+  "grid": 12,
+  "free_cells": 135,
+  "covered_cells": 135,
+  "coverage_pct": 100.0,
+  "mission_steps": 112,
+  "mission_time_s": 666.4,
+  "plan_calls": 82,
+  "reattempts": 0,
+  "comp_time_ms": 87.44071999899461,
+  "overlap_pct": 77.68732348083408,
+  "intervals_PF_F_P": [
+    70,
+    30,
+    12
+  ],
+  "moves": [
+    65,
+    63,
+    64
+  ],
+  "total_moves": 192,
+  "halts": [
+    47,
+    49,
+    48
+  ],
+  "revisits": 60,
+  "collisions": 0,
+  "stuck": false,
+  "nav2_failures": {
+    "robot1": 0,
+    "robot2": 0,
+    "robot3": 0
+  },
+  "self_rightings": {
+    "robot1": 0,
+    "robot2": 0,
+    "robot3": 0
+  },
+  "obstacles_true": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10,
+      7
+    ]
+  ],
+  "obstacles_detected": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10,
+      7
+    ]
+  ],
+  "obstacles_missed": [],
+  "obstacles_false": [],
+  "true_free_cells": 135,
+  "physically_visited_cells": 135,
+  "physical_coverage_pct": 100.0,
+  "true_visited_cells": 135,
+  "true_coverage_pct": 100.0,
+  "slam_error_m": {
+    "robot1": {
+      "mean": 0.097,
+      "max": 0.479
+    },
+    "robot2": {
+      "mean": 0.1,
+      "max": 0.454
+    },
+    "robot3": {
+      "mean": 0.044,
+      "max": 0.194
+    }
+  },
+  "final_offset_from_cell_centre_m": {
+    "robot1": 0.076,
+    "robot2": 0.162,
+    "robot3": 0.083
+  },
+  "start_pose_correction": {
+    "robot1": {
+      "dxy_m": 0.004,
+      "dyaw_deg": 0.0
+    },
+    "robot2": {
+      "dxy_m": 0.004,
+      "dyaw_deg": 0.0
+    },
+    "robot3": {
+      "dxy_m": 0.004,
+      "dyaw_deg": 0.01
+    }
+  },
+  "startup_restarts": [],
+  "scan_beams_blanked_pct": {
+    "robot1": 0.52,
+    "robot2": 0.53,
+    "robot3": 0.38
+  },
+  "cell_size": 2.0,
+  "sensing": "slam",
+  "robots_names": [
+    "robot1",
+    "robot2",
+    "robot3"
+  ]
+}

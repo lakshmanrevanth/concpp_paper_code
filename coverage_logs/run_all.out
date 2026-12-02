@@ -1,0 +1,5 @@
+START ondemcpp 10:27:57 log=/home/dell/go2w_ws/coverage_logs/gazebo_runs_20261104_102752/ondemcpp.log
+RESULT ondemcpp /home/dell/go2w_ws/coverage_logs/20261104_103907
+START baseline 10:39:29 log=/home/dell/go2w_ws/coverage_logs/gazebo_runs_20261104_102752/baseline.log
+RESULT baseline /home/dell/go2w_ws/coverage_logs/20261104_105200
+START improved 10:52:26 log=/home/dell/go2w_ws/coverage_logs/gazebo_runs_20261104_102752/improved.log

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Go2-W On-Demand Coverage Demo — Run Guide</title>
+<style>
+  body { font-family: Arial, sans-serif; font-size: 11pt; line-height: 1.4; color: #202124; max-width: 820px; margin: 24px auto; padding: 0 16px; }
+  h1 { font-size: 20pt; margin-bottom: 4px; }
+  h2 { font-size: 15pt; margin-top: 28px; border-bottom: 1px solid #dadce0; padding-bottom: 4px; }
+  h3 { font-size: 12pt; margin-top: 20px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; }
+  th, td { border: 1px solid #bdc1c6; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f3f4; font-weight: bold; }
+  pre { font-family: "Courier New", monospace; font-size: 10pt; background: #f1f3f4; border: 1px solid #dadce0; padding: 8px 10px; white-space: pre-wrap; }
+  code { font-family: "Courier New", monospace; font-size: 10pt; background: #f1f3f4; }
+  .meta { color: #5f6368; margin-top: 0; }
+  .note { background: #fef7e0; border-left: 4px solid #f9ab00; padding: 8px 10px; }
+</style>
+</head>
+<body>
+
+<h1>Go2-W On-Demand Coverage Demo — Run Guide</h1>
+<p class="meta">2026-10-20</p>
+
+<h2>Overview</h2>
+<p>One Unitree Go2-W covers an unknown 14 × 10 m room on its own, using the paper's on-demand (non-horizon) coverage planner. A verified run covered 107 of 107 reachable cells with 112 plan requests in about 15 minutes, using 35 ms of planning in total.</p>
+<p>The planner runs only when the robot reaches its goal and asks for a new path. It merges the latest SLAM map, picks the nearest reachable uncovered cell, and sends a path to Nav2. Coverage ends when no uncovered cell is reachable.</p>
+
+<h3>The on-demand loop</h3>
+<ol>
+  <li><b>Reach goal</b>: the robot has no path.</li>
+  <li><b>Plan request</b>: the robot asks the planner.</li>
+  <li><b>Planner (under 1 ms)</b>: merges the SLAM map and picks the nearest uncovered cell. If no reachable uncovered cell is left, <b>coverage is complete</b>.</li>
+  <li><b>Nav2 drives the path</b>, covering cells on the way, then back to step 1.</li>
+</ol>
+<p>Each lap of the loop is one <code>REACHED</code> → <code>PLAN request</code> pair in the log. The robot waits only for the planner's sub-millisecond answer.</p>
+
+<p>There are two ways to show it:</p>
+<table>
+  <tr><th>Task</th><th>What it is</th><th>Run time</th><th>Needs</th></tr>
+  <tr><td>1. Live Gazebo demo</td><td>Go2-W in Gazebo with SLAM, Nav2, the coverage planner and RViz</td><td>about 15 min</td><td>Gazebo, GPU</td></tr>
+  <tr><td>2. 2D grid animation</td><td>Same algorithm in the same room, drawn with matplotlib</td><td>about 30 s</td><td>Python only</td></tr>
+</table>
+<p>Code: <code>~/go2w_ws/src/unitree_go2w_ros2/go2w_coverage</code> (<code>coverage_core.py</code> = algorithm, <code>coverage_node.py</code> = ROS 2 node, <code>grid_demo.py</code> = 2D animation).</p>
+
+<h2>Setup (every new terminal)</h2>
+<p>Run these three lines in each terminal you open before any demo command.</p>
+<pre>cd ~/go2w_ws
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash</pre>
+<table>
+  <tr><th>Command</th><th>What it does</th></tr>
+  <tr><td><code>cd ~/go2w_ws</code></td><td>Moves into the ROS 2 workspace</td></tr>
+  <tr><td><code>source /opt/ros/jazzy/setup.bash</code></td><td>Loads ROS 2 Jazzy</td></tr>
+  <tr><td><code>source install/setup.bash</code></td><td>Loads the workspace packages, including <code>go2w_coverage</code></td></tr>
+</table>
+<p><b>Rebuild only after changing code.</b> The package is already built.</p>
+<pre>colcon build --packages-select go2w_coverage --symlink-install
+source install/setup.bash</pre>
+<p>This rebuilds only the coverage package. <code>--symlink-install</code> means later Python edits apply without rebuilding.</p>
+<p><b>Close old simulations first.</b> Two Gazebo or Nav2 sessions at once fight over the same topics. Press Ctrl+C in any terminal still running them, then check:</p>
+<pre>pgrep -af "gz sim|ros2 launch"</pre>
+<p>No output means the machine is clear.</p>
+
+<h2>Task 1: Live Go2-W demo (Gazebo + RViz)</h2>
+<p>One command starts the whole stack; the robot then covers the room with no input.</p>
+
+<h3>Start it (Terminal 1)</h3>
+<pre>ros2 launch go2w_coverage coverage_demo.launch.py</pre>
+<p>What starts, in order:</p>
+<ol>
+  <li><b>Gazebo</b> loads the room and the Go2-W. The robot stands up and switches to wheel mode.</li>
+  <li>After a <b>20 s</b> wait for the stand-up, the rest starts together:
+    <ul>
+      <li><b>slam_toolbox</b> builds the map live from the lidar. The robot starts knowing nothing.</li>
+      <li><b>Nav2</b> drives the robot to each goal and avoids obstacles.</li>
+      <li><b>coverage_node</b> is the paper's planner. It answers each plan request with the nearest unvisited cell.</li>
+      <li><b>RViz</b> shows the map, the robot and the coverage state.</li>
+    </ul>
+  </li>
+</ol>
+
+<h3>What RViz shows</h3>
+<table>
+  <tr><th>Marker</th><th>Meaning</th></tr>
+  <tr><td>White / grey cells</td><td>Free, not visited yet</td></tr>
+  <tr><td>Green cells</td><td>Covered</td></tr>
+  <tr><td>Purple cells</td><td>Skipped after repeated Nav2 failures</td></tr>
+  <tr><td>Orange cylinder</td><td>Current goal</td></tr>
+  <tr><td>Yellow line</td><td>Planned path</td></tr>
+  <tr><td>Blue line</td><td>Where the robot actually drove</td></tr>
+  <tr><td>Text above the map</td><td>State, plan requests, cells covered</td></tr>
+</table>
+
+<h3>Options</h3>
+<p>Add any of these to the end of the launch command.</p>
+<table>
+  <tr><th>Option</th><th>Default</th><th>Effect</th></tr>
+  <tr><td><code>headless:=true</code></td><td>false</td><td>No Gazebo window; runs faster</td></tr>
+  <tr><td><code>rviz:=false</code></td><td>true</td><td>No RViz window</td></tr>
+  <tr><td><code>cell_size:=0.8</code></td><td>1.0</td><td>Coverage cell size in metres; smaller = finer coverage, longer run</td></tr>
+  <tr><td><code>clearance:=0.4</code></td><td>0.35</td><td>Minimum distance in metres from a cell centre to an obstacle</td></tr>
+  <tr><td><code>startup_delay:=30.0</code></td><td>20.0</td><td>Seconds to wait for the stand-up before SLAM and Nav2 start</td></tr>
+</table>
+<p>Example:</p>
+<pre>ros2 launch go2w_coverage coverage_demo.launch.py headless:=true cell_size:=0.8</pre>
+
+<h3>Watch the planner (Terminal 2, optional)</h3>
+<pre>export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+ros2 topic echo /coverage/status</pre>
+<p>The <code>export</code> line is required. The demo keeps ROS traffic on this machine so a Wi-Fi drop cannot freeze it, and other terminals need the same setting to see its topics. The topic prints a line such as <code>EXECUTING | requests 25 | covered 40 / 107 known free cells</code>.</p>
+
+<h3>Read the log (Terminal 1)</h3>
+<p>These lines show the on-demand loop. Point at them during the demo.</p>
+<pre>REACHED goal (3, 7) in 3.1 s
+PLAN request #3: goal (2, 7), 1 cells, 0.21 ms, 74 uncovered reachable</pre>
+<table>
+  <tr><th>Log word</th><th>Meaning</th></tr>
+  <tr><td><code>START</code></td><td>Map, TF and Nav2 are ready; coverage begins</td></tr>
+  <tr><td><code>PLAN request #n</code></td><td>Robot reached its goal and asked; the planner answered with a goal, path length and planning time</td></tr>
+  <tr><td><code>REACHED</code></td><td>Robot arrived at its goal; the next request follows at once</td></tr>
+  <tr><td><code>REPLAN</code></td><td>The goal turned out to be blocked in the updated map; a new goal is picked</td></tr>
+  <tr><td><code>FAILED</code> / <code>TIMEOUT</code></td><td>Nav2 could not reach the goal; it is retried once, then skipped</td></tr>
+  <tr><td><code>BLOCKED</code></td><td>A cell skipped after 2 failures</td></tr>
+  <tr><td><code>COMPLETE</code></td><td>No reachable uncovered cell is left; the report is saved</td></tr>
+</table>
+<p class="note">Messages from Nav2 such as <code>collision ahead</code>, <code>Controller patience exceeded</code> or <code>Running spin / backup</code> are its normal safety recovery near walls. The robot carries on afterwards.</p>
+
+<h3>Results</h3>
+<p>When the log prints <code>COMPLETE</code>, the node saves a report folder:</p>
+<pre>ls ~/go2w_ws/coverage_logs/
+xdg-open ~/go2w_ws/coverage_logs/&lt;timestamp&gt;/coverage_result.png</pre>
+<table>
+  <tr><th>File</th><th>Contents</th></tr>
+  <tr><td><code>coverage_result.png</code></td><td>SLAM map, covered cells and the robot's trajectory; ready for a slide</td></tr>
+  <tr><td><code>events.csv</code></td><td>Every plan request, goal reached and failure, with times</td></tr>
+  <tr><td><code>coverage_grid.npy</code></td><td>Final coverage grid as a NumPy array</td></tr>
+</table>
+
+<h3>Stop it</h3>
+<p>Press Ctrl+C in Terminal 1. This stops Gazebo, SLAM, Nav2, the planner and RViz together.</p>
+
+<h2>Task 2: 2D grid animation (no Gazebo)</h2>
+<p>The same algorithm runs in the same room at 0.5 m cells and finishes in about 30 s. Use it to explain the idea, or as a backup if the simulator has trouble.</p>
+<pre>ros2 run go2w_coverage grid_demo</pre>
+<p>A window opens and animates one robot exploring the room. The robot senses 2 m around itself, moves one cell per step, and asks for a new plan only when it reaches its goal.</p>
+<table>
+  <tr><th>Colour / marker</th><th>Meaning</th></tr>
+  <tr><td>Grey</td><td>Unknown, not sensed yet</td></tr>
+  <tr><td>Black</td><td>Obstacle</td></tr>
+  <tr><td>White</td><td>Free, not visited</td></tr>
+  <tr><td>Green</td><td>Covered</td></tr>
+  <tr><td>Red dot</td><td>Robot</td></tr>
+  <tr><td>Dashed yellow line + star</td><td>Current path and goal</td></tr>
+  <tr><td>Blue line</td><td>Robot trajectory</td></tr>
+</table>
+<p>When it ends, the terminal prints cells covered, moves, revisits, plan requests and planning time. A verified run covered 368 of 368 free cells in 425 moves, at about 0.6 ms per plan.</p>
+
+<h3>Options</h3>
+<table>
+  <tr><th>Option</th><th>Default</th><th>Effect</th></tr>
+  <tr><td><code>--verbose</code></td><td>off</td><td>Prints every plan request in the terminal</td></tr>
+  <tr><td><code>--fps 6</code></td><td>12</td><td>Animation speed; lower is easier to narrate</td></tr>
+  <tr><td><code>--range 3.0</code></td><td>2.0</td><td>Sensing range in metres</td></tr>
+  <tr><td><code>--cell 0.25</code></td><td>0.5</td><td>Cell size in metres</td></tr>
+  <tr><td><code>--save ~/coverage.gif</code></td><td>none</td><td>Saves the animation (<code>.gif</code> or <code>.mp4</code>) and a final PNG</td></tr>
+  <tr><td><code>--headless</code></td><td>off</td><td>No window; use with <code>--save</code></td></tr>
+</table>
+<p>Examples:</p>
+<pre>ros2 run go2w_coverage grid_demo --fps 6 --verbose
+ros2 run go2w_coverage grid_demo --headless --save ~/coverage.gif</pre>
+
+<h2>Meeting flow and results</h2>
+<p>Show the idea with the 2D animation first, then the live robot, then the numbers.</p>
+<ol>
+  <li><b>Before the meeting:</b> start Task 1 about 15 minutes early, or keep a finished <code>coverage_result.png</code>.</li>
+  <li><b>Explain the idea:</b> run <code>ros2 run go2w_coverage grid_demo --fps 6 --verbose</code>. The map starts unknown, a plan is requested only on reaching a goal, and coverage stops when nothing reachable is left.</li>
+  <li><b>Show the robot:</b> switch to Task 1 in RViz and point at the <code>REACHED</code> → <code>PLAN request</code> lines.</li>
+  <li><b>Close with the numbers</b> below and the result image.</li>
+</ol>
+<table>
+  <tr><th>Measure</th><th>2D grid demo</th><th>Gazebo Go2-W run</th></tr>
+  <tr><td>Cell size</td><td>0.5 m</td><td>1.0 m</td></tr>
+  <tr><td>Cells covered</td><td>368 / 368</td><td>107 / 107 reachable</td></tr>
+  <tr><td>Plan requests</td><td>368</td><td>112</td></tr>
+  <tr><td>Planning time, total</td><td>213 ms</td><td>35 ms</td></tr>
+  <tr><td>Planning time per request</td><td>about 0.6 ms</td><td>about 0.3 ms</td></tr>
+  <tr><td>Run time</td><td>425 moves</td><td>about 15 min (893 s sim time)</td></tr>
+</table>
+<p>With one robot, the paper's speed-up over horizon-based planners cannot appear, because it comes from other robots moving while the planner works for the idle ones. This demo shows the on-demand request → plan → execute loop that the speed-up is built on.</p>
+
+<h2>Troubleshooting and limitations</h2>
+<table>
+  <tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
+  <tr><td><code>ros2 topic echo</code> shows nothing</td><td>The demo limits ROS discovery to this machine</td><td>Run <code>export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST</code> in that terminal first</td></tr>
+  <tr><td>Robot never starts moving; status says <code>waiting for Nav2</code></td><td>Nav2 or SLAM started before the robot finished standing</td><td>Relaunch with <code>startup_delay:=30.0</code></td></tr>
+  <tr><td>Topics clash or the robot jumps around</td><td>An old Gazebo or Nav2 session is still running</td><td>Ctrl+C every old launch; <code>pgrep -af "gz sim|ros2 launch"</code> should print nothing</td></tr>
+  <tr><td><code>collision ahead</code>, <code>spin</code>, <code>backup</code> in the log</td><td>Nav2 recovering near a wall</td><td>None needed; the robot carries on. Goal points are shifted to keep 0.6 m from walls</td></tr>
+  <tr><td>Log says <code>outside the coverage area</code></td><td>Robot pose is outside the 14 × 10 m grid, usually after a simulation or odometry fault</td><td>Restart the launch</td></tr>
+  <tr><td><code>package 'go2w_coverage' not found</code></td><td>Workspace not sourced</td><td>Run <code>source install/setup.bash</code></td></tr>
+</table>
+<p>Known limitations:</p>
+<ul>
+  <li><b>SLAM drift on the east side.</b> In the verified run the map drifted in the upper-right room, so some cells looked blocked and were never offered as goals. "100%" means 100% of the cells the map showed as reachable.</li>
+  <li><b>The wall-clearance fix is not yet tested in Gazebo.</b> It was checked offline only. Do one full run before the meeting.</li>
+  <li><b>One robot only.</b> Collision avoidance between robots' paths, part of the paper's multi-robot planner, is not implemented.</li>
+</ul>
+
+</body>
+</html>

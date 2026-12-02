@@ -1,0 +1,22 @@
+{
+  "label": "baseline",
+  "settings": {
+    "algorithm": "ours",
+    "turn_cost": 0.0,
+    "preplan": false,
+    "max_run": 0,
+    "goal_clearance": 0.0,
+    "cell_size": 1.0
+  },
+  "total_time_s": 722.7,
+  "cells_covered": 105,
+  "coverage_pct": 100.0,
+  "plan_requests": 122,
+  "early_requests": 0,
+  "planning_ms_total": 45.7,
+  "distance_m": 160.3,
+  "avg_speed_mps": 0.222,
+  "stopped_time_s": 202.8,
+  "nav_failures": 0,
+  "cells_skipped": 0
+}

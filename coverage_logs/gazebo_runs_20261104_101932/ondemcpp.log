@@ -1,0 +1,1507 @@
+[INFO] [launch]: All log files can be found below /home/dell/.ros/log/2026-11-04-10-19-37-854625-dell-Alienware-18-Area-51-AA18250-11952
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [11962]
+[INFO] [robot_state_publisher-2]: process started with pid [11963]
+[INFO] [parameter_bridge-3]: process started with pid [11964]
+[INFO] [twist_to_stamped.py-4]: process started with pid [11966]
+[INFO] [ekf_node-5]: process started with pid [11967]
+[ekf_node-5] [INFO] [1793767778.236171642] [ekf_filter_node]: Waiting for clock to start...
+[robot_state_publisher-2] [INFO] [1793767778.241248004] [robot_state_publisher]: Robot initialized
+[gazebo-1] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/home/dell/go2w_ws/install/go2w_config/share/go2w_config/worlds/go2w_room.world[0m[1;32m].[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/default/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/default/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/default/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/default/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/default/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/default/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/default/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/default/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/default/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/default/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/default/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/default/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/default/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/default/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/default[0m[1;32m/control], [[0m[1;32m/world/default[0m[1;32m/control/state] and [[0m[1;32m/world/default[0m[1;32m/playback/control][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mdefault[0m[1;32m] initialized with [[0m[1;32m1ms[0m[1;32m] physics profile.[0m[1;32m[0m
+[parameter_bridge-3] [INFO] [1793767779.243240146] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1793767779.246088914] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1793767779.248993700] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/lidar/points (gz.msgs.PointCloudPacked) -> /lidar/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1793767779.249578259] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1793767779.250173801] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1793767779.250641881] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[INFO] [create-6]: process started with pid [12045]
+[create-6] [INFO] [1793767781.217270837] [ros_gz_sim]: Requesting list of world names.
+[create-6] [INFO] [1793767781.419541452] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[create-6] [INFO] [1793767781.431443584] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/default/scene/info[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/default/scene/deletion[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/default/state[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base"]/sensor[@name="camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base"]/sensor[@name="imu_sensor"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base"]/sensor[@name="laser_2d"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base"]/sensor[@name="unitree_lidar_l1"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [create-6]: process has finished cleanly [pid 12045]
+[INFO] [spawner-7]: process started with pid [12067]
+[gazebo-1] [INFO] [1793767781.570594767] [gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1793767781.581037771] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1793767781.581050419] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1793767781.585584916] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1793767781.585656454] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1793767781.744650634] [controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1793767781.744718513] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1793767781.749629882] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1793767781.749697027] [gz_ros_control]: Loading joint: FL_hip_joint
+[gazebo-1] [INFO] [1793767781.749703750] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749708455] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749713899] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749718872] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749724767] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749730494] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749732862] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749753085] [gz_ros_control]: Loading joint: FL_thigh_joint
+[gazebo-1] [INFO] [1793767781.749755737] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749757880] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749760398] [gz_ros_control]: 			 found initial value: 1.014354
+[gazebo-1] [INFO] [1793767781.749762910] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749765748] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749767818] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749769806] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749783319] [gz_ros_control]: Loading joint: FL_calf_joint
+[gazebo-1] [INFO] [1793767781.749785857] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749787957] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749790183] [gz_ros_control]: 			 found initial value: -2.028707
+[gazebo-1] [INFO] [1793767781.749792584] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749794669] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749797627] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749799673] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749811697] [gz_ros_control]: Loading joint: FL_foot_joint
+[gazebo-1] [INFO] [1793767781.749815998] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749818266] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749820218] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749822770] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749824902] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749827322] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749829527] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749831821] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749842904] [gz_ros_control]: Loading joint: FR_hip_joint
+[gazebo-1] [INFO] [1793767781.749845366] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749847542] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749849569] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749851773] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749853859] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749855964] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749858014] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749869363] [gz_ros_control]: Loading joint: FR_thigh_joint
+[gazebo-1] [INFO] [1793767781.749871805] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749874069] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749876199] [gz_ros_control]: 			 found initial value: 1.014354
+[gazebo-1] [INFO] [1793767781.749878686] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749881957] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749884187] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749886188] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749896917] [gz_ros_control]: Loading joint: FR_calf_joint
+[gazebo-1] [INFO] [1793767781.749899201] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749915497] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749918363] [gz_ros_control]: 			 found initial value: -2.028707
+[gazebo-1] [INFO] [1793767781.749920830] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749922895] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749924971] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749927068] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749937486] [gz_ros_control]: Loading joint: FR_foot_joint
+[gazebo-1] [INFO] [1793767781.749941222] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749943473] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749945637] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749947950] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749949818] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749952029] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749954207] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749956096] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749966296] [gz_ros_control]: Loading joint: RL_hip_joint
+[gazebo-1] [INFO] [1793767781.749968635] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749970585] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749972481] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.749974763] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.749976823] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749980733] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.749982699] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.749993213] [gz_ros_control]: Loading joint: RL_thigh_joint
+[gazebo-1] [INFO] [1793767781.749995723] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.749997773] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.749999898] [gz_ros_control]: 			 found initial value: 1.014354
+[gazebo-1] [INFO] [1793767781.750002154] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750004337] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750006251] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750008234] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750017964] [gz_ros_control]: Loading joint: RL_calf_joint
+[gazebo-1] [INFO] [1793767781.750020337] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.750022273] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.750024203] [gz_ros_control]: 			 found initial value: -2.028707
+[gazebo-1] [INFO] [1793767781.750026435] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750028530] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750032563] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750034474] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750044386] [gz_ros_control]: Loading joint: RL_foot_joint
+[gazebo-1] [INFO] [1793767781.750046686] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.750048697] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.750050880] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.750053224] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750056561] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.750058845] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750060965] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750063282] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750074771] [gz_ros_control]: Loading joint: RR_hip_joint
+[gazebo-1] [INFO] [1793767781.750077241] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.750079421] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.750081361] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.750083607] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750085551] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750087537] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750089457] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750102074] [gz_ros_control]: Loading joint: RR_thigh_joint
+[gazebo-1] [INFO] [1793767781.750104391] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.750106461] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.750108436] [gz_ros_control]: 			 found initial value: 1.014354
+[gazebo-1] [INFO] [1793767781.750110803] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750112714] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750114787] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750119845] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750132279] [gz_ros_control]: Loading joint: RR_calf_joint
+[gazebo-1] [INFO] [1793767781.750134702] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.750136786] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.750138803] [gz_ros_control]: 			 found initial value: -2.028707
+[gazebo-1] [INFO] [1793767781.750141136] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750144727] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750146778] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750148711] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750158697] [gz_ros_control]: Loading joint: RR_foot_joint
+[gazebo-1] [INFO] [1793767781.750161008] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793767781.750163046] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793767781.750164990] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.750167453] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750169296] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1793767781.750171538] [gz_ros_control]: 		 effort
+[gazebo-1] [INFO] [1793767781.750173538] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793767781.750175436] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793767781.750236707] [gz_ros_control]: Loading sensor: imu_sensor
+[gazebo-1] [INFO] [1793767781.750239738] [gz_ros_control]: 	State:
+[gazebo-1] [WARN] [1793767781.750242463] [gz_ros_control]: IMU sensor 'imu_sensor' not found in hardware_info, skipping.
+[gazebo-1] [INFO] [1793767781.750336958] [controller_manager]: Initialize hardware 'gazebo_ros2_control' 
+[gazebo-1] [WARN] [1793767781.750355433] [controller_manager.hardware_component.system.gazebo_ros2_control]: Executor is not available during hardware component initialization for 'gazebo_ros2_control'. Skipping node creation!
+[gazebo-1] [INFO] [1793767781.750426384] [controller_manager]: Successful initialization of hardware 'gazebo_ros2_control'
+[gazebo-1] [INFO] [1793767781.750593387] [controller_manager]: Activating component 'gazebo_ros2_control'.
+[gazebo-1] [INFO] [1793767781.750605939] [resource_manager]: 'configure' hardware 'gazebo_ros2_control' 
+[gazebo-1] [INFO] [1793767781.750609459] [gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1793767781.750612468] [resource_manager]: Successful 'configure' of hardware 'gazebo_ros2_control'
+[gazebo-1] [INFO] [1793767781.750622325] [resource_manager]: 'activate' hardware 'gazebo_ros2_control' 
+[gazebo-1] [INFO] [1793767781.750633949] [resource_manager]: Successful 'activate' of hardware 'gazebo_ros2_control'
+[gazebo-1] [WARN] [1793767781.750696385] [controller_manager]: Component 'gazebo_ros2_control' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1793767781.750701516] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[spawner-7] [INFO] [1793767781.772482235] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-7] [INFO] [1793767782.029287059] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_zj2982sh']" for joint_state_broadcaster
+[gazebo-1] [INFO] [1793767782.111147230] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1793767782.111205493] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1793767782.121173690] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml -p use_sim_time:=true --params-file /tmp/launch_params_zj2982sh --param use_sim_time:=true 
+[spawner-7] [INFO] [1793767782.127536596] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1793767782.127978835] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1793767782.128078276] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1793767782.217087511] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [WARN] [1793767783.613405462] [gz_ros_control]:  Desired controller update period (0.005 s) is slower than the gazebo simulation period (0.001 s).
+[gazebo-1] [INFO] [1793767783.614072502] [controller_manager]: Successfully switched controllers!
+[gazebo-1] libEGL warning: pci id for fd 93: 10de:2d59, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 95: 10de:2d59, driver (null)
+[gazebo-1] pci id for fd 96: 10de:2d59, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 93: 10de:2d59, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 95: 10de:2d59, driver (null)
+[gazebo-1] pci id for fd 96: 10de:2d59, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 93: 10de:2d59, driver (null)
+[gazebo-1] 
+[gazebo-1] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[spawner-7] [INFO] [1793767786.475029718] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[gazebo-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[INFO] [spawner-7]: process has finished cleanly [pid 12067]
+[INFO] [spawner-8]: process started with pid [12200]
+[spawner-8] [INFO] [1793767786.838909666] [spawner_joint_group_effort_controller]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-8] [INFO] [1793767787.100680676] [spawner_joint_group_effort_controller]: Setting controller param "params_file" to "['/home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml', '/tmp/launch_params_wt8p58_e']" for joint_group_effort_controller
+[gazebo-1] [INFO] [1793767787.106756268] [controller_manager]: Loading controller : 'joint_group_effort_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1793767787.106782292] [controller_manager]: Loading controller 'joint_group_effort_controller'
+[gazebo-1] [INFO] [1793767787.113193819] [controller_manager]: Controller 'joint_group_effort_controller' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml -p use_sim_time:=true --params-file /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml --params-file /tmp/launch_params_wt8p58_e --param use_sim_time:=true 
+[spawner-8] [INFO] [1793767787.124360661] [spawner_joint_group_effort_controller]: Loaded joint_group_effort_controller
+[gazebo-1] [INFO] [1793767787.124872245] [controller_manager]: Configuring controller: 'joint_group_effort_controller'
+[gazebo-1] [INFO] [1793767787.125019133] [joint_group_effort_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] Using the legacy anti-windup technique is deprecated. This option will be removed by the ROS 2 Kilted Kaiju release.
+[gazebo-1] [INFO] [1793767787.125071049] [joint_group_effort_controller]: Command interfaces are [effort] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1793767787.125086991] [joint_group_effort_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1793767787.126386548] [joint_group_effort_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1793767787.129579679] [joint_group_effort_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1793767787.134254924] [controller_manager]: Activating controllers: [ joint_group_effort_controller ]
+[gazebo-1] [INFO] [1793767787.138902283] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1793767787.144381178] [spawner_joint_group_effort_controller]: Configured and activated joint_group_effort_controller
+[INFO] [spawner-8]: process has finished cleanly [pid 12200]
+[INFO] [stand_pose.py-9]: process started with pid [12216]
+[stand_pose.py-9] [INFO] [1793767787.478068294] [stand_pose]: Waiting for leg controller on /joint_group_effort_controller/joint_trajectory
+[stand_pose.py-9] [INFO] [1793767788.450341889] [stand_pose]: Sent stand pose (1)
+[stand_pose.py-9] [INFO] [1793767789.450376193] [stand_pose]: Sent stand pose (2)
+[stand_pose.py-9] [INFO] [1793767790.450313507] [stand_pose]: Sent stand pose (3)
+[stand_pose.py-9] [INFO] [1793767793.452300609] [stand_pose]: Robot standing; stand_pose done
+[INFO] [stand_pose.py-9]: process has finished cleanly [pid 12216]
+[INFO] [spawner-10]: process started with pid [12249]
+[spawner-10] [INFO] [1793767793.792734452] [spawner_diff_drive_controller]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-10] [INFO] [1793767794.054862648] [spawner_diff_drive_controller]: Setting controller param "params_file" to "['/home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml', '/tmp/launch_params_10dsb9fa']" for diff_drive_controller
+[gazebo-1] [INFO] [1793767794.061173158] [controller_manager]: Loading controller : 'diff_drive_controller' of type 'diff_drive_controller/DiffDriveController'
+[gazebo-1] [INFO] [1793767794.061202527] [controller_manager]: Loading controller 'diff_drive_controller'
+[gazebo-1] [INFO] [1793767794.071574469] [controller_manager]: Controller 'diff_drive_controller' node arguments: --ros-args --params-file /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml -p use_sim_time:=true --params-file /home/dell/go2w_ws/install/go2w_description/share/go2w_description/config/joint_controller_harmonic.yaml --params-file /tmp/launch_params_10dsb9fa --param use_sim_time:=true 
+[spawner-10] [INFO] [1793767794.077638798] [spawner_diff_drive_controller]: Loaded diff_drive_controller
+[gazebo-1] [INFO] [1793767794.078133575] [controller_manager]: Configuring controller: 'diff_drive_controller'
+[gazebo-1] [INFO] [1793767794.082846911] [controller_manager]: Activating controllers: [ diff_drive_controller ]
+[gazebo-1] [INFO] [1793767794.086962931] [controller_manager]: Successfully switched controllers!
+[spawner-10] [INFO] [1793767794.092606007] [spawner_diff_drive_controller]: Configured and activated diff_drive_controller
+[INFO] [spawner-10]: process has finished cleanly [pid 12249]
+[INFO] [async_slam_toolbox_node-11]: process started with pid [12291]
+[INFO] [controller_server-12]: process started with pid [12292]
+[INFO] [smoother_server-13]: process started with pid [12293]
+[INFO] [planner_server-14]: process started with pid [12294]
+[INFO] [route_server-15]: process started with pid [12295]
+[INFO] [behavior_server-16]: process started with pid [12296]
+[INFO] [bt_navigator-17]: process started with pid [12297]
+[INFO] [waypoint_follower-18]: process started with pid [12298]
+[INFO] [velocity_smoother-19]: process started with pid [12299]
+[INFO] [collision_monitor-20]: process started with pid [12300]
+[INFO] [opennav_docking-21]: process started with pid [12301]
+[INFO] [lifecycle_manager-22]: process started with pid [12302]
+[INFO] [coverage_node-23]: process started with pid [12303]
+[waypoint_follower-18] [INFO] [1793767798.721103551] [waypoint_follower]: 
+[waypoint_follower-18] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-18] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-18] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-22] [INFO] [1793767798.722396631] [lifecycle_manager_navigation]: Creating
+[waypoint_follower-18] [INFO] [1793767798.723479718] [waypoint_follower]: Creating
+[route_server-15] [INFO] [1793767798.724401290] [route_server]: 
+[route_server-15] 	route_server lifecycle node launched. 
+[route_server-15] 	Waiting on external lifecycle transitions to activate
+[route_server-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-16] [INFO] [1793767798.725511463] [behavior_server]: 
+[behavior_server-16] 	behavior_server lifecycle node launched. 
+[behavior_server-16] 	Waiting on external lifecycle transitions to activate
+[behavior_server-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-12] [INFO] [1793767798.725642700] [controller_server]: 
+[controller_server-12] 	controller_server lifecycle node launched. 
+[controller_server-12] 	Waiting on external lifecycle transitions to activate
+[controller_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-22] [INFO] [1793767798.726362217] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[bt_navigator-17] [INFO] [1793767798.727333591] [bt_navigator]: 
+[bt_navigator-17] 	bt_navigator lifecycle node launched. 
+[bt_navigator-17] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-13] [INFO] [1793767798.728690681] [smoother_server]: 
+[smoother_server-13] 	smoother_server lifecycle node launched. 
+[smoother_server-13] 	Waiting on external lifecycle transitions to activate
+[smoother_server-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-17] [INFO] [1793767798.729430947] [bt_navigator]: Creating
+[collision_monitor-20] [INFO] [1793767798.730489377] [collision_monitor]: 
+[collision_monitor-20] 	collision_monitor lifecycle node launched. 
+[collision_monitor-20] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-20] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-13] [INFO] [1793767798.730487479] [smoother_server]: Creating smoother server
+[controller_server-12] [INFO] [1793767798.730951885] [controller_server]: Creating controller server
+[opennav_docking-21] [INFO] [1793767798.731418804] [docking_server]: 
+[opennav_docking-21] 	docking_server lifecycle node launched. 
+[opennav_docking-21] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-21] [INFO] [1793767798.731484777] [docking_server]: Creating docking_server
+[planner_server-14] [INFO] [1793767798.733197233] [planner_server]: 
+[planner_server-14] 	planner_server lifecycle node launched. 
+[planner_server-14] 	Waiting on external lifecycle transitions to activate
+[planner_server-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-14] [INFO] [1793767798.733905346] [planner_server]: Creating
+[async_slam_toolbox_node-11] [INFO] [1793767798.734487332] [slam_toolbox]: Node using stack size 40000000
+[velocity_smoother-19] [INFO] [1793767798.735014937] [velocity_smoother]: 
+[velocity_smoother-19] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-19] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-12] [INFO] [1793767798.737061051] [local_costmap.local_costmap]: 
+[controller_server-12] 	local_costmap lifecycle node launched. 
+[controller_server-12] 	Waiting on external lifecycle transitions to activate
+[controller_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-12] [INFO] [1793767798.737780658] [local_costmap.local_costmap]: Creating Costmap
+[planner_server-14] [INFO] [1793767798.738355577] [global_costmap.global_costmap]: 
+[planner_server-14] 	global_costmap lifecycle node launched. 
+[planner_server-14] 	Waiting on external lifecycle transitions to activate
+[planner_server-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-14] [INFO] [1793767798.738535664] [global_costmap.global_costmap]: Creating Costmap
+[coverage_node-23] [INFO] [1793767798.816446392] [go2w_coverage]: coverage grid 10 x 14 cells of 1.0 m, origin (-7.0, -5.0) in "map"
+[async_slam_toolbox_node-11] [INFO] [1793767799.121187364] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-11] [INFO] [1793767799.130863216] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-11] [INFO] [1793767799.131073081] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-11] [INFO] [1793767799.144016217] [slam_toolbox]: Activating
+[async_slam_toolbox_node-11] [INFO] [1793767799.261325277] [slam_toolbox]: Message Filter dropping message: frame 'laser' at time 13.700 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-11] Registering sensor: [Custom Described Lidar]
+[lifecycle_manager-22] [INFO] [1793767799.643873483] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-22] [INFO] [1793767799.643905338] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-12] [INFO] [1793767799.645609782] [controller_server]: Configuring controller interface
+[controller_server-12] [INFO] [1793767799.645631112] [controller_server]: getting progress checker plugins..
+[controller_server-12] [INFO] [1793767799.645728620] [controller_server]: getting goal checker plugins..
+[controller_server-12] [INFO] [1793767799.645777446] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-12] [INFO] [1793767799.645799161] [local_costmap.local_costmap]: Configuring
+[controller_server-12] [INFO] [1793767799.650691537] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-12] [INFO] [1793767799.655162091] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-12] [INFO] [1793767799.657402497] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-12] [INFO] [1793767799.657423988] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-12] [INFO] [1793767799.657835382] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-12] [INFO] [1793767799.670411820] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-12] [INFO] [1793767799.670580633] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-12] [INFO] [1793767799.671138074] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-12] [INFO] [1793767799.671314654] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-12] [INFO] [1793767799.672291686] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-12] [INFO] [1793767799.674708972] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-22] [INFO] [1793767799.678640915] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-13] [INFO] [1793767799.678768829] [smoother_server]: Configuring smoother server
+[smoother_server-13] [INFO] [1793767799.685704100] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-13] [INFO] [1793767799.685882164] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-22] [INFO] [1793767799.688265304] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-14] [INFO] [1793767799.688401543] [planner_server]: Configuring
+[planner_server-14] [INFO] [1793767799.688422095] [global_costmap.global_costmap]: Configuring
+[planner_server-14] [INFO] [1793767799.691641231] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-14] [INFO] [1793767799.693270882] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-14] [INFO] [1793767799.694004979] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-14] [INFO] [1793767799.694013997] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-14] [INFO] [1793767799.694195892] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-14] [INFO] [1793767799.695728229] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-14] [INFO] [1793767799.695738902] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-14] [INFO] [1793767799.695920085] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-14] [INFO] [1793767799.705003167] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-14] [INFO] [1793767799.705025082] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793767799.705218851] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-22] [INFO] [1793767799.708888825] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[route_server-15] [INFO] [1793767799.709144741] [route_server]: Configuring
+[route_server-15] [INFO] [1793767799.724919945] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[route_server-15] [INFO] [1793767799.724944946] [route_server]: Configuring geojson graph file loader
+[route_server-15] [INFO] [1793767799.724949958] [route_server]: No graph file provided to load yet.
+[route_server-15] [INFO] [1793767799.726333683] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[route_server-15] [INFO] [1793767799.726349478] [route_server]: Configuring distance scorer.
+[route_server-15] [INFO] [1793767799.726474342] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[route_server-15] [INFO] [1793767799.726480369] [route_server]: Configuring costmap scorer.
+[route_server-15] [INFO] [1793767799.728089154] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[route_server-15] [INFO] [1793767799.728105620] [route_server]: Configuring Adjust speed limit operation.
+[route_server-15] [INFO] [1793767799.728694707] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[route_server-15] [INFO] [1793767799.728705311] [route_server]: Configuring Rerouting service operation.
+[route_server-15] [INFO] [1793767799.729434219] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[route_server-15] [INFO] [1793767799.729486885] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[lifecycle_manager-22] [INFO] [1793767799.731008660] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-16] [INFO] [1793767799.731128823] [behavior_server]: Configuring
+[behavior_server-16] [INFO] [1793767799.733033023] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-16] [INFO] [1793767799.733928007] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-16] [INFO] [1793767799.734779535] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-16] [INFO] [1793767799.735538196] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-16] [INFO] [1793767799.737206305] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-16] [INFO] [1793767799.741398482] [behavior_server]: Configuring spin
+[behavior_server-16] [INFO] [1793767799.743531606] [behavior_server]: Configuring backup
+[behavior_server-16] [INFO] [1793767799.744873796] [behavior_server]: Configuring drive_on_heading
+[behavior_server-16] [INFO] [1793767799.746277163] [behavior_server]: Configuring assisted_teleop
+[behavior_server-16] [INFO] [1793767799.749317834] [behavior_server]: Configuring wait
+[lifecycle_manager-22] [INFO] [1793767799.751065214] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-19] [INFO] [1793767799.751208119] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-22] [INFO] [1793767799.752708206] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-20] [INFO] [1793767799.752823929] [collision_monitor]: Configuring
+[collision_monitor-20] [INFO] [1793767799.755160844] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-20] [INFO] [1793767799.756653611] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[collision_monitor-20] [INFO] [1793767799.756792597] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[collision_monitor-20] [INFO] [1793767799.757039085] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[lifecycle_manager-22] [INFO] [1793767799.762419954] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-17] [INFO] [1793767799.762557831] [bt_navigator]: Configuring
+[bt_navigator-17] [INFO] [1793767799.766174942] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-17] [INFO] [1793767799.824192660] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-22] [INFO] [1793767799.837349152] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-18] [INFO] [1793767799.837530027] [waypoint_follower]: Configuring
+[waypoint_follower-18] [INFO] [1793767799.847511380] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-22] [INFO] [1793767799.847929998] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[opennav_docking-21] [INFO] [1793767799.848077034] [docking_server]: Configuring docking_server
+[opennav_docking-21] [INFO] [1793767799.848247271] [docking_server]: Controller frequency set to 50.0000Hz
+[opennav_docking-21] [INFO] [1793767799.866369555] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[opennav_docking-21] [WARN] [1793767799.868560849] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[opennav_docking-21] [INFO] [1793767799.868587055] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[lifecycle_manager-22] [INFO] [1793767799.869610763] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-12] [INFO] [1793767799.869745763] [controller_server]: Activating
+[controller_server-12] [INFO] [1793767799.869770802] [local_costmap.local_costmap]: Activating
+[controller_server-12] [INFO] [1793767799.869776822] [local_costmap.local_costmap]: Checking transform
+[controller_server-12] [INFO] [1793767799.869897686] [local_costmap.local_costmap]: start
+[controller_server-12] [INFO] [1793767800.070537821] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-12] [INFO] [1793767800.070567456] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767800.175531666] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793767800.175560702] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-13] [INFO] [1793767800.175784263] [smoother_server]: Activating
+[smoother_server-13] [INFO] [1793767800.175805763] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767800.278108215] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793767800.278138152] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-14] [INFO] [1793767800.278366544] [planner_server]: Activating
+[planner_server-14] [INFO] [1793767800.278392816] [global_costmap.global_costmap]: Activating
+[planner_server-14] [INFO] [1793767800.278398290] [global_costmap.global_costmap]: Checking transform
+[planner_server-14] [INFO] [1793767800.278499929] [global_costmap.global_costmap]: start
+[planner_server-14] [INFO] [1793767801.148047893] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 198 at 0.050000 m/pix
+[planner_server-14] [INFO] [1793767801.329127838] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793767801.330110903] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767801.432575165] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793767801.432603897] [lifecycle_manager_navigation]: [34m[1mActivating route_server[0m[0m
+[route_server-15] [INFO] [1793767801.432935968] [route_server]: Activating
+[route_server-15] [INFO] [1793767801.433086324] [route_server]: Creating bond (route_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767801.536447733] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793767801.536476677] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-16] [INFO] [1793767801.536900399] [behavior_server]: Activating
+[behavior_server-16] [INFO] [1793767801.536918297] [behavior_server]: Activating spin
+[behavior_server-16] [INFO] [1793767801.536925274] [behavior_server]: Activating backup
+[behavior_server-16] [INFO] [1793767801.536930321] [behavior_server]: Activating drive_on_heading
+[behavior_server-16] [INFO] [1793767801.536934894] [behavior_server]: Activating assisted_teleop
+[behavior_server-16] [INFO] [1793767801.536939775] [behavior_server]: Activating wait
+[behavior_server-16] [INFO] [1793767801.536947160] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767801.640009806] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793767801.640046756] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-19] [INFO] [1793767801.640300451] [velocity_smoother]: Activating
+[velocity_smoother-19] [INFO] [1793767801.640347218] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767801.743300377] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-22] [INFO] [1793767801.743329208] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-20] [INFO] [1793767801.743565506] [collision_monitor]: Activating
+[collision_monitor-20] [INFO] [1793767801.743595461] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767801.846657859] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-22] [INFO] [1793767801.846685424] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-17] [INFO] [1793767801.846923811] [bt_navigator]: Activating
+[bt_navigator-17] [INFO] [1793767801.878212440] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767801.981073193] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-22] [INFO] [1793767801.981103488] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-18] [INFO] [1793767801.981364237] [waypoint_follower]: Activating
+[waypoint_follower-18] [INFO] [1793767801.981387442] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767802.085177818] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-22] [INFO] [1793767802.085206663] [lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[opennav_docking-21] [INFO] [1793767802.085482288] [docking_server]: Activating docking_server
+[opennav_docking-21] [INFO] [1793767802.089165084] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793767802.191752239] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793767802.191780426] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-22] [INFO] [1793767802.191785953] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[coverage_node-23] [INFO] [1793767806.206439440] [go2w_coverage]: [t=    0.0s] START map, TF and Nav2 ready
+[coverage_node-23] [INFO] [1793767806.217864946] [go2w_coverage]: [t=    0.0s] PLAN request #1: goal (6, 7), 1 cells, 0.12 ms, 7 uncovered reachable
+[bt_navigator-17] [INFO] [1793767806.218489890] [bt_navigator]: Begin navigating from current location through 1 poses to (0.50, 1.50)
+[controller_server-12] [INFO] [1793767806.239232343] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793767806.239259529] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-12] [WARN] [1793767806.239266565] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[planner_server-14] [INFO] [1793767809.278588777] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 198 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767809.289347174] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767810.739372017] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767810.768713645] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767810.769411143] [go2w_coverage]: [t=    4.6s] REACHED goal (6, 7) in 4.6 s
+[coverage_node-23] [INFO] [1793767810.770111759] [go2w_coverage]: [t=    4.6s] PLAN request #2: goal (7, 7), 1 cells, 0.47 ms, 46 uncovered reachable
+[bt_navigator-17] [INFO] [1793767810.770394253] [bt_navigator]: Begin navigating from current location through 1 poses to (0.50, 2.50)
+[controller_server-12] [INFO] [1793767810.790808402] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767813.040929029] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767813.070548798] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767813.071001854] [go2w_coverage]: [t=    6.9s] REACHED goal (7, 7) in 2.3 s
+[coverage_node-23] [INFO] [1793767813.071856744] [go2w_coverage]: [t=    6.9s] PLAN request #3: goal (7, 6), 1 cells, 0.62 ms, 65 uncovered reachable
+[bt_navigator-17] [INFO] [1793767813.072094688] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.50, 2.50)
+[controller_server-12] [INFO] [1793767813.092498691] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767813.278591367] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 198 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767816.142572806] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767817.092595002] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767817.122250091] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767817.122811605] [go2w_coverage]: [t=   10.9s] REACHED goal (7, 6) in 4.1 s
+[coverage_node-23] [INFO] [1793767817.124002617] [go2w_coverage]: [t=   10.9s] PLAN request #4: goal (7, 5), 1 cells, 0.91 ms, 69 uncovered reachable
+[bt_navigator-17] [INFO] [1793767817.124341309] [bt_navigator]: Begin navigating from current location through 1 poses to (-1.50, 2.50)
+[controller_server-12] [INFO] [1793767817.144758223] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767819.278591493] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 198 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767819.494885182] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767819.524509927] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767819.525043656] [go2w_coverage]: [t=   13.3s] REACHED goal (7, 5) in 2.4 s
+[coverage_node-23] [INFO] [1793767819.526002518] [go2w_coverage]: [t=   13.3s] PLAN request #5: goal (6, 5), 1 cells, 0.72 ms, 78 uncovered reachable
+[bt_navigator-17] [INFO] [1793767819.526246142] [bt_navigator]: Begin navigating from current location through 1 poses to (-1.50, 1.50)
+[controller_server-12] [INFO] [1793767819.546681024] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767822.596785729] [controller_server]: Passing new path to controller.
+[planner_server-14] [INFO] [1793767823.278586973] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 199 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767823.546804875] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767823.576406163] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767823.576812980] [go2w_coverage]: [t=   17.4s] REACHED goal (6, 5) in 4.1 s
+[coverage_node-23] [INFO] [1793767823.577768017] [go2w_coverage]: [t=   17.4s] PLAN request #6: goal (5, 5), 1 cells, 0.73 ms, 77 uncovered reachable
+[bt_navigator-17] [INFO] [1793767823.577957662] [bt_navigator]: Begin navigating from current location through 1 poses to (-1.50, 0.50)
+[controller_server-12] [INFO] [1793767823.598464478] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767825.998593146] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767826.028122068] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767826.028615476] [go2w_coverage]: [t=   19.8s] REACHED goal (5, 5) in 2.4 s
+[coverage_node-23] [INFO] [1793767826.029958041] [go2w_coverage]: [t=   19.8s] PLAN request #7: goal (4, 5), 1 cells, 1.05 ms, 77 uncovered reachable
+[bt_navigator-17] [INFO] [1793767826.030369322] [bt_navigator]: Begin navigating from current location through 1 poses to (-1.50, -0.50)
+[controller_server-12] [INFO] [1793767826.050773595] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767827.278590651] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 199 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767828.250905222] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767828.280530967] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767828.280953680] [go2w_coverage]: [t=   22.1s] REACHED goal (4, 5) in 2.3 s
+[coverage_node-23] [INFO] [1793767828.282310825] [go2w_coverage]: [t=   22.1s] PLAN request #8: goal (4, 4), 1 cells, 1.05 ms, 78 uncovered reachable
+[bt_navigator-17] [INFO] [1793767828.282587177] [bt_navigator]: Begin navigating from current location through 1 poses to (-2.50, -0.50)
+[controller_server-12] [INFO] [1793767828.303132389] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767829.278592339] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 278 X 199 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767831.353237270] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767832.753253045] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767832.782739456] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767832.783184746] [go2w_coverage]: [t=   26.6s] REACHED goal (4, 4) in 4.5 s
+[coverage_node-23] [INFO] [1793767832.784159001] [go2w_coverage]: [t=   26.6s] PLAN request #9: goal (4, 3), 1 cells, 0.76 ms, 78 uncovered reachable
+[bt_navigator-17] [INFO] [1793767832.784396152] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.50, -0.50)
+[controller_server-12] [INFO] [1793767832.804772264] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767833.278586409] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 199 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767835.054900981] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767835.084550865] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767835.084995237] [go2w_coverage]: [t=   28.9s] REACHED goal (4, 3) in 2.3 s
+[coverage_node-23] [INFO] [1793767835.085991878] [go2w_coverage]: [t=   28.9s] PLAN request #10: goal (4, 2), 1 cells, 0.77 ms, 78 uncovered reachable
+[bt_navigator-17] [INFO] [1793767835.086232284] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.50, -0.50)
+[controller_server-12] [INFO] [1793767835.106640215] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767837.356764390] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767837.386373488] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767837.386787001] [go2w_coverage]: [t=   31.2s] REACHED goal (4, 2) in 2.3 s
+[coverage_node-23] [INFO] [1793767837.388141878] [go2w_coverage]: [t=   31.2s] PLAN request #11: goal (4, 1), 1 cells, 1.06 ms, 77 uncovered reachable
+[bt_navigator-17] [INFO] [1793767837.388402574] [bt_navigator]: Begin navigating from current location through 1 poses to (-5.50, -0.50)
+[controller_server-12] [INFO] [1793767837.408791158] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767839.658912627] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767839.688555332] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767839.688979168] [go2w_coverage]: [t=   33.5s] REACHED goal (4, 1) in 2.3 s
+[coverage_node-23] [INFO] [1793767839.690302799] [go2w_coverage]: [t=   33.5s] PLAN request #12: goal (4, 0), 1 cells, 1.03 ms, 76 uncovered reachable
+[bt_navigator-17] [INFO] [1793767839.690746388] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.30, -0.50)
+[controller_server-12] [INFO] [1793767839.711159679] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767841.611285023] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767841.640901639] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767841.641356990] [go2w_coverage]: [t=   35.4s] REACHED goal (4, 0) in 2.0 s
+[coverage_node-23] [INFO] [1793767841.642336690] [go2w_coverage]: [t=   35.4s] PLAN request #13: goal (5, 0), 1 cells, 0.75 ms, 75 uncovered reachable
+[bt_navigator-17] [INFO] [1793767841.642693132] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.30, 0.50)
+[controller_server-12] [INFO] [1793767841.663162186] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767844.713268633] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767846.063287213] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767846.092840914] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767846.093414306] [go2w_coverage]: [t=   39.9s] REACHED goal (5, 0) in 4.5 s
+[coverage_node-23] [INFO] [1793767846.094778464] [go2w_coverage]: [t=   39.9s] PLAN request #14: goal (6, 0), 1 cells, 1.05 ms, 74 uncovered reachable
+[bt_navigator-17] [INFO] [1793767846.095366524] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.30, 1.50)
+[controller_server-12] [INFO] [1793767846.105924112] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767847.278588212] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 200 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767848.406046333] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767848.435522839] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767848.435868994] [go2w_coverage]: [t=   42.2s] REACHED goal (6, 0) in 2.3 s
+[coverage_node-23] [INFO] [1793767848.436861085] [go2w_coverage]: [t=   42.2s] PLAN request #15: goal (7, 0), 1 cells, 0.76 ms, 73 uncovered reachable
+[bt_navigator-17] [INFO] [1793767848.437204942] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.30, 2.50)
+[controller_server-12] [INFO] [1793767848.457597058] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767850.757723658] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767850.787345313] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767850.787854579] [go2w_coverage]: [t=   44.6s] REACHED goal (7, 0) in 2.4 s
+[coverage_node-23] [INFO] [1793767850.788816567] [go2w_coverage]: [t=   44.6s] PLAN request #16: goal (8, 0), 1 cells, 0.75 ms, 72 uncovered reachable
+[bt_navigator-17] [INFO] [1793767850.789149433] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.35, 3.50)
+[controller_server-12] [INFO] [1793767850.809540312] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767853.109662488] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767853.139305779] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767853.139915300] [go2w_coverage]: [t=   46.9s] REACHED goal (8, 0) in 2.4 s
+[coverage_node-23] [INFO] [1793767853.141284055] [go2w_coverage]: [t=   46.9s] PLAN request #17: goal (9, 0), 1 cells, 1.07 ms, 71 uncovered reachable
+[bt_navigator-17] [INFO] [1793767853.141698349] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.30, 4.35)
+[controller_server-12] [INFO] [1793767853.162353770] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767855.062481590] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767855.091858698] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767855.092680710] [go2w_coverage]: [t=   48.9s] REACHED goal (9, 0) in 2.0 s
+[coverage_node-23] [INFO] [1793767855.094045066] [go2w_coverage]: [t=   48.9s] PLAN request #18: goal (9, 1), 1 cells, 1.05 ms, 70 uncovered reachable
+[bt_navigator-17] [INFO] [1793767855.094499513] [bt_navigator]: Begin navigating from current location through 1 poses to (-5.50, 4.35)
+[controller_server-12] [INFO] [1793767855.104891075] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767858.154993285] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767858.755014362] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767858.784636988] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767858.785121361] [go2w_coverage]: [t=   52.6s] REACHED goal (9, 1) in 3.7 s
+[coverage_node-23] [INFO] [1793767858.786109974] [go2w_coverage]: [t=   52.6s] PLAN request #19: goal (9, 2), 1 cells, 0.76 ms, 69 uncovered reachable
+[bt_navigator-17] [INFO] [1793767858.786483724] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.50, 4.35)
+[controller_server-12] [INFO] [1793767858.807072842] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767861.257189717] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767861.286653792] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767861.287104601] [go2w_coverage]: [t=   55.1s] REACHED goal (9, 2) in 2.5 s
+[coverage_node-23] [INFO] [1793767861.288487425] [go2w_coverage]: [t=   55.1s] PLAN request #20: goal (9, 3), 1 cells, 1.07 ms, 68 uncovered reachable
+[bt_navigator-17] [INFO] [1793767861.288965357] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.50, 4.35)
+[controller_server-12] [INFO] [1793767861.309363220] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[async_slam_toolbox_node-11] W20261104 10:21:03.301905 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-12] [INFO] [1793767863.609485713] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767863.639116113] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767863.639750527] [go2w_coverage]: [t=   57.4s] REACHED goal (9, 3) in 2.3 s
+[coverage_node-23] [INFO] [1793767863.641175800] [go2w_coverage]: [t=   57.4s] PLAN request #21: goal (9, 4), 1 cells, 1.12 ms, 67 uncovered reachable
+[bt_navigator-17] [INFO] [1793767863.641592148] [bt_navigator]: Begin navigating from current location through 1 poses to (-2.50, 4.35)
+[controller_server-12] [INFO] [1793767863.662355005] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] W20261104 10:21:04.397183 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:04.899703 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:04.909834 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:05.401118 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:05.411051 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-12] [INFO] [1793767866.012478169] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767866.041804480] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767866.042483301] [go2w_coverage]: [t=   59.8s] REACHED goal (9, 4) in 2.4 s
+[coverage_node-23] [INFO] [1793767866.043856561] [go2w_coverage]: [t=   59.8s] PLAN request #22: goal (9, 5), 1 cells, 1.07 ms, 66 uncovered reachable
+[bt_navigator-17] [INFO] [1793767866.044279066] [bt_navigator]: Begin navigating from current location through 1 poses to (-1.50, 4.35)
+[controller_server-12] [INFO] [1793767866.064670623] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] W20261104 10:21:06.505055 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:07.009498 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:07.509126 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:08.010422 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-12] [INFO] [1793767868.264801015] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767868.294440507] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767868.294775643] [go2w_coverage]: [t=   62.1s] REACHED goal (9, 5) in 2.2 s
+[coverage_node-23] [INFO] [1793767868.295782272] [go2w_coverage]: [t=   62.1s] PLAN request #23: goal (9, 6), 1 cells, 0.75 ms, 65 uncovered reachable
+[bt_navigator-17] [INFO] [1793767868.296147205] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.50, 4.35)
+[controller_server-12] [INFO] [1793767868.316551327] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] W20261104 10:21:08.716058 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-14] [INFO] [1793767869.278595171] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 199 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767870.566671841] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767870.596302315] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767870.596709919] [go2w_coverage]: [t=   64.4s] REACHED goal (9, 6) in 2.3 s
+[coverage_node-23] [INFO] [1793767870.598120716] [go2w_coverage]: [t=   64.4s] PLAN request #24: goal (9, 7), 1 cells, 1.08 ms, 64 uncovered reachable
+[bt_navigator-17] [INFO] [1793767870.598556070] [bt_navigator]: Begin navigating from current location through 1 poses to (0.50, 4.35)
+[controller_server-12] [INFO] [1793767870.619061363] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767872.869178231] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767872.898718470] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767872.899413511] [go2w_coverage]: [t=   66.7s] REACHED goal (9, 7) in 2.3 s
+[coverage_node-23] [INFO] [1793767872.900391425] [go2w_coverage]: [t=   66.7s] PLAN request #25: goal (9, 8), 1 cells, 0.76 ms, 63 uncovered reachable
+[bt_navigator-17] [INFO] [1793767872.900723345] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, 4.35)
+[controller_server-12] [INFO] [1793767872.921134126] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767874.821252375] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767874.850877241] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767874.851587194] [go2w_coverage]: [t=   68.6s] REACHED goal (9, 8) in 2.0 s
+[coverage_node-23] [INFO] [1793767874.852932097] [go2w_coverage]: [t=   68.6s] PLAN request #26: goal (8, 8), 1 cells, 1.04 ms, 62 uncovered reachable
+[bt_navigator-17] [INFO] [1793767874.853349454] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, 3.50)
+[controller_server-12] [INFO] [1793767874.863738651] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767877.913835034] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767878.563856415] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767878.593514621] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767878.593845321] [go2w_coverage]: [t=   72.4s] REACHED goal (8, 8) in 3.7 s
+[coverage_node-23] [INFO] [1793767878.594833233] [go2w_coverage]: [t=   72.4s] PLAN request #27: goal (7, 8), 1 cells, 0.76 ms, 61 uncovered reachable
+[bt_navigator-17] [INFO] [1793767878.595235993] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, 2.50)
+[controller_server-12] [INFO] [1793767878.615647155] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767881.665750290] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767881.665849902] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767881.705409683] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767881.706006144] [go2w_coverage]: [t=   75.5s] REACHED goal (7, 8) in 3.1 s
+[coverage_node-23] [INFO] [1793767881.706982955] [go2w_coverage]: [t=   75.5s] PLAN request #28: goal (6, 8), 1 cells, 0.75 ms, 61 uncovered reachable
+[bt_navigator-17] [INFO] [1793767881.707351619] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, 1.50)
+[controller_server-12] [INFO] [1793767881.727779123] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767884.027900583] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767884.057509263] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767884.057925961] [go2w_coverage]: [t=   77.8s] REACHED goal (6, 8) in 2.4 s
+[coverage_node-23] [INFO] [1793767884.059253301] [go2w_coverage]: [t=   77.8s] PLAN request #29: goal (5, 8), 1 cells, 1.04 ms, 60 uncovered reachable
+[bt_navigator-17] [INFO] [1793767884.059505600] [bt_navigator]: Begin navigating from current location through 1 poses to (1.50, 0.50)
+[controller_server-12] [INFO] [1793767884.080028969] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] W20261104 10:21:24.818954 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-14] [INFO] [1793767885.278596100] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 200 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767886.330155118] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767886.359643656] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767886.359979574] [go2w_coverage]: [t=   80.1s] REACHED goal (5, 8) in 2.3 s
+[coverage_node-23] [INFO] [1793767886.360981494] [go2w_coverage]: [t=   80.1s] PLAN request #30: goal (4, 8), 1 cells, 0.77 ms, 59 uncovered reachable
+[bt_navigator-17] [INFO] [1793767886.361206465] [bt_navigator]: Begin navigating from current location through 1 poses to (1.50, -0.50)
+[controller_server-12] [INFO] [1793767886.381618984] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767888.681744404] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767888.711362618] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767888.712102992] [go2w_coverage]: [t=   82.5s] REACHED goal (4, 8) in 2.4 s
+[coverage_node-23] [INFO] [1793767888.713470411] [go2w_coverage]: [t=   82.5s] PLAN request #31: goal (3, 8), 1 cells, 1.06 ms, 58 uncovered reachable
+[bt_navigator-17] [INFO] [1793767888.713918977] [bt_navigator]: Begin navigating from current location through 1 poses to (1.50, -1.50)
+[controller_server-12] [INFO] [1793767888.734351306] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767890.934473331] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767890.964073672] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767890.964491619] [go2w_coverage]: [t=   84.7s] REACHED goal (3, 8) in 2.3 s
+[coverage_node-23] [INFO] [1793767890.965827234] [go2w_coverage]: [t=   84.7s] PLAN request #32: goal (2, 8), 1 cells, 1.05 ms, 58 uncovered reachable
+[bt_navigator-17] [INFO] [1793767890.966251627] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, -2.50)
+[controller_server-12] [INFO] [1793767890.986642468] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767893.286941243] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767893.316413049] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767893.317191556] [go2w_coverage]: [t=   87.1s] REACHED goal (2, 8) in 2.3 s
+[coverage_node-23] [INFO] [1793767893.318688422] [go2w_coverage]: [t=   87.1s] PLAN request #33: goal (1, 8), 1 cells, 1.19 ms, 70 uncovered reachable
+[bt_navigator-17] [INFO] [1793767893.319267649] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, -3.50)
+[controller_server-12] [INFO] [1793767893.339659035] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] W20261104 10:21:34.522037 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-11] W20261104 10:21:35.024079 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-14] [INFO] [1793767895.278589538] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 199 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767895.539780496] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767895.569427538] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767895.569897192] [go2w_coverage]: [t=   89.3s] REACHED goal (1, 8) in 2.2 s
+[coverage_node-23] [INFO] [1793767895.571439979] [go2w_coverage]: [t=   89.3s] PLAN request #34: goal (0, 8), 1 cells, 1.23 ms, 74 uncovered reachable
+[bt_navigator-17] [INFO] [1793767895.571963295] [bt_navigator]: Begin navigating from current location through 1 poses to (1.35, -4.25)
+[controller_server-12] [INFO] [1793767895.572832491] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767897.372964998] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767897.402171535] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767897.403111460] [go2w_coverage]: [t=   91.2s] REACHED goal (0, 8) in 1.8 s
+[coverage_node-23] [INFO] [1793767897.404848435] [go2w_coverage]: [t=   91.2s] PLAN request #35: goal (1, 7), 1 cells, 1.31 ms, 73 uncovered reachable
+[bt_navigator-17] [INFO] [1793767897.405267456] [bt_navigator]: Begin navigating from current location through 1 poses to (0.50, -3.50)
+[controller_server-12] [INFO] [1793767897.415796920] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767900.465856703] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767903.415925376] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767903.445430161] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767903.445869071] [go2w_coverage]: [t=   97.2s] REACHED goal (1, 7) in 6.0 s
+[coverage_node-23] [INFO] [1793767903.447488268] [go2w_coverage]: [t=   97.2s] PLAN request #36: goal (1, 6), 1 cells, 1.34 ms, 74 uncovered reachable
+[bt_navigator-17] [INFO] [1793767903.447929899] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.40, -3.65)
+[controller_server-12] [INFO] [1793767903.448620671] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767906.498714864] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767906.498826665] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767906.538112008] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767906.539025912] [go2w_coverage]: [t=  100.3s] REACHED goal (1, 6) in 3.1 s
+[coverage_node-23] [INFO] [1793767906.540586345] [go2w_coverage]: [t=  100.3s] PLAN request #37: goal (0, 6), 1 cells, 1.26 ms, 73 uncovered reachable
+[bt_navigator-17] [INFO] [1793767906.541017298] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.50, -4.30)
+[controller_server-12] [INFO] [1793767906.561444223] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767909.261571625] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767909.291177461] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767909.291594160] [go2w_coverage]: [t=  103.0s] REACHED goal (0, 6) in 2.8 s
+[coverage_node-23] [INFO] [1793767909.293198028] [go2w_coverage]: [t=  103.0s] PLAN request #38: goal (0, 5), 2 cells, 1.30 ms, 72 uncovered reachable
+[bt_navigator-17] [INFO] [1793767909.293829731] [bt_navigator]: Begin navigating from current location through 2 poses to (-1.50, -4.30)
+[controller_server-12] [INFO] [1793767909.314514828] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767912.364582209] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767912.464598685] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767912.493988557] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767912.494409050] [go2w_coverage]: [t=  106.2s] REACHED goal (0, 5) in 3.2 s
+[coverage_node-23] [INFO] [1793767912.495994136] [go2w_coverage]: [t=  106.2s] PLAN request #39: goal (0, 4), 1 cells, 1.28 ms, 71 uncovered reachable
+[bt_navigator-17] [INFO] [1793767912.496429739] [bt_navigator]: Begin navigating from current location through 1 poses to (-2.50, -4.30)
+[controller_server-12] [INFO] [1793767912.516914706] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767914.717102109] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767914.746584494] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767914.747394882] [go2w_coverage]: [t=  108.5s] REACHED goal (0, 4) in 2.3 s
+[coverage_node-23] [INFO] [1793767914.749036574] [go2w_coverage]: [t=  108.5s] PLAN request #40: goal (0, 3), 1 cells, 1.33 ms, 70 uncovered reachable
+[bt_navigator-17] [INFO] [1793767914.749475889] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.50, -4.30)
+[controller_server-12] [INFO] [1793767914.770087387] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767917.020213051] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767917.049631099] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767917.050435442] [go2w_coverage]: [t=  110.8s] REACHED goal (0, 3) in 2.3 s
+[coverage_node-23] [INFO] [1793767917.052074537] [go2w_coverage]: [t=  110.8s] PLAN request #41: goal (0, 2), 1 cells, 1.34 ms, 69 uncovered reachable
+[bt_navigator-17] [INFO] [1793767917.052499083] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.50, -4.30)
+[controller_server-12] [INFO] [1793767917.073038660] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767919.323155442] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767919.352653238] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767919.353297046] [go2w_coverage]: [t=  113.1s] REACHED goal (0, 2) in 2.3 s
+[coverage_node-23] [INFO] [1793767919.354454074] [go2w_coverage]: [t=  113.1s] PLAN request #42: goal (0, 1), 1 cells, 0.93 ms, 68 uncovered reachable
+[bt_navigator-17] [INFO] [1793767919.354876126] [bt_navigator]: Begin navigating from current location through 1 poses to (-5.50, -4.35)
+[controller_server-12] [INFO] [1793767919.375453591] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767921.625578301] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767921.655043885] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767921.656020830] [go2w_coverage]: [t=  115.4s] REACHED goal (0, 1) in 2.3 s
+[coverage_node-23] [INFO] [1793767921.657627101] [go2w_coverage]: [t=  115.4s] PLAN request #43: goal (0, 0), 1 cells, 1.28 ms, 67 uncovered reachable
+[bt_navigator-17] [INFO] [1793767921.658054755] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.25, -4.30)
+[controller_server-12] [INFO] [1793767921.678471163] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767923.428593963] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767923.458209550] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767923.458625450] [go2w_coverage]: [t=  117.2s] REACHED goal (0, 0) in 1.8 s
+[coverage_node-23] [INFO] [1793767923.460191619] [go2w_coverage]: [t=  117.2s] PLAN request #44: goal (1, 0), 2 cells, 1.27 ms, 67 uncovered reachable
+[bt_navigator-17] [INFO] [1793767923.460832071] [bt_navigator]: Begin navigating from current location through 2 poses to (-6.30, -3.40)
+[controller_server-12] [INFO] [1793767923.461644010] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793767925.611844348] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793767925.661821443] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793767926.211840875] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793767926.411819281] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [INFO] [1793767926.511739697] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767927.161759404] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767927.190983874] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767927.191866473] [go2w_coverage]: [t=  120.9s] REACHED goal (1, 0) in 3.7 s
+[coverage_node-23] [INFO] [1793767927.193442795] [go2w_coverage]: [t=  120.9s] PLAN request #45: goal (2, 0), 1 cells, 1.27 ms, 66 uncovered reachable
+[bt_navigator-17] [INFO] [1793767927.194080902] [bt_navigator]: Begin navigating from current location through 1 poses to (-6.25, -2.50)
+[controller_server-12] [INFO] [1793767927.214487883] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767929.364590031] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767929.394344937] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767929.395332630] [go2w_coverage]: [t=  123.1s] REACHED goal (2, 0) in 2.2 s
+[coverage_node-23] [INFO] [1793767929.396894280] [go2w_coverage]: [t=  123.1s] PLAN request #46: goal (2, 1), 1 cells, 1.27 ms, 65 uncovered reachable
+[bt_navigator-17] [INFO] [1793767929.397161463] [bt_navigator]: Begin navigating from current location through 1 poses to (-5.50, -2.50)
+[controller_server-12] [INFO] [1793767929.407685310] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767932.457956585] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767932.757849923] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767932.787319244] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767932.787664378] [go2w_coverage]: [t=  126.5s] REACHED goal (2, 1) in 3.4 s
+[coverage_node-23] [INFO] [1793767932.788831418] [go2w_coverage]: [t=  126.5s] PLAN request #47: goal (2, 2), 1 cells, 0.93 ms, 64 uncovered reachable
+[bt_navigator-17] [INFO] [1793767932.789121118] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.50, -2.50)
+[controller_server-12] [INFO] [1793767932.809622223] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767933.278593749] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 200 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767935.109790126] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767935.139277888] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767935.140145514] [go2w_coverage]: [t=  128.9s] REACHED goal (2, 2) in 2.4 s
+[coverage_node-23] [INFO] [1793767935.141695972] [go2w_coverage]: [t=  128.9s] PLAN request #48: goal (2, 3), 1 cells, 1.26 ms, 63 uncovered reachable
+[bt_navigator-17] [INFO] [1793767935.142025769] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.50, -2.50)
+[controller_server-12] [INFO] [1793767935.162422977] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767937.362540840] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767937.392181847] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767937.392602962] [go2w_coverage]: [t=  131.1s] REACHED goal (2, 3) in 2.3 s
+[coverage_node-23] [INFO] [1793767937.394161443] [go2w_coverage]: [t=  131.1s] PLAN request #49: goal (2, 4), 1 cells, 1.26 ms, 62 uncovered reachable
+[bt_navigator-17] [INFO] [1793767937.394446876] [bt_navigator]: Begin navigating from current location through 1 poses to (-2.50, -2.50)
+[controller_server-12] [INFO] [1793767937.414869424] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-11] W20261104 10:22:18.132247 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-14] [INFO] [1793767939.278591904] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 200 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767939.664985326] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767939.694597369] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767939.695282486] [go2w_coverage]: [t=  133.4s] REACHED goal (2, 4) in 2.3 s
+[coverage_node-23] [INFO] [1793767939.696442186] [go2w_coverage]: [t=  133.4s] PLAN request #50: goal (2, 5), 1 cells, 0.93 ms, 61 uncovered reachable
+[bt_navigator-17] [INFO] [1793767939.696795153] [bt_navigator]: Begin navigating from current location through 1 poses to (-1.60, -2.40)
+[controller_server-12] [INFO] [1793767939.697468862] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767941.747585622] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767941.776959701] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767941.777657466] [go2w_coverage]: [t=  135.5s] REACHED goal (2, 5) in 2.1 s
+[coverage_node-23] [INFO] [1793767941.778789584] [go2w_coverage]: [t=  135.5s] PLAN request #51: goal (1, 4), 2 cells, 0.91 ms, 60 uncovered reachable
+[bt_navigator-17] [INFO] [1793767941.779056845] [bt_navigator]: Begin navigating from current location through 2 poses to (-2.50, -3.50)
+[controller_server-12] [INFO] [1793767941.799480211] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767944.849581561] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767947.699599667] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767947.729216927] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767947.729643020] [go2w_coverage]: [t=  141.5s] REACHED goal (1, 4) in 6.0 s
+[coverage_node-23] [INFO] [1793767947.731226505] [go2w_coverage]: [t=  141.5s] PLAN request #52: goal (1, 3), 1 cells, 1.29 ms, 58 uncovered reachable
+[bt_navigator-17] [INFO] [1793767947.731484098] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.50, -3.50)
+[controller_server-12] [INFO] [1793767947.752036462] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767950.602156051] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767950.631642155] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767950.632651739] [go2w_coverage]: [t=  144.4s] REACHED goal (1, 3) in 2.9 s
+[coverage_node-23] [INFO] [1793767950.633811811] [go2w_coverage]: [t=  144.4s] PLAN request #53: goal (1, 2), 1 cells, 0.93 ms, 57 uncovered reachable
+[bt_navigator-17] [INFO] [1793767950.634182991] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.35, -3.50)
+[controller_server-12] [INFO] [1793767950.654729788] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767952.604852149] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767952.634341533] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767952.634767591] [go2w_coverage]: [t=  146.4s] REACHED goal (1, 2) in 2.0 s
+[coverage_node-23] [INFO] [1793767952.636335944] [go2w_coverage]: [t=  146.4s] PLAN request #54: goal (0, 7), 6 cells, 1.26 ms, 56 uncovered reachable
+[bt_navigator-17] [INFO] [1793767952.637616611] [bt_navigator]: Begin navigating from current location through 6 poses to (0.50, -4.25)
+[controller_server-12] [INFO] [1793767952.658082442] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767955.708200396] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767958.758201921] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767961.758201707] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767964.808201457] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767967.808176600] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767968.908223418] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767968.937763291] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767968.938112048] [go2w_coverage]: [t=  162.7s] REACHED goal (0, 7) in 16.3 s
+[coverage_node-23] [INFO] [1793767968.939256038] [go2w_coverage]: [t=  162.7s] PLAN request #55: goal (2, 7), 2 cells, 0.92 ms, 55 uncovered reachable
+[bt_navigator-17] [INFO] [1793767968.939489690] [bt_navigator]: Begin navigating from current location through 2 poses to (0.50, -2.50)
+[controller_server-12] [INFO] [1793767968.959966170] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767972.010068307] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-11] W20261104 10:22:54.445318 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-12] [INFO] [1793767975.010066050] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767975.010159934] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767975.049648971] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767975.050243130] [go2w_coverage]: [t=  168.8s] REACHED goal (2, 7) in 6.1 s
+[coverage_node-23] [INFO] [1793767975.051822940] [go2w_coverage]: [t=  168.8s] PLAN request #56: goal (3, 7), 1 cells, 1.27 ms, 54 uncovered reachable
+[bt_navigator-17] [INFO] [1793767975.052110706] [bt_navigator]: Begin navigating from current location through 1 poses to (0.50, -1.50)
+[controller_server-12] [INFO] [1793767975.053087382] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793767975.278594248] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 200 at 0.050000 m/pix
+[controller_server-12] [INFO] [1793767977.353190785] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767977.382275995] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767977.382700625] [go2w_coverage]: [t=  171.1s] REACHED goal (3, 7) in 2.3 s
+[coverage_node-23] [INFO] [1793767977.384271598] [go2w_coverage]: [t=  171.1s] PLAN request #57: goal (4, 7), 1 cells, 1.28 ms, 54 uncovered reachable
+[bt_navigator-17] [INFO] [1793767977.384548365] [bt_navigator]: Begin navigating from current location through 1 poses to (0.50, -0.50)
+[controller_server-12] [INFO] [1793767977.405056335] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767979.655179903] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767979.684705177] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767979.685447715] [go2w_coverage]: [t=  173.4s] REACHED goal (4, 7) in 2.3 s
+[coverage_node-23] [INFO] [1793767979.686593124] [go2w_coverage]: [t=  173.4s] PLAN request #58: goal (4, 6), 1 cells, 0.92 ms, 53 uncovered reachable
+[bt_navigator-17] [INFO] [1793767979.686826807] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.50, -0.50)
+[controller_server-12] [INFO] [1793767979.687468916] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767982.737566451] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767984.187579813] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767984.216971018] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767984.217731837] [go2w_coverage]: [t=  178.0s] REACHED goal (4, 6) in 4.5 s
+[coverage_node-23] [INFO] [1793767984.218935916] [go2w_coverage]: [t=  178.0s] PLAN request #59: goal (3, 6), 1 cells, 0.98 ms, 52 uncovered reachable
+[bt_navigator-17] [INFO] [1793767984.219306881] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.35, -1.50)
+[controller_server-12] [INFO] [1793767984.239718425] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767987.289822385] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767988.839846611] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767988.869628831] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767988.870036384] [go2w_coverage]: [t=  182.6s] REACHED goal (3, 6) in 4.7 s
+[coverage_node-23] [INFO] [1793767988.871635967] [go2w_coverage]: [t=  182.6s] PLAN request #60: goal (2, 6), 1 cells, 1.28 ms, 51 uncovered reachable
+[bt_navigator-17] [INFO] [1793767988.872099083] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.35, -2.35)
+[controller_server-12] [INFO] [1793767988.882639861] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767990.832757668] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793767990.862261091] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793767990.862684991] [go2w_coverage]: [t=  184.6s] REACHED goal (2, 6) in 2.0 s
+[coverage_node-23] [INFO] [1793767990.864268780] [go2w_coverage]: [t=  184.6s] PLAN request #61: goal (5, 6), 3 cells, 1.30 ms, 50 uncovered reachable
+[bt_navigator-17] [INFO] [1793767990.864728281] [bt_navigator]: Begin navigating from current location through 3 poses to (-0.50, 0.50)
+[controller_server-12] [INFO] [1793767990.885157757] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793767993.935261342] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767996.985261708] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793767999.985258700] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768002.185283687] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768002.214881155] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768002.215661741] [go2w_coverage]: [t=  196.0s] REACHED goal (5, 6) in 11.4 s
+[coverage_node-23] [INFO] [1793768002.216822462] [go2w_coverage]: [t=  196.0s] PLAN request #62: goal (6, 6), 1 cells, 0.92 ms, 49 uncovered reachable
+[bt_navigator-17] [INFO] [1793768002.217050334] [bt_navigator]: Begin navigating from current location through 1 poses to (-0.50, 1.50)
+[controller_server-12] [INFO] [1793768002.237446937] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768004.437569450] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768004.467200103] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768004.467969054] [go2w_coverage]: [t=  198.2s] REACHED goal (6, 6) in 2.3 s
+[coverage_node-23] [INFO] [1793768004.469140266] [go2w_coverage]: [t=  198.2s] PLAN request #63: goal (6, 4), 2 cells, 0.94 ms, 48 uncovered reachable
+[bt_navigator-17] [INFO] [1793768004.469375814] [bt_navigator]: Begin navigating from current location through 2 poses to (-2.50, 1.50)
+[controller_server-12] [INFO] [1793768004.489744871] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768007.539846419] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768010.589845083] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768010.589934596] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768010.629529086] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768010.630056968] [go2w_coverage]: [t=  204.4s] REACHED goal (6, 4) in 6.2 s
+[coverage_node-23] [INFO] [1793768010.631706908] [go2w_coverage]: [t=  204.4s] PLAN request #64: goal (6, 3), 1 cells, 1.31 ms, 47 uncovered reachable
+[bt_navigator-17] [INFO] [1793768010.632147611] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.55, 1.50)
+[controller_server-12] [INFO] [1793768010.652636857] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768013.052758933] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768013.082297221] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768013.082721475] [go2w_coverage]: [t=  206.8s] REACHED goal (6, 3) in 2.5 s
+[coverage_node-23] [INFO] [1793768013.084309504] [go2w_coverage]: [t=  206.8s] PLAN request #65: goal (6, 2), 1 cells, 1.30 ms, 46 uncovered reachable
+[bt_navigator-17] [INFO] [1793768013.084586736] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.50, 1.50)
+[controller_server-12] [INFO] [1793768013.104982665] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768015.255102256] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768015.284746571] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768015.285990471] [go2w_coverage]: [t=  209.0s] REACHED goal (6, 2) in 2.2 s
+[coverage_node-23] [INFO] [1793768015.287575061] [go2w_coverage]: [t=  209.0s] PLAN request #66: goal (6, 1), 1 cells, 1.28 ms, 45 uncovered reachable
+[bt_navigator-17] [INFO] [1793768015.287856739] [bt_navigator]: Begin navigating from current location through 1 poses to (-5.50, 1.50)
+[controller_server-12] [INFO] [1793768015.298458586] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768017.548579376] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768017.578011110] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768017.578423058] [go2w_coverage]: [t=  211.3s] REACHED goal (6, 1) in 2.3 s
+[coverage_node-23] [INFO] [1793768017.580042600] [go2w_coverage]: [t=  211.3s] PLAN request #67: goal (5, 1), 1 cells, 1.32 ms, 44 uncovered reachable
+[bt_navigator-17] [INFO] [1793768017.580293953] [bt_navigator]: Begin navigating from current location through 1 poses to (-5.50, 0.50)
+[controller_server-12] [INFO] [1793768017.600687916] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768020.650786570] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768022.950809729] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768022.980446943] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768022.980873601] [go2w_coverage]: [t=  216.7s] REACHED goal (5, 1) in 5.4 s
+[coverage_node-23] [INFO] [1793768022.982457595] [go2w_coverage]: [t=  216.7s] PLAN request #68: goal (5, 2), 1 cells, 1.29 ms, 43 uncovered reachable
+[bt_navigator-17] [INFO] [1793768022.982733131] [bt_navigator]: Begin navigating from current location through 1 poses to (-4.50, 0.50)
+[controller_server-12] [INFO] [1793768023.003110267] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768026.053209379] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-11] W20261104 10:23:46.247546 12493 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-12] [INFO] [1793768027.253232124] [controller_server]: Reached the goal!
+[planner_server-14] [INFO] [1793768027.278585963] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 199 at 0.050000 m/pix
+[bt_navigator-17] [INFO] [1793768027.282886269] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768027.283905493] [go2w_coverage]: [t=  221.0s] REACHED goal (5, 2) in 4.3 s
+[coverage_node-23] [INFO] [1793768027.285487093] [go2w_coverage]: [t=  221.0s] PLAN request #69: goal (5, 3), 1 cells, 1.27 ms, 41 uncovered reachable
+[bt_navigator-17] [INFO] [1793768027.285755781] [bt_navigator]: Begin navigating from current location through 1 poses to (-3.50, 0.50)
+[controller_server-12] [INFO] [1793768027.306138780] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768029.806266372] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768029.835916770] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768029.836338119] [go2w_coverage]: [t=  223.6s] REACHED goal (5, 3) in 2.6 s
+[coverage_node-23] [INFO] [1793768029.837916117] [go2w_coverage]: [t=  223.6s] PLAN request #70: goal (5, 4), 1 cells, 1.29 ms, 40 uncovered reachable
+[bt_navigator-17] [INFO] [1793768029.838189632] [bt_navigator]: Begin navigating from current location through 1 poses to (-2.50, 0.50)
+[controller_server-12] [INFO] [1793768029.858585252] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768032.158709695] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768032.188353917] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768032.188781875] [go2w_coverage]: [t=  225.9s] REACHED goal (5, 4) in 2.4 s
+[coverage_node-23] [INFO] [1793768032.190359404] [go2w_coverage]: [t=  225.9s] PLAN request #71: goal (5, 9), 5 cells, 1.27 ms, 39 uncovered reachable
+[bt_navigator-17] [INFO] [1793768032.190730112] [bt_navigator]: Begin navigating from current location through 5 poses to (2.50, 0.50)
+[controller_server-12] [INFO] [1793768032.211171019] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768035.261273267] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768038.311271864] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768041.311272898] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768042.511293923] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768042.540889651] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768042.542078042] [go2w_coverage]: [t=  236.3s] REACHED goal (5, 9) in 10.4 s
+[coverage_node-23] [INFO] [1793768042.543670398] [go2w_coverage]: [t=  236.3s] PLAN request #72: goal (5, 10), 1 cells, 1.27 ms, 38 uncovered reachable
+[bt_navigator-17] [INFO] [1793768042.544097431] [bt_navigator]: Begin navigating from current location through 1 poses to (3.50, 0.35)
+[controller_server-12] [INFO] [1793768042.564537938] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768045.614637485] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768045.614729642] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768045.654277985] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768045.654686401] [go2w_coverage]: [t=  239.4s] REACHED goal (5, 10) in 3.1 s
+[coverage_node-23] [INFO] [1793768045.656473547] [go2w_coverage]: [t=  239.4s] PLAN request #73: goal (5, 11), 1 cells, 1.46 ms, 41 uncovered reachable
+[bt_navigator-17] [INFO] [1793768045.657152037] [bt_navigator]: Begin navigating from current location through 1 poses to (4.50, 0.35)
+[controller_server-12] [INFO] [1793768045.677560547] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768048.077677249] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768048.107321553] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768048.108487834] [go2w_coverage]: [t=  241.8s] REACHED goal (5, 11) in 2.5 s
+[coverage_node-23] [INFO] [1793768048.110140739] [go2w_coverage]: [t=  241.8s] PLAN request #74: goal (5, 12), 1 cells, 1.34 ms, 40 uncovered reachable
+[bt_navigator-17] [INFO] [1793768048.110585246] [bt_navigator]: Begin navigating from current location through 1 poses to (5.50, 0.35)
+[controller_server-12] [INFO] [1793768048.111274952] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768050.411396013] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768050.440747773] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768050.441179706] [go2w_coverage]: [t=  244.2s] REACHED goal (5, 12) in 2.3 s
+[coverage_node-23] [INFO] [1793768050.442810954] [go2w_coverage]: [t=  244.2s] PLAN request #75: goal (5, 13), 1 cells, 1.33 ms, 39 uncovered reachable
+[bt_navigator-17] [INFO] [1793768050.443244432] [bt_navigator]: Begin navigating from current location through 1 poses to (6.35, 0.35)
+[controller_server-12] [INFO] [1793768050.463641382] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768052.463764172] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768052.493398794] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768052.493827407] [go2w_coverage]: [t=  246.2s] REACHED goal (5, 13) in 2.1 s
+[coverage_node-23] [INFO] [1793768052.495488986] [go2w_coverage]: [t=  246.2s] PLAN request #76: goal (4, 13), 1 cells, 1.37 ms, 41 uncovered reachable
+[bt_navigator-17] [INFO] [1793768052.495924519] [bt_navigator]: Begin navigating from current location through 1 poses to (6.35, -0.50)
+[controller_server-12] [INFO] [1793768052.516326884] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768055.566424225] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768056.066445811] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768056.096080588] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768056.096925608] [go2w_coverage]: [t=  249.8s] REACHED goal (4, 13) in 3.6 s
+[coverage_node-23] [INFO] [1793768056.098288821] [go2w_coverage]: [t=  249.8s] PLAN request #77: goal (3, 13), 1 cells, 1.13 ms, 40 uncovered reachable
+[bt_navigator-17] [INFO] [1793768056.098648411] [bt_navigator]: Begin navigating from current location through 1 poses to (6.35, -1.50)
+[controller_server-12] [INFO] [1793768056.119338473] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768059.169437765] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768059.669455610] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768059.698807662] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768059.699992424] [go2w_coverage]: [t=  253.4s] REACHED goal (3, 13) in 3.6 s
+[coverage_node-23] [INFO] [1793768059.701638566] [go2w_coverage]: [t=  253.4s] PLAN request #78: goal (2, 13), 1 cells, 1.35 ms, 39 uncovered reachable
+[bt_navigator-17] [INFO] [1793768059.702248424] [bt_navigator]: Begin navigating from current location through 1 poses to (6.35, -2.85)
+[controller_server-12] [INFO] [1793768059.703248924] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768062.703364046] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768062.732411167] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768062.733250220] [go2w_coverage]: [t=  256.5s] REACHED goal (2, 13) in 3.0 s
+[coverage_node-23] [INFO] [1793768062.734455282] [go2w_coverage]: [t=  256.5s] PLAN request #79: goal (1, 13), 1 cells, 0.98 ms, 38 uncovered reachable
+[bt_navigator-17] [INFO] [1793768062.734827804] [bt_navigator]: Begin navigating from current location through 1 poses to (6.35, -3.50)
+[controller_server-12] [INFO] [1793768062.755432022] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768064.255551198] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768064.284989627] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768064.285299629] [go2w_coverage]: [t=  258.0s] REACHED goal (1, 13) in 1.6 s
+[coverage_node-23] [INFO] [1793768064.286505546] [go2w_coverage]: [t=  258.0s] PLAN request #80: goal (0, 13), 1 cells, 0.99 ms, 39 uncovered reachable
+[bt_navigator-17] [INFO] [1793768064.286867840] [bt_navigator]: Begin navigating from current location through 1 poses to (6.35, -4.25)
+[controller_server-12] [INFO] [1793768064.307369458] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768066.057490853] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768066.087026485] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768066.087432088] [go2w_coverage]: [t=  259.8s] REACHED goal (0, 13) in 1.8 s
+[coverage_node-23] [INFO] [1793768066.089276162] [go2w_coverage]: [t=  259.8s] PLAN request #81: goal (1, 12), 1 cells, 1.45 ms, 38 uncovered reachable
+[bt_navigator-17] [INFO] [1793768066.089968768] [bt_navigator]: Begin navigating from current location through 1 poses to (5.60, -3.60)
+[controller_server-12] [INFO] [1793768066.090592580] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768069.140688258] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768072.190691148] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768075.190688924] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768075.190779020] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768075.230133118] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768075.230584043] [go2w_coverage]: [t=  269.0s] REACHED goal (1, 12) in 9.1 s
+[coverage_node-23] [INFO] [1793768075.232279393] [go2w_coverage]: [t=  269.0s] PLAN request #82: goal (0, 12), 1 cells, 1.37 ms, 37 uncovered reachable
+[bt_navigator-17] [INFO] [1793768075.232737814] [bt_navigator]: Begin navigating from current location through 1 poses to (5.50, -4.25)
+[controller_server-12] [INFO] [1793768075.253241221] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768076.903366270] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768076.932917886] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768076.933835576] [go2w_coverage]: [t=  270.7s] REACHED goal (0, 12) in 1.7 s
+[coverage_node-23] [INFO] [1793768076.935144959] [go2w_coverage]: [t=  270.7s] PLAN request #83: goal (0, 11), 2 cells, 1.08 ms, 36 uncovered reachable
+[bt_navigator-17] [INFO] [1793768076.935668009] [bt_navigator]: Begin navigating from current location through 2 poses to (4.85, -4.25)
+[controller_server-12] [INFO] [1793768076.936374257] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768078.736539049] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793768078.765818031] [bt_navigator]: Goal succeeded
+[coverage_node-23] [INFO] [1793768078.767011022] [go2w_coverage]: [t=  272.5s] REACHED goal (0, 11) in 1.8 s
+[coverage_node-23] [INFO] [1793768078.768703966] [go2w_coverage]: [t=  272.5s] PLAN request #84: goal (0, 10), 2 cells, 1.37 ms, 35 uncovered reachable
+[bt_navigator-17] [INFO] [1793768078.769446450] [bt_navigator]: Begin navigating from current location through 2 poses to (3.25, -4.25)
+[controller_server-12] [INFO] [1793768078.790013624] [controller_server]: Received a goal, begin computing control effort.
+[collision_monitor-20] [INFO] [1793768079.360839342] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-12] [WARN] [1793768079.390264659] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.440269269] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.490256114] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[collision_monitor-20] [INFO] [1793768079.520695453] [collision_monitor]: Robot to continue normal operation
+[controller_server-12] [WARN] [1793768079.540261112] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.590258478] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.640245007] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.690234906] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768079.690277977] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768079.690310796] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768079.709853115] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-12] [INFO] [1793768079.710224126] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793768079.870436940] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.870502759] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 6.2500 Hz.
+[controller_server-12] [WARN] [1793768079.870610955] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.920724610] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768079.970713823] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.020715213] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768080.020745611] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768080.020788377] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768080.039761369] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-14] [INFO] [1793768080.039929722] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768080.280583851] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 4.1667 Hz
+[controller_server-12] [INFO] [1793768080.299874600] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793768080.300037316] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.350110455] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.400112429] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.450244970] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.500089914] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.550096096] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.600080960] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.650091504] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768080.650118798] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768080.650153208] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768080.669736229] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-12] [INFO] [1793768080.669962339] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793768080.680187410] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.720210672] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.770202508] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.820202089] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.870334781] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.920204988] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768080.970202556] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768081.020209420] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768081.020239268] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768081.020292277] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768081.039989559] [behavior_server]: Running spin
+[behavior_server-16] [INFO] [1793768081.040099862] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-16] [INFO] [1793768083.040216321] [behavior_server]: spin completed successfully
+[controller_server-12] [INFO] [1793768083.079854008] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [WARN] [1793768086.090005818] [planner_server]: GridBased plugin failed to plan from (4.91, -4.34) to (3.25, -4.25): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768086.090036493] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768086.109750103] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768086.280194596] [planner_server]: GridBased plugin failed to plan from (4.91, -4.34) to (3.25, -4.25): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768086.280226673] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[bt_navigator-17] [ERROR] [1793768086.310135261] [bt_navigator_navigate_through_poses_rclcpp_node]: Failed to get result for follow_path in node halt!
+[behavior_server-16] [INFO] [1793768086.310539651] [behavior_server]: Running wait
+[controller_server-12] [INFO] [1793768086.329960364] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-12] [INFO] [1793768086.329987348] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[behavior_server-16] [INFO] [1793768091.310664926] [behavior_server]: wait completed successfully
+[planner_server-14] [WARN] [1793768091.321617565] [planner_server]: GridBased plugin failed to plan from (4.91, -4.30) to (3.25, -4.25): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768091.321647089] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768091.341135762] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768092.281587498] [planner_server]: GridBased plugin failed to plan from (4.91, -4.30) to (3.25, -4.25): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768092.281620132] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768092.301384298] [behavior_server]: Running backup
+[behavior_server-16] [WARN] [1793768092.301491937] [behavior_server]: Collision Ahead - Exiting DriveOnHeading
+[behavior_server-16] [WARN] [1793768092.301499199] [behavior_server]: backup failed
+[behavior_server-16] [WARN] [1793768092.301503718] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768092.310999411] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-14] [INFO] [1793768092.311164725] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768093.281741344] [planner_server]: GridBased plugin failed to plan from (4.91, -4.30) to (3.25, -4.25): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768093.281774448] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768093.301108669] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768094.281584676] [planner_server]: GridBased plugin failed to plan from (4.91, -4.30) to (3.25, -4.25): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768094.281619941] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768094.301228494] [behavior_server]: Running spin
+[behavior_server-16] [INFO] [1793768094.301269949] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-16] [INFO] [1793768096.301380209] [behavior_server]: spin completed successfully
+[controller_server-12] [INFO] [1793768096.341254389] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [INFO] [1793768099.391362817] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793768102.441364770] [controller_server]: Passing new path to controller.
+[planner_server-14] [INFO] [1793768103.278587116] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 305 at 0.050000 m/pix
+[controller_server-12] [WARN] [1793768103.641481526] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768103.691479623] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768103.741477532] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768103.791475890] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768103.841476855] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768103.891473098] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768103.941459134] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768103.941491557] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768103.941531769] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768103.961128272] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-12] [INFO] [1793768103.961371662] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793768104.071575506] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768104.071631491] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 9.0909 Hz.
+[controller_server-12] [WARN] [1793768104.071712273] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768104.121819985] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768104.171834581] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768104.221948522] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768104.271824911] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768104.271859527] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768104.271908342] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768104.291166360] [behavior_server]: Running wait
+[behavior_server-16] [INFO] [1793768109.291284014] [behavior_server]: wait completed successfully
+[controller_server-12] [INFO] [1793768109.331251387] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793768111.081503031] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.231524416] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.281507444] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.331514370] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.481508481] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.531520667] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.681511046] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.731516736] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768111.781510779] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768112.131515864] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768112.181456424] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [INFO] [1793768112.381356752] [controller_server]: Passing new path to controller.
+[controller_server-12] [WARN] [1793768113.431497011] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768113.481482393] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768113.531542729] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.031491078] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.431492742] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.531505700] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.581483251] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.631543575] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.731454321] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.781485205] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768114.831498064] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768115.381540835] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [INFO] [1793768115.431325603] [controller_server]: Passing new path to controller.
+[controller_server-12] [WARN] [1793768115.481486274] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768115.581480332] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768115.631487338] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768117.631500199] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768118.131502883] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768118.181486792] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768118.231497901] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768118.281448475] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768118.381481545] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [INFO] [1793768118.431358512] [controller_server]: Passing new path to controller.
+[controller_server-12] [WARN] [1793768118.431608236] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768118.981522757] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.031526986] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.081547635] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.131519872] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.181521213] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.231525059] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.281515566] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768119.281544259] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768119.281589621] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768119.301189410] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-12] [INFO] [1793768119.301730998] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793768119.471996754] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.472056805] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.8480 Hz.
+[controller_server-12] [WARN] [1793768119.472198984] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.522318398] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.572300902] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768119.622307456] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768119.622337931] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768119.622377981] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-17] [WARN] [1793768119.650912670] [bt_navigator]: [navigate_through_poses] [ActionServer] Aborting handle.
+[bt_navigator-17] [ERROR] [1793768119.651019807] [bt_navigator]: Goal failed
+[coverage_node-23] [INFO] [1793768119.651454585] [go2w_coverage]: [t=  313.4s] FAILED goal (0, 10) (Nav2 status 6)
+[coverage_node-23] [INFO] [1793768119.776267548] [go2w_coverage]: [t=  313.5s] PLAN request #85: goal (3, 12), 6 cells, 1.36 ms, 35 uncovered reachable
+[bt_navigator-17] [INFO] [1793768119.777636162] [bt_navigator]: Begin navigating from current location through 6 poses to (5.65, -1.35)
+[planner_server-14] [WARN] [1793768119.780450977] [planner_server]: GridBased plugin failed to plan from (5.45, -4.30) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768119.780478713] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768119.797959010] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768120.292484036] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 2.0243 Hz
+[controller_server-12] [INFO] [1793768120.308241287] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [WARN] [1793768123.318738529] [planner_server]: GridBased plugin failed to plan from (5.50, -4.30) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768123.318774471] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768123.338097495] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768124.289780095] [planner_server]: GridBased plugin failed to plan from (5.50, -4.30) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768124.289809745] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768124.308370676] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-12] [INFO] [1793768124.308394838] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-12] [INFO] [1793768124.308730180] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-14] [INFO] [1793768124.308986958] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768125.292402786] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.0173 Hz
+[controller_server-12] [INFO] [1793768125.308196902] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [WARN] [1793768128.318297737] [planner_server]: GridBased plugin failed to plan from (4.93, -3.89) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768128.318328861] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768128.337987318] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [INFO] [1793768129.278590231] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 305 at 0.050000 m/pix
+[planner_server-14] [WARN] [1793768129.288514754] [planner_server]: GridBased plugin failed to plan from (4.85, -3.51) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768129.288561122] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768129.308323335] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-12] [INFO] [1793768129.308344469] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[behavior_server-16] [INFO] [1793768129.308714616] [behavior_server]: Running spin
+[behavior_server-16] [INFO] [1793768129.308755987] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-16] [INFO] [1793768132.008880023] [behavior_server]: spin completed successfully
+[planner_server-14] [WARN] [1793768132.028355983] [planner_server]: GridBased plugin failed to plan from (4.81, -3.45) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768132.028389500] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768132.047999213] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768132.288540281] [planner_server]: GridBased plugin failed to plan from (4.81, -3.45) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768132.288575147] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768132.308131079] [behavior_server]: Running wait
+[behavior_server-16] [INFO] [1793768137.308247124] [behavior_server]: wait completed successfully
+[planner_server-14] [WARN] [1793768137.328419606] [planner_server]: GridBased plugin failed to plan from (4.81, -3.45) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768137.328450029] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768137.347965342] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768138.288477257] [planner_server]: GridBased plugin failed to plan from (4.81, -3.45) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768138.288514689] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768138.308040984] [behavior_server]: Running backup
+[behavior_server-16] [INFO] [1793768140.508182889] [behavior_server]: backup completed successfully
+[planner_server-14] [WARN] [1793768140.529271097] [planner_server]: GridBased plugin failed to plan from (5.11, -3.63) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768140.529302725] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768140.547977482] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768141.288502614] [planner_server]: GridBased plugin failed to plan from (5.13, -3.63) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768141.288537714] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768141.307985818] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-14] [INFO] [1793768141.308137456] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768142.288780297] [planner_server]: GridBased plugin failed to plan from (5.13, -3.63) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768142.288812205] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[planner_server-14] [INFO] [1793768142.308137778] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-14] [WARN] [1793768143.289743667] [planner_server]: GridBased plugin failed to plan from (5.13, -3.63) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768143.289773252] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[behavior_server-16] [INFO] [1793768143.308069571] [behavior_server]: Running spin
+[behavior_server-16] [INFO] [1793768143.308111343] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-16] [INFO] [1793768146.408230606] [behavior_server]: spin completed successfully
+[controller_server-12] [INFO] [1793768146.448054243] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-14] [INFO] [1793768149.278589471] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 293 X 305 at 0.050000 m/pix
+[controller_server-12] [WARN] [1793768149.448365514] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[planner_server-14] [WARN] [1793768149.459354681] [planner_server]: GridBased plugin failed to plan from (5.23, -3.70) to (6.35, -4.30): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-14] [WARN] [1793768149.459381935] [planner_server]: [compute_path_through_poses] [ActionServer] Aborting handle.
+[collision_monitor-20] [INFO] [1793768149.460641227] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[planner_server-14] [INFO] [1793768149.478131816] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-12] [WARN] [1793768149.498357950] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[collision_monitor-20] [INFO] [1793768149.520817023] [collision_monitor]: Robot to continue normal operation
+[controller_server-12] [WARN] [1793768149.548408839] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768149.598410936] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768149.648370677] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768149.698369103] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [WARN] [1793768149.748380682] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-12] [ERROR] [1793768149.748412197] [controller_server]: Controller patience exceeded
+[controller_server-12] [WARN] [1793768149.748456952] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-12] [INFO] [1793768149.768203747] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-12] [INFO] [1793768149.768434793] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [ERROR] [1793768149.768468343] [controller_server]: Path is empty.
+[controller_server-12] [WARN] [1793768149.768508074] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-17] [ERROR] [1793768149.798219153] [bt_navigator_navigate_through_poses_rclcpp_node]: Failed to get result for compute_path_through_poses in node halt!
+[bt_navigator-17] [WARN] [1793768149.798300800] [bt_navigator]: [navigate_through_poses] [ActionServer] Aborting handle.
+[bt_navigator-17] [ERROR] [1793768149.798348636] [bt_navigator]: Goal failed
+[coverage_node-23] [INFO] [1793768149.799639391] [go2w_coverage]: [t=  343.5s] FAILED goal (3, 12) (Nav2 status 6)
+[coverage_node-23] [INFO] [1793768150.025029477] [go2w_coverage]: [t=  343.8s] COMPLETE covered 85 cells (70.8% of reachable known free), 86 plan requests, total planning 92.3 ms, time 344 s, skipped 0 cells
+[coverage_node-23] [INFO] [1793768150.276632807] [go2w_coverage]: report saved to /home/dell/go2w_ws/coverage_logs/20261104_102550
+[planner_server-14] [INFO] [1793768150.288643942] [planner_server]: Goal was canceled. Canceling planning action.
+[planner_server-14] [INFO] [1793768150.288673126] [planner_server]: [compute_path_through_poses] [ActionServer] Client requested to cancel the goal. Cancelling.
+[velocity_smoother-19] [INFO] [1793768155.949098244] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-21] [INFO] [1793768155.949098801] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-21] [INFO] [1793768155.949159267] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[waypoint_follower-18] [INFO] [1793768155.949100810] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-18] [INFO] [1793768155.949160901] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[lifecycle_manager-22] [INFO] [1793768155.949097765] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-22] [INFO] [1793768155.949163582] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[bt_navigator-17] [INFO] [1793768155.949105021] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-17] [INFO] [1793768155.949143770] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-17] [INFO] [1793768155.949172027] [bt_navigator]: Deactivating
+[collision_monitor-20] [INFO] [1793768155.949104919] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-20] [INFO] [1793768155.949162624] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[planner_server-14] [INFO] [1793768155.949107455] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-14] [INFO] [1793768155.949143721] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-14] [INFO] [1793768155.949173397] [planner_server]: Deactivating
+[planner_server-14] [INFO] [1793768155.949190576] [global_costmap.global_costmap]: Deactivating
+[velocity_smoother-19] [INFO] [1793768155.949162514] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-19] [INFO] [1793768155.949191934] [velocity_smoother]: Deactivating
+[velocity_smoother-19] [INFO] [1793768155.949206058] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793768155.949182788] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[controller_server-12] [INFO] [1793768155.949109298] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-12] [INFO] [1793768155.949144102] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-12] [INFO] [1793768155.949173245] [controller_server]: Deactivating
+[controller_server-12] [INFO] [1793768155.949185071] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-12] [INFO] [1793768155.949196213] [local_costmap.local_costmap]: Deactivating
+[parameter_bridge-3] [INFO] [1793768155.949115098] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1793768155.949118452] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ekf_node-5] [INFO] [1793768155.949119993] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-11] [INFO] [1793768155.949128734] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-17] [INFO] [1793768155.949186009] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[opennav_docking-21] [INFO] [1793768155.949188302] [docking_server]: Deactivating docking_server
+[collision_monitor-20] [INFO] [1793768155.949188567] [collision_monitor]: Deactivating
+[collision_monitor-20] [INFO] [1793768155.949198834] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[waypoint_follower-18] [INFO] [1793768155.949191834] [waypoint_follower]: Deactivating
+[waypoint_follower-18] [INFO] [1793768155.949206817] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[behavior_server-16] [INFO] [1793768155.949230465] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-16] [INFO] [1793768155.949260892] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-16] [INFO] [1793768155.949285887] [behavior_server]: Deactivating
+[behavior_server-16] [INFO] [1793768155.949308373] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[smoother_server-13] [INFO] [1793768155.949246921] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-13] [INFO] [1793768155.949287995] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-13] [INFO] [1793768155.949338543] [smoother_server]: Deactivating
+[smoother_server-13] [INFO] [1793768155.949349043] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[route_server-15] [INFO] [1793768155.949661966] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[route_server-15] [INFO] [1793768155.949707582] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[route_server-15] [INFO] [1793768155.949733469] [route_server]: Deactivating
+[route_server-15] [INFO] [1793768155.949747193] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[async_slam_toolbox_node-11] Unregistering sensor: Custom Described Lidar
+[opennav_docking-21] [INFO] [1793768155.951879468] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[waypoint_follower-18] [INFO] [1793768155.959384094] [waypoint_follower]: Cleaning up
+[collision_monitor-20] [INFO] [1793768155.959384151] [collision_monitor]: Cleaning up
+[collision_monitor-20] [INFO] [1793768155.959414557] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[collision_monitor-20] [INFO] [1793768155.959422008] [collision_monitor]: [scan]: Destroying Scan
+[behavior_server-16] [INFO] [1793768155.959460985] [behavior_server]: Cleaning up
+[velocity_smoother-19] [INFO] [1793768155.959462792] [velocity_smoother]: Cleaning up
+[velocity_smoother-19] [INFO] [1793768155.959486002] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[smoother_server-13] [INFO] [1793768155.959517122] [smoother_server]: Cleaning up
+[route_server-15] [INFO] [1793768155.959918113] [route_server]: Cleaning up
+[behavior_server-16] [INFO] [1793768155.960323881] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[collision_monitor-20] [INFO] [1793768155.960450780] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-19] [INFO] [1793768155.961578973] [velocity_smoother]: Destroying
+[opennav_docking-21] [INFO] [1793768155.962134614] [docking_server]: Cleaning up docking_server
+[smoother_server-13] [INFO] [1793768155.962728042] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[bt_navigator-17] [INFO] [1793768155.962721664] [bt_navigator]: Cleaning up
+[collision_monitor-20] [INFO] [1793768155.963895409] [collision_monitor]: Destroying
+[waypoint_follower-18] [INFO] [1793768155.964103278] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[smoother_server-13] [INFO] [1793768155.964761081] [smoother_server]: Destroying
+[opennav_docking-21] [INFO] [1793768155.965554729] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[route_server-15] [INFO] [1793768155.966146627] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[waypoint_follower-18] [INFO] [1793768155.968534694] [waypoint_follower]: Destroying
+[opennav_docking-21] [INFO] [1793768155.970039640] [docking_server]: Destroying
+[route_server-15] [INFO] [1793768155.970898734] [route_server]: Destroying
+[behavior_server-16] [INFO] [1793768155.972125412] [behavior_server]: Destroying
+[coverage_node-23] Traceback (most recent call last):
+[coverage_node-23]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/coverage_node", line 33, in <module>
+[coverage_node-23]     sys.exit(load_entry_point('go2w-coverage==0.1.0', 'console_scripts', 'coverage_node')())
+[coverage_node-23]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[coverage_node-23]   File "/home/dell/go2w_ws/install/go2w_coverage/lib/python3.12/site-packages/go2w_coverage/coverage_node.py", line 613, in main
+[coverage_node-23]     rclpy.spin(node)
+[coverage_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[coverage_node-23]     executor.spin_once()
+[coverage_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[coverage_node-23]     self._spin_once_impl(timeout_sec)
+[coverage_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+[coverage_node-23]     handler, entity, node = self.wait_for_ready_callbacks(
+[coverage_node-23]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[coverage_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+[coverage_node-23]     return next(self._cb_iter)
+[coverage_node-23]            ^^^^^^^^^^^^^^^^^^^
+[coverage_node-23]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 757, in _wait_for_ready_callbacks
+[coverage_node-23]     wait_set = _rclpy.WaitSet(
+[coverage_node-23]                ^^^^^^^^^^^^^^^
+[coverage_node-23] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[twist_to_stamped.py-4] Traceback (most recent call last):
+[twist_to_stamped.py-4]   File "/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py", line 57, in <module>
+[twist_to_stamped.py-4]     main()
+[twist_to_stamped.py-4]   File "/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py", line 48, in main
+[twist_to_stamped.py-4]     rclpy.spin(node)
+[twist_to_stamped.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[twist_to_stamped.py-4]     executor.spin_once()
+[twist_to_stamped.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[twist_to_stamped.py-4]     self._spin_once_impl(timeout_sec)
+[twist_to_stamped.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+[twist_to_stamped.py-4]     handler, entity, node = self.wait_for_ready_callbacks(
+[twist_to_stamped.py-4]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[twist_to_stamped.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+[twist_to_stamped.py-4]     return next(self._cb_iter)
+[twist_to_stamped.py-4]            ^^^^^^^^^^^^^^^^^^^
+[twist_to_stamped.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+[twist_to_stamped.py-4]     raise ExternalShutdownException()
+[twist_to_stamped.py-4] rclpy.executors.ExternalShutdownException
+[bt_navigator-17] [INFO] [1793768155.990286308] [bt_navigator]: Completed Cleaning up
+[bt_navigator-17] [INFO] [1793768155.990326563] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-17] [INFO] [1793768155.993205008] [bt_navigator]: Destroying
+[lifecycle_manager-22] [INFO] [1793768156.060524150] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 11963]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 11964]
+[INFO] [ekf_node-5]: process has finished cleanly [pid 11967]
+[controller_server-12] [INFO] [1793768156.070103710] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [velocity_smoother-19]: process has finished cleanly [pid 12299]
+[INFO] [collision_monitor-20]: process has finished cleanly [pid 12300]
+[INFO] [async_slam_toolbox_node-11]: process has finished cleanly [pid 12291]
+[INFO] [smoother_server-13]: process has finished cleanly [pid 12293]
+[INFO] [waypoint_follower-18]: process has finished cleanly [pid 12298]
+[INFO] [opennav_docking-21]: process has finished cleanly [pid 12301]
+[INFO] [route_server-15]: process has finished cleanly [pid 12295]
+[controller_server-12] [INFO] [1793768156.080237996] [controller_server]: Cleaning up
+[controller_server-12] [INFO] [1793768156.080256298] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-12] [INFO] [1793768156.080293453] [local_costmap.local_costmap]: Cleaning up
+[INFO] [behavior_server-16]: process has finished cleanly [pid 12296]
+[controller_server-12] [INFO] [1793768156.085533143] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-12] [INFO] [1793768156.087162945] [local_costmap.local_costmap]: Destroying
+[controller_server-12] [INFO] [1793768156.088872534] [controller_server]: Destroying
+[INFO] [bt_navigator-17]: process has finished cleanly [pid 12297]
+[ERROR] [twist_to_stamped.py-4]: process has died [pid 11966, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_control/lib/go2w_control/twist_to_stamped.py --ros-args --params-file /tmp/launch_params_ku3uw9jb'].
+[gazebo-1] [INFO] [1793768156.115064206] [controller_manager.pal_statistics]: Async messages lost 0
+[gazebo-1] [INFO] [1793768156.115104683] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[gazebo-1] [INFO] [1793768156.116233815] [controller_manager.pal_statistics]: Async messages lost 0
+[gazebo-1] [INFO] [1793768156.116242271] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[ERROR] [coverage_node-23]: process has died [pid 12303, exit code 1, cmd '/home/dell/go2w_ws/install/go2w_coverage/lib/go2w_coverage/coverage_node --ros-args --params-file /tmp/launch_params_xw759dvb'].
+[INFO] [lifecycle_manager-22]: process has finished cleanly [pid 12302]
+[INFO] [controller_server-12]: process has finished cleanly [pid 12292]
+[INFO] [gazebo-1]: process has finished cleanly [pid 11962]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[INFO] [planner_server-14]: sending signal 'SIGINT' to process[planner_server-14]
+[INFO] [planner_server-14]: process has finished cleanly [pid 12294]
+[planner_server-14] [INFO] [1793768156.278750284] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793768156.278798699] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-14] [INFO] [1793768156.288943421] [planner_server]: Cleaning up
+[planner_server-14] [INFO] [1793768156.293284537] [global_costmap.global_costmap]: Cleaning up
+[planner_server-14] [INFO] [1793768156.296259773] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793768156.296521052] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793768156.299576237] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-14] [INFO] [1793768156.301087874] [global_costmap.global_costmap]: Destroying
+[planner_server-14] [INFO] [1793768156.303535081] [planner_server]: Destroying

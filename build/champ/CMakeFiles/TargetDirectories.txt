@@ -1,0 +1,9 @@
+/home/dell/go2w_ws/build/champ/CMakeFiles/uninstall.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/champ_uninstall.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/test.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/edit_cache.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/rebuild_cache.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/list_install_components.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/install.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/install/local.dir
+/home/dell/go2w_ws/build/champ/CMakeFiles/install/strip.dir
