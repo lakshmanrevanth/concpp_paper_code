@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<!-- Living Labs scene + Unitree Go2-W. Start with ./start.sh  (robot start: change the go2w <pose> below; x y z roll pitch yaw, z = floor height + 0.42) -->
+<sdf version="1.9">
+  <world name="living_labs">
+    <physics name="2ms" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <scene>
+      <ambient>0.8 0.8 0.8 1</ambient>
+      <background>0.7 0.75 0.8 1</background>
+      <grid>false</grid>
+    </scene>
+
+    <!-- indoor scene: soft light from above without shadows (the roof would shadow everything) -->
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 30 0 0 0</pose>
+      <diffuse>0.6 0.6 0.6 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+      <direction>-0.3 0.2 -0.9</direction>
+    </light>
+    <light type="point" name="robot_area_light">
+      <pose>24.68 -10.00 3.02 0 0 0</pose>
+      <diffuse>0.5 0.5 0.5 1</diffuse>
+      <attenuation><range>20</range><constant>0.5</constant><linear>0.05</linear><quadratic>0.01</quadratic></attenuation>
+      <cast_shadows>false</cast_shadows>
+    </light>
+
+    <include>
+      <uri>model://living_labs</uri>
+      <name>living_labs</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://go2w</uri>
+      <name>go2w</name>
+      <pose>24.677 -9.999 0.436 0 0 2.618</pose>
+    </include>
+  </world>
+</sdf>
