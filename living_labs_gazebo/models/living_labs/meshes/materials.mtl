@@ -1,0 +1,640 @@
+newmtl Big_Walls_Texture
+map_Kd Image_3.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl White_Parts
+map_Kd Image_17.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Robot
+map_Kd Image_23.png
+map_Ke Image_23.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Cybersecurity_Enter
+map_Kd Image_41.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Speakers
+map_Kd Image_32.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl color_b2b2b2
+Ka 0.7 0.7 0.7
+Kd 0.7 0.7 0.7
+Ks 0.1 0.1 0.1
+Ns 20
+d 1
+illum 2
+
+newmtl vray_Black
+Ka 0.3627 0.3627 0.3627
+Kd 0.3627 0.3627 0.3627
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Turbine_Grey
+Ka 0.0847 0.0847 0.0847
+Kd 0.0847 0.0847 0.0847
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Turbine_Metal
+Ka 0.5515 0.5461 0.5461
+Kd 0.5515 0.5461 0.5461
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl vray_Red_Wire
+Ka 0.0867 0.0387 0.0472
+Kd 0.0867 0.0387 0.0472
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl vray_Yellow_Wire
+Ka 0.4621 0.3564 0.2232
+Kd 0.4621 0.3564 0.2232
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl vray_Green_Metallic
+Ka 0.0343 0.1119 0.0999
+Kd 0.0343 0.1119 0.0999
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Emission
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Specular_black
+Ka 0.0298 0.0298 0.0298
+Kd 0.0298 0.0298 0.0298
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Right_CMS
+map_Kd Image_43.png
+map_Ke Image_43.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Helix_TV
+map_Kd Image_39.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Office_Files
+map_Kd Image_22.png
+map_Ke Image_22.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl SOC_Emission
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Wide_CMS
+map_Kd Image_36.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Objects_02
+map_Kd Image_13.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Infosys_Glow
+Ka 1.0000 0.6566 0.5225
+Kd 1.0000 0.6566 0.5225
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 0.2760 0.2760 0.2760
+
+newmtl Pattern
+map_Kd Image_46.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Green_Glass
+Ka 0.2016 0.5029 0.4508
+Kd 0.2016 0.5029 0.4508
+Ks 0.1 0.1 0.1
+Ns 20
+d 0.350
+illum 2
+
+newmtl Material
+Ka 0.8000 0.8000 0.8000
+Kd 0.8000 0.8000 0.8000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Infosys_Helix
+map_Kd Image_35.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl SOC_Shell
+map_Kd Image_15.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl SOC_Screen
+map_Kd Image_48.png
+map_Ke Image_48.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Trees
+map_Kd Image_27.png
+map_Ke Image_27.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl glass
+Ka 0.8000 0.8000 0.8000
+Kd 0.8000 0.8000 0.8000
+Ks 0.1 0.1 0.1
+Ns 20
+d 0.350
+illum 2
+
+newmtl Cybersecurity_Exit
+map_Kd Image_50.png
+map_d Image_50.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Vertical_banner
+map_Kd Image_34.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Admin_Room_Unlit
+map_Kd Image_1.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Trans__Plane
+Ka 0.8000 0.8000 0.8000
+Kd 0.8000 0.8000 0.8000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Chairs_Net
+map_Kd Image_28.png
+map_d Image_28.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Brick_Wall
+map_Kd Image_4.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Plants_01
+map_Kd Image_33.png
+map_Ke Image_33.png
+map_d Image_33.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Facade
+map_Kd Image_30.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Metal_01
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl AC_Planes
+map_Kd Image_21.png
+map_Ke Image_21.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Tennis_Tv
+map_Kd Image_40.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Grey_Walls_New
+map_Kd Image_11.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Orange_Names
+Ka 0.5972 0.1046 0.0262
+Kd 0.5972 0.1046 0.0262
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl GlassMetal
+map_Kd Image_26.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 0.350
+illum 2
+
+newmtl Cylindrical_Pillar
+map_Kd Image_42.png
+map_Ke Image_42.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Chairs_Seat
+map_Kd Image_6.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Escelator_Stairs
+map_Kd Image_20.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Coffee_Room
+map_Kd Image_7.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Grey_Part
+map_Kd Image_10.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Golden_Metal
+Ka 0.7453 0.6411 0.3915
+Kd 0.7453 0.6411 0.3915
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Left_CMS
+map_Kd Image_44.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Marble_Floors
+map_Kd Image_12.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl EscelaorPlane
+map_Kd Image_19.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Infosys___Banner
+map_Kd Image_37.png
+map_Ke Image_37.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl 2nd_Floor
+map_Kd Image_0.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Grass_Wall
+map_Kd Image_9.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Small_Room
+map_Kd Image_14.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl SOC_Banner
+map_Kd Image_47.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl VR
+map_Kd Image_25.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Big_Part
+map_Kd Image_2.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Tennis_Court
+map_Kd Image_16.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Coffee_Branding
+map_Kd Image_49.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Fabric_Part
+map_Kd Image_8.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Names
+map_Kd Image_24.png
+map_d Image_24.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Whiteboard_Enter
+map_Kd Image_51.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Wooden_Part
+map_Kd Image_18.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl SOC_Laptops
+map_Kd Image_45.png
+map_Ke Image_45.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Laptops
+map_Kd Image_38.png
+map_Ke Image_38.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+Ke 1.0000 1.0000 1.0000
+
+newmtl Projector
+map_Kd Image_29.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Chairs_Black
+map_Kd Image_5.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
+
+newmtl Coffee__Machine
+map_Kd Image_31.png
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.000
+illum 2
