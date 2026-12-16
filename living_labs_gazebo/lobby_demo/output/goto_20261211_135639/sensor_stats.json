@@ -1,0 +1,195 @@
+{
+ "wall_seconds": 15905.3,
+ "topics": {
+  "/lidar/points": {
+   "type": "sensor_msgs/msg/PointCloud2",
+   "what": "3D lidar point cloud (raw sensor)",
+   "rate_hz": 1.77,
+   "avg_msg_kB": 360.16,
+   "bandwidth_kB_s": 639.0,
+   "messages": 28220,
+   "publishers": [
+    "ros_gz_bridge"
+   ],
+   "subscribers": [
+    "scan_from_cloud"
+   ]
+  },
+  "/scan": {
+   "type": "sensor_msgs/msg/LaserScan",
+   "what": "2D scan cut from the 3D cloud (scan_from_cloud.py)",
+   "rate_hz": 1.81,
+   "avg_msg_kB": 1.46,
+   "bandwidth_kB_s": 2.7,
+   "messages": 28867,
+   "publishers": [
+    "scan_from_cloud"
+   ],
+   "subscribers": [
+    "amcl",
+    "collision_monitor",
+    "global_costmap",
+    "local_costmap",
+    "rviz2"
+   ]
+  },
+  "/odom": {
+   "type": "nav_msgs/msg/Odometry",
+   "what": "odometry (robot motion estimate)",
+   "rate_hz": 3.55,
+   "avg_msg_kB": 0.71,
+   "bandwidth_kB_s": 2.5,
+   "messages": 56439,
+   "publishers": [
+    "ros_gz_bridge"
+   ],
+   "subscribers": [
+    "bt_navigator",
+    "controller_server",
+    "goto_monitor"
+   ]
+  },
+  "/tf": {
+   "type": "tf2_msgs/msg/TFMessage",
+   "what": "transforms: odom->base_link (odometry), map->odom (AMCL / SLAM)",
+   "rate_hz": 5.36,
+   "avg_msg_kB": 0.1,
+   "bandwidth_kB_s": 0.5,
+   "messages": 85299,
+   "publishers": [
+    "amcl",
+    "ros_gz_bridge"
+   ],
+   "subscribers": [
+    "amcl",
+    "behavior_server",
+    "bt_navigator",
+    "collision_monitor",
+    "docking_server",
+    "goto_monitor",
+    "route_server",
+    "smoother_server",
+    "transform_listener_impl_5569f2ddd6d0",
+    "transform_listener_impl_5ecc22bddd60",
+    "transform_listener_impl_60c68fa82250"
+   ]
+  },
+  "/tf_static": {
+   "type": "tf2_msgs/msg/TFMessage",
+   "what": "sensor mounting positions on the robot",
+   "rate_hz": 0.0,
+   "avg_msg_kB": 0.1,
+   "bandwidth_kB_s": 0.0,
+   "messages": 4,
+   "publishers": [
+    "camera_tf",
+    "lidar_tf"
+   ],
+   "subscribers": [
+    "amcl",
+    "behavior_server",
+    "bt_navigator",
+    "collision_monitor",
+    "docking_server",
+    "goto_monitor",
+    "route_server",
+    "smoother_server",
+    "transform_listener_impl_5569f2ddd6d0",
+    "transform_listener_impl_5ecc22bddd60",
+    "transform_listener_impl_60c68fa82250"
+   ]
+  },
+  "/camera/image_raw": {
+   "type": "sensor_msgs/msg/Image",
+   "what": "front RGB camera 640x480",
+   "rate_hz": 1.68,
+   "avg_msg_kB": 900.05,
+   "bandwidth_kB_s": 1514.7,
+   "messages": 26767,
+   "publishers": [
+    "ros_gz_bridge"
+   ],
+   "subscribers": []
+  },
+  "/map": {
+   "type": "nav_msgs/msg/OccupancyGrid",
+   "what": "the occupancy map (loaded file or SLAM)",
+   "rate_hz": 0.0,
+   "avg_msg_kB": 328.95,
+   "bandwidth_kB_s": 0.1,
+   "messages": 3,
+   "publishers": [
+    "map_server"
+   ],
+   "subscribers": [
+    "amcl",
+    "global_costmap",
+    "rviz2"
+   ]
+  },
+  "/amcl_pose": {
+   "type": "geometry_msgs/msg/PoseWithCovarianceStamped",
+   "what": "AMCL position estimate",
+   "rate_hz": 0.02,
+   "avg_msg_kB": 0.36,
+   "bandwidth_kB_s": 0.0,
+   "messages": 267,
+   "publishers": [
+    "amcl"
+   ],
+   "subscribers": []
+  },
+  "/cmd_vel": {
+   "type": "geometry_msgs/msg/Twist",
+   "what": "velocity command to the robot (Nav2 output)",
+   "rate_hz": 4.26,
+   "avg_msg_kB": 0.05,
+   "bandwidth_kB_s": 0.2,
+   "messages": 67822,
+   "publishers": [
+    "collision_monitor",
+    "docking_server"
+   ],
+   "subscribers": [
+    "ros_gz_bridge"
+   ]
+  },
+  "/clock": {
+   "type": "rosgraph_msgs/msg/Clock",
+   "what": "simulation time",
+   "rate_hz": 86.69,
+   "avg_msg_kB": 0.01,
+   "bandwidth_kB_s": 1.0,
+   "messages": 1378896,
+   "publishers": [
+    "ros_gz_bridge"
+   ],
+   "subscribers": [
+    "amcl",
+    "behavior_server",
+    "bt_navigator",
+    "bt_navigator_navigate_through_poses_rclcpp_node",
+    "bt_navigator_navigate_to_pose_rclcpp_node",
+    "collision_monitor",
+    "controller_server",
+    "docking_server",
+    "global_costmap",
+    "goto_monitor",
+    "lifecycle_manager_localization",
+    "lifecycle_manager_navigation",
+    "local_costmap",
+    "map_server",
+    "planner_server",
+    "route_server",
+    "rviz2",
+    "scan_from_cloud",
+    "smoother_server",
+    "transform_listener_impl_5569f2ddd6d0",
+    "transform_listener_impl_5ecc22bddd60",
+    "transform_listener_impl_60c68fa82250",
+    "velocity_smoother",
+    "waypoint_follower"
+   ]
+  }
+ }
+}
