@@ -1,0 +1,44 @@
+<section id="b3">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0"><span class="kind g">How it works</span>Drones · 3 of 3</p>
+<h2 class="t r" style="--i:1">Grow the walls, shrink the drone</h2>
+<div class="col">
+<p class="pt r" style="--i:2">Will a drone with 1 m of propellers fit through this door? Checking every part of its body is hard.</p>
+<p class="pt r" style="--i:3">Trick: make every wall <b>fatter</b> by the drone’s radius, and treat the drone as a <b>dot</b>. Any path for the dot is safe for the real drone.</p>
+<p class="pt key r" style="--i:4">Robi did exactly this with its <span class="robi">fat walls</span> in chapter 6. Same idea, now in the air.</p>
+<p class="tech r" style="--i:5"><b>Configuration space</b>: inflate obstacles by the robot radius (Minkowski sum), plan for a point. Ours: 0.56 m radius, with a 0.50 m fallback so 1.2–1.5 m doors don’t close up.</p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=928,H=524;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+const M=70;const RS=[[0,0,13.2,0.15],[0,7.35,13.2,0.15],[0,0,0.15,7.5],[13.05,0,0.15,7.5],[6.2,0.15,0.2,2.65],[6.2,4.2,0.2,3.15],[2.4,4.6,1.2,1.2],[9.4,1.6,0.6,0.6],[8.6,5.0,1.6,0.9]];
+const P=[[2.0,2.0],[4.6,2.4],[6.3,3.5],[8.2,3.6],[11.2,3.4],[11.6,6.6]];const CL=[0];for(let i=1;i<P.length;i++)CL.push(CL[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));const TOT=CL[CL.length-1];
+function at(s){s=Math.max(0,Math.min(s,TOT-0.001));let i=1;while(CL[i]<s)i++;const f=(s-CL[i-1])/(CL[i]-CL[i-1]),a=P[i-1],b=P[i];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}
+function sm(q){q=Math.max(0,Math.min(1,q));return(1-Math.cos(Math.PI*q))/2}
+const CYC=12;
+function draw(t){const u=t%CYC,ox2=(W-13.2*M)/2,oy2=(H-7.5*M)/2;g.translate(ox2,oy2);
+const grow=sm((u-1.5)/1.6),shrink=sm((u-3.4)/1.0),fly=sm((u-4.6)/5.2);const r=0.56*grow;
+g.fillStyle='rgba(242,169,59,0.22)';g.strokeStyle='rgba(242,169,59,0.22)';g.lineJoin='round';g.lineWidth=2*r*M;
+if(r>0.001)for(const b of RS){g.strokeRect(b[0]*M,b[1]*M,b[2]*M,b[3]*M);g.fillRect(b[0]*M,b[1]*M,b[2]*M,b[3]*M)}
+g.fillStyle='#DEE5EE';for(const b of RS)g.fillRect(b[0]*M,b[1]*M,b[2]*M,b[3]*M);
+if(u>4.6){g.setLineDash([10,10]);g.strokeStyle='rgba(238,241,245,0.45)';g.lineWidth=3;g.beginPath();g.moveTo(P[0][0]*M,P[0][1]*M);for(let i=1;i<P.length;i++)g.lineTo(P[i][0]*M,P[i][1]*M);g.stroke();g.setLineDash([])}
+const p=at(fly*TOT),X=p[0]*M,Y=p[1]*M,rad=0.56*M*(1-shrink)+8*shrink;
+g.fillStyle='rgba(92,200,245,'+(0.25*(1-shrink))+')';g.beginPath();g.arc(X,Y,rad,0,6.283);g.fill();g.strokeStyle='#5CC8F5';g.lineWidth=3;g.beginPath();g.arc(X,Y,rad,0,6.283);g.stroke();
+if(shrink<0.95){g.globalAlpha=1-shrink;g.strokeStyle='#5CC8F5';g.lineWidth=4;g.beginPath();g.moveTo(X-25,Y-25);g.lineTo(X+25,Y+25);g.moveTo(X+25,Y-25);g.lineTo(X-25,Y+25);g.stroke();g.globalAlpha=1}
+g.fillStyle='#F2A93B';g.beginPath();g.arc(X,Y,8,0,6.283);g.fill();
+g.setTransform(k,0,0,k,ox,oy)}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="under">White: real walls. <b>Amber halo</b>: walls grown by 0.56 m. <i>Blue circle</i>: the drone’s real size, shrinking to a dot that fits through the 1.4 m door.</p>
+<div class="foot"><p>Part 2 · Drones</p><p class="pg"></p></div>
+<aside>How it works. Tell the plain version first; read the "For engineers" box only if the audience is technical.
+
+Now the drone has a map. Before planning a route there is a geometry problem: the drone is not a point. With propellers it is about a metre across, so every time you plan you would have to ask "does the whole body fit here?", which is slow and error-prone.
+
+The classic robotics trick is configuration space, or C-space. Watch: first the drone is shown at its real size, the blue circle. Then every wall grows outward by the drone's radius, 0.56 metres, the amber halo. At the same time the drone shrinks to a dot. The two pictures are equivalent: the dot touches the grown wall exactly when the real drone would touch the real wall. Now planning is just "keep the dot out of the amber", and the dot flies through the doorway.
+
+The catch is narrow doorways. A 1.2 metre door minus 0.56 metres on each side leaves almost nothing, so the planner first tries the full safety bubble and, only if a passage is closed, retries with a tighter 0.50 metre bubble.
+
+One more detail from the report: coverage is planned on coarse 1 metre cells, but each cell's actual target is the centre of its safe 0.25 metre sub-cells, so drones hug walls neatly instead of aiming at a cell centre that might be inside the halo.</aside>
+</section>

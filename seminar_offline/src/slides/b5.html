@@ -1,0 +1,47 @@
+<section id="b5">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0"><span class="kind p">Our project</span>Drones · 2 of 5</p>
+<h2 class="t r" style="--i:1">A swarm with no boss</h2>
+<div class="col">
+<p class="pt r" style="--i:2">No central computer. Every drone follows the <b>same rules</b> and chats with its neighbours.</p>
+<p class="pt r" style="--i:3">They tell each other “I’m here, I’m going there” and “this part is done”, and <b>spread out</b>, so the hall splits itself into zones.</p>
+<p class="pt key r" style="--i:4">A drone goes silent for <b>3 s</b>? The others assume it is lost and finish its zone.</p>
+<p class="tech r" style="--i:5">Fully decentralised. Intent at 5 Hz (pose, goal, next 6 cells); map deltas at 2 Hz (free / wall / covered). Repulsion from teammates’ goals and paths. 3 s heartbeat timeout ⇒ area reassigned.</p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=928,H=524;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+const CW=34,RH=19,Z=26,OX=22,OY=15,N=10;const obs=new Uint8Array(CW*RH);
+function bx(x,y,w,h){for(let i=x;i<x+w;i++)for(let j=y;j<y+h;j++)obs[j*CW+i]=1}
+bx(6,4,1,6);bx(26,10,1,6);bx(14,14,4,1);bx(20,3,3,2);bx(9,13,2,2);
+const COL=['#F2A93B','#5CC8F5','#E6789A','#8BD17C','#B59CF2','#F2D35C','#5CE0C8','#F28A5C','#7CA8F2','#D9D9D9'];
+let own,D,t0,dead,expired,done;
+function reset(){own=new Int8Array(CW*RH).fill(-1);D=[];for(let i=0;i<N;i++){const a=i*6.283/N;const x=Math.round(17+Math.cos(a)*3.2),y=Math.round(9.5+Math.sin(a)*2.6);D.push({p:[x,y],c:[x,y],n:null,tg:null,f:0,dir:a+Math.PI});own[y*CW+x]=i}dead=false;expired=false;done=-1;t0=null}
+function alive(i){return!(dead&&i===4)}
+function vis(i){return alive(i)||!expired}
+function choose(i){const d=D[i];let best=null,bc=1e9;for(let j=0;j<RH;j++)for(let x=0;x<CW;x++){const n=j*CW+x;if(obs[n]||own[n]>=0)continue;let cst=Math.abs(x-d.p[0])+Math.abs(j-d.p[1]);for(let o=0;o<N;o++){if(o===i||!vis(o))continue;const e=D[o];if(e.tg&&e.tg[0]===x&&e.tg[1]===j)cst+=25;const dd=Math.hypot(x-e.p[0],j-e.p[1]);if(dd<5)cst+=(5-dd)*2.2}const ang=Math.atan2(j-9.5,x-17);cst+=0.6*(1-Math.cos(ang-(d.dir-Math.PI)))*(t0!==null&&tnow-t0<4?2:0);if(cst<bc){bc=cst;best=[x,j]}}d.tg=best}
+function nb4(x,y){return[[x+1,y],[x-1,y],[x,y+1],[x,y-1]].filter(([a,b])=>a>=0&&b>=0&&a<CW&&b<RH&&!obs[b*CW+a])}
+function next(i){const d=D[i];if(!d.tg)return null;const dist=new Int16Array(CW*RH).fill(-1),q=[d.tg[1]*CW+d.tg[0]];dist[q[0]]=0;while(q.length){const n=q.shift();for(const [a,b] of nb4(n%CW,(n/CW)|0)){const m=b*CW+a;if(dist[m]>=0)continue;dist[m]=dist[n]+1;q.push(m)}}let best=null,bd=1e9;for(const [a,b] of nb4(d.p[0],d.p[1])){const m=b*CW+a;if(dist[m]>=0&&dist[m]<bd){bd=dist[m];best=[a,b]}}return best}
+let tnow=0,last=null;reset();
+function draw(t){tnow=t;if(t0===null)t0=t;if(last===null)last=t;const dt=Math.min(0.05,t-last);last=t;const el=t-t0;
+if(el>7)dead=true;if(el>10)expired=true;
+let rem=0;for(let n=0;n<CW*RH;n++)if(!obs[n]&&own[n]<0)rem++;if(rem===0&&done<0)done=t;if(done>0&&t-done>3){reset();return}
+for(let i=0;i<N;i++){const d=D[i];if(!alive(i))continue;if(!d.n){if(!d.tg||own[d.tg[1]*CW+d.tg[0]]>=0||(d.p[0]===d.tg[0]&&d.p[1]===d.tg[1]))choose(i);d.n=next(i);d.f=0}if(d.n){d.f+=dt*4;if(d.f>=1){d.p=d.n;d.n=null;const n=d.p[1]*CW+d.p[0];if(own[n]<0)own[n]=i}}d.c=d.n?[d.p[0]+(d.n[0]-d.p[0])*d.f,d.p[1]+(d.n[1]-d.p[1])*d.f]:d.p}
+for(let j=0;j<RH;j++)for(let x=0;x<CW;x++){const n=j*CW+x,X=OX+x*Z,Y=OY+j*Z;if(obs[n]){g.fillStyle='rgba(222,229,238,0.9)';g.fillRect(X+1,Y+1,Z-2,Z-2)}else if(own[n]>=0){g.globalAlpha=0.42;g.fillStyle=COL[own[n]];g.fillRect(X+1.5,Y+1.5,Z-3,Z-3);g.globalAlpha=1}else{g.fillStyle='rgba(120,150,200,0.07)';g.fillRect(X+1.5,Y+1.5,Z-3,Z-3)}}
+g.lineWidth=1.5;for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){if(!alive(i)||!alive(j))continue;const a=D[i].c,b=D[j].c;if(Math.hypot(a[0]-b[0],a[1]-b[1])<9){g.strokeStyle='rgba(238,241,245,0.13)';g.beginPath();g.moveTo(OX+a[0]*Z+Z/2,OY+a[1]*Z+Z/2);g.lineTo(OX+b[0]*Z+Z/2,OY+b[1]*Z+Z/2);g.stroke()}}
+for(let i=0;i<N;i++){const d=D[i],X=OX+d.c[0]*Z+Z/2,Y=OY+d.c[1]*Z+Z/2;if(alive(i)){g.fillStyle=COL[i];g.beginPath();g.arc(X,Y,10,0,6.283);g.fill();g.strokeStyle='#0A1120';g.lineWidth=3;g.beginPath();g.moveTo(X-6,Y-6);g.lineTo(X+6,Y+6);g.moveTo(X+6,Y-6);g.lineTo(X-6,Y+6);g.stroke()}else{g.strokeStyle='#8D9BB3';g.lineWidth=4;g.beginPath();g.moveTo(X-10,Y-10);g.lineTo(X+10,Y+10);g.moveTo(X+10,Y-10);g.lineTo(X-10,Y+10);g.stroke();if(!expired){const q=(el-7)/3;g.strokeStyle='#EE785A';g.lineWidth=4;g.beginPath();g.arc(X,Y,22,-Math.PI/2,-Math.PI/2+6.283*(1-q));g.stroke()}}}}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="under">Each colour: cells one drone covered. Faint lines: drones in radio range. At 7 s one drone fails (grey X). Its 3-second countdown runs out and the others take over its sector.</p>
+<div class="foot"><p>Part 2 · Drones</p><p class="pg"></p></div>
+<aside>Our project.
+
+Now several drones at once. Most multi-robot systems have a central server that hands out jobs. That is simple, but if the server or its radio link dies, the whole swarm stops. So this swarm has no boss: every drone runs an identical copy of the planner and coordinates only by talking to its peers.
+
+There are just two kinds of messages. Intent, five times a second: "I am here, I am heading there, these are my next six cells." Map news, twice a second: the cells I just discovered to be free, wall or covered. With more than six drones, the heavy map news only goes to the six nearest neighbours, so the radio traffic per drone stays bounded however big the swarm gets.
+
+How do they avoid all chasing the same cells? Simple social rules: avoid cells another drone has chosen as its goal, avoid its planned path, keep some distance from other drones, and at the start spread out radially. Nobody assigns sectors, yet in the animation the room splits itself into neat coloured regions.
+
+And fault tolerance: watch the drone that fails at seven seconds. Everyone keeps respecting its claims for three seconds, the red countdown, because it might just be a radio hiccup. After three seconds of silence it is declared lost, and its neighbours absorb its area.</aside>
+</section>

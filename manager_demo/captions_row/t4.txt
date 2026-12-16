@@ -1,0 +1,1 @@
+Empty room 12 m x 12 m (400 cells)  |  all 10 robots start side by side in the first row

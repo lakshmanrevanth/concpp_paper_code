@@ -1,0 +1,1 @@
+Each robot covers its own band of cells: no cell is covered twice and no robots collide.

@@ -1,0 +1,1 @@
+Same room with the robots spread along the first row: 161 s. A packed start costs time.

@@ -1,0 +1,1 @@
+Empty room 12 m x 12 m  =  20 x 20 cells of 0.6 m  =  400 cells to cover

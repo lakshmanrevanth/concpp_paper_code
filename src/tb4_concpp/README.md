@@ -52,6 +52,7 @@ src/tb4_concpp/scripts/run_demo_video.sh 8                        # 8 = video sp
 |---|---|---|
 | `robots` | `10` | number of TurtleBot 4 robots |
 | `layout` | `empty20` | `empty20` empty 20 x 20 room; `warehouse20` 20 x 20 crop of the paper's warehouse map; `warehouse` 12 x 12 crop; `empty` 12 x 12 |
+| `start` | `spread` | `spread` robots spread along the bottom row; `cluster` all robots side by side in the first row, from the left corner |
 | `cell_size` | `0.6` | cell size in metres (paper's real TurtleBot test: 0.61 m) |
 | `planner` | `concpp` | `concpp` = the paper. `ondemcpp` and `concpp_plus` are only kept for comparison |
 | `rviz` | `true` | open RViz |

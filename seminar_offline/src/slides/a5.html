@@ -1,0 +1,47 @@
+<section id="a5">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0">Chapter 6 · Draw the map yourself</p>
+<div class="track r" style="--i:0"><p class="done">1 · The job</p><p class="done">2 · In the dark</p><p class="done">3 · Eyes open</p><p class="done">4 · Whom to trust?</p><p class="done">5 · Lost!</p><p class="on">6 · The map</p><p class="">7 · The way</p><p class="">8 · Tea!</p></div>
+<h2 class="t r" style="--i:1">Flashback: where did the map come from?</h2>
+<div class="col s2">
+<p class="beat r" style="--i:2">A week earlier, Robi’s first day in the house: <b>no map at all</b>. So it drew one.</p>
+<p class="idea r" style="--i:3">While driving, Robi draws each laser dot at the place where it <b>thinks</b> it is.</p>
+<p class="idea fragment">But the counting drifts, so the drawing slowly <b>bends</b>.</p>
+<p class="idea fragment">Back at the start, Robi <b>recognises</b> the place and fixes the whole drawing: the map <b>snaps straight</b>.</p>
+<p class="why r" style="--i:4">To find itself Robi needs a map; to draw a map it needs to know where it is. So it does <b>both at once</b>.</p>
+<p class="term r" style="--i:5"><span>SLAM</span><span>Loop closure</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+const V=view(14,40,900,470);
+const ST=[1.5,6.4];const P=route([ST,[8.2,6.8],[12.4,5.6],[12.6,7.8],[11.4,5.8],[8.3,2.2],[4.0,3.6],[2.2,2.4],[2.8,4.0],[2.4,5.6],[1.7,6.3]]);
+const th0=Math.atan2(P[3][1]-P[0][1],P[3][0]-P[0][0]);const T=drive(P,ST[0],ST[1],th0,1.6,1/60);
+const E=[];let x=ST[0],y=ST[1],h=th0;for(const p of T){h+=p[4]+0.007*p[3];x+=Math.cos(h)*p[3]*1.02;y+=Math.sin(h)*p[3]*1.02;E.push([x,y,h])}
+const SC=[];SEED=9;for(let i=0;i<T.length;i+=18){const p=T[i],e=E[i];for(let r=0;r<64;r++){const a=r*6.283/64+rnd()*0.08,d=cast(p[0],p[1],p[2]+a,6);if(d<6)SC.push([i,p[0]+Math.cos(p[2]+a)*d,p[1]+Math.sin(p[2]+a)*d,e[0]+Math.cos(e[2]+a)*d,e[1]+Math.sin(e[2]+a)*d])}}
+const DUR=T.length/60,CYC=DUR+6;
+run((t)=>{const u=t%CYC,n=Math.min(T.length-1,Math.floor(u*60)),cl=u>DUR+0.8?Math.min(1,(u-DUR-0.8)/1.6):0,f=(1-Math.cos(Math.PI*cl))/2;const M=V.M;
+g.fillStyle='#111A2E';g.fillRect(V.X(0),V.Y(0),HW*M,HH*M);drawHouse(V,{floor:false,labels:false,furn:false,wall:'rgba(222,229,238,.08)'});
+g.fillStyle=cl>0.99?'rgba(242,169,59,.9)':'rgba(140,210,245,.85)';for(const s of SC){if(s[0]>n)break;const X=s[3]+(s[1]-s[3])*f,Y=s[4]+(s[2]-s[4])*f;g.fillRect(V.X(X)-1.8,V.Y(Y)-1.8,3.6,3.6)}
+g.strokeStyle='rgba(92,200,245,.8)';g.lineWidth=3;g.beginPath();for(let i=0;i<=n;i+=3){const X=E[i][0]+(T[i][0]-E[i][0])*f,Y=E[i][1]+(T[i][1]-E[i][1])*f;i?g.lineTo(V.X(X),V.Y(Y)):g.moveTo(V.X(X),V.Y(Y))}g.stroke();
+g.strokeStyle='#EEF1F5';g.lineWidth=3;g.beginPath();g.arc(V.X(ST[0]),V.Y(ST[1]),14,0,6.283);g.stroke();label('start',V.X(ST[0]),V.Y(ST[1])+34,15,'#EEF1F5','center');
+const e=E[n],p=T[n];drawRobi(V,e[0]+(p[0]-e[0])*f,e[1]+(p[1]-e[1])*f,e[2]+ang(p[2]-e[2])*f,{r:0.3});
+const err=Math.hypot(e[0]-p[0],e[1]-p[1])*(1-f);g.fillStyle='rgba(10,17,32,.88)';rr(24,52,330,62,10);
+label(cl>0?(cl<1?'Loop closure: fixing the map…':'Map fixed!'):'Drawing while driving…',38,78,19,cl>0?'#F2A93B':'#EEF1F5');label('drift so far: '+err.toFixed(2)+' m',38,104,16,'#B6C2D4');
+if(u>DUR&&u<DUR+2.4)bubble(V.X(e[0]),V.Y(e[1])-30,'I’ve been here before!',16,1);
+});
+</script></template></div>
+<p class="under"><i>Blue dots</i>: the map Robi draws from its laser, placed where Robi <i>thinks</i> it is. Back at the white start ring, the map <b>snaps straight</b>.</p>
+<div class="foot"><p>Part 1 · Robi’s story</p><p class="pg"></p></div>
+<aside>Let's rewind. Robi had a map, but where did it come from? On Robi's first day in Grandma's house there was no map at all, so Robi had to draw it.
+
+Imagine sketching the floor plan of a museum while you walk through it. Every time you see a wall, you draw it on your paper, at the place where you think you are standing. Robi does exactly that: every laser dot is drawn where Robi thinks it is. Drawing the map and keeping track of yourself on it, both at once, is called SLAM: Simultaneous Localization And Mapping.
+
+Watch: Robi drives through the whole house, and each laser sweep adds blue dots to the drawing. At first it looks great.
+
+[Click: question.] But the wheel count drifts a little, so the dots slowly land in slightly wrong places and the drawing bends. If you were the one sketching, how would you notice?
+
+[Click: answer.] You'd walk back to the entrance and recognise it: "I've been here before, but my sketch says I'm a metre away!" Robi does the same. When it gets back to the start, its laser recognises the place, it works out how far it drifted, and it spreads the correction over the whole trip. The map snaps straight. Engineers call that moment loop closure; in our projects it is done by a program called SLAM Toolbox.
+
+Textbook terms: SLAM estimates poses and map together. SLAM Toolbox is graph-based (smoothing, full SLAM): nodes are poses, edges are odometry and scan-match constraints with information matrices; a loop closure adds an edge and nonlinear least squares (Gauss-Newton or Levenberg-Marquardt, with robust kernels) re-solves every pose. Other SLAM families: EKF-SLAM and FastSLAM.</aside>
+</section>

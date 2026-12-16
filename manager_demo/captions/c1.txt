@@ -1,0 +1,1 @@
+The robots start with no map. Each one builds its own map with SLAM while it drives.

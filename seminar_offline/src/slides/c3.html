@@ -1,0 +1,41 @@
+<section id="c3">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0"><span class="kind p">Our project</span>TurtleBot 4 · 1 of 2</p>
+<h2 class="t r" style="--i:1">Our mission: cover a warehouse, as a team, with no map</h2>
+<div class="col s2">
+<p class="beat task r" style="--i:2">A warehouse at night. A <b>team of TurtleBots</b> must drive over <b>every free square</b>, like cleaning robots sharing a floor. Nobody gives them a map.</p>
+<p class="idea r" style="--i:3">Each robot runs the whole loop from Part 1 <b>by itself</b>: its own SLAM map, its own Nav2 driving.</p>
+<p class="idea r" style="--i:4">A <b>coordinator</b> only picks each robot’s next square, so no two plans collide: the paper’s algorithm, ConCPP.</p>
+<p class="why help r" style="--i:5"><b>SLAM</b> let the team start with no map: shelves appear as the lasers find them. <b>Nav2</b> let the coordinator just say “go there”.</p>
+<p class="term r" style="--i:6"><span>Coverage path planning</span><span>ConCPP</span><span>SLAM Toolbox</span><span>Nav2</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=928,H=524;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+const N=12,Z=40,OX=224,OY=22;const shelf=new Uint8Array(N*N);for(const r of [1,2,4,5,7,8,10,11])for(const cc of [1,2,3,4,7,8,9,10])shelf[r*N+cc]=1;
+const COL=['#F2A93B','#5CC8F5','#E6789A'];let seen,own,R,done;
+function los(x0,y0,x1,y1){const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0))*3;for(let i=1;i<n;i++){const x=Math.round(x0+(x1-x0)*i/n),y=Math.round(y0+(y1-y0)*i/n);if(x===x1&&y===y1)return true;if(shelf[y*N+x])return false}return true}
+function sense(r){const [x,y]=r.p;for(let j=0;j<N;j++)for(let i=0;i<N;i++){if(seen[j*N+i])continue;if(Math.hypot(i-x,j-y)<=3.2&&los(x,y,i,j))seen[j*N+i]=1}}
+function reset(){seen=new Uint8Array(N*N);own=new Int8Array(N*N).fill(-1);R=[[0,0],[6,0],[11,0]].map(p=>({p:p.slice(),n:null,f:0,tg:null}));R.forEach((r,i)=>{own[r.p[1]*N+r.p[0]]=i;sense(r)});done=-1}
+function nb(x,y){return[[x+1,y],[x-1,y],[x,y+1],[x,y-1]].filter(([a,b])=>a>=0&&b>=0&&a<N&&b<N&&!shelf[b*N+a])}
+function bfs(s){const d=new Int16Array(N*N).fill(-1),q=[s];d[s]=0;while(q.length){const n=q.shift();for(const [a,b] of nb(n%N,(n/N)|0)){const m=b*N+a;if(d[m]>=0||!seen[m])continue;d[m]=d[n]+1;q.push(m)}}return d}
+function choose(i){const r=R[i],d=bfs(r.p[1]*N+r.p[0]);let best=null,bc=1e9;for(let n=0;n<N*N;n++){if(shelf[n]||!seen[n]||own[n]>=0||d[n]<0)continue;let cst=d[n];for(let o=0;o<3;o++){if(o===i)continue;const e=R[o];if(e.tg===n)cst+=30;const dd=Math.abs(n%N-e.p[0])+Math.abs(((n/N)|0)-e.p[1]);if(dd<4)cst+=(4-dd)*1.5}if(cst<bc){bc=cst;best=n}}r.tg=best}
+function next(i){const r=R[i];if(r.tg===null)return null;const d=bfs(r.tg);let best=null,bd=1e9;for(const [a,b] of nb(r.p[0],r.p[1])){const m=b*N+a;if(d[m]>=0&&d[m]<bd){bd=d[m];best=[a,b]}}return best}
+reset();let last=null;
+function draw(t){if(last===null)last=t;const dt=Math.min(0.05,t-last);last=t;
+let idle=0;for(let i=0;i<3;i++){const r=R[i];if(!r.n){if(r.tg===null||own[r.tg]>=0||r.tg===r.p[1]*N+r.p[0])choose(i);r.n=next(i);r.f=0;if(!r.n){idle++;continue}}r.f+=dt*3;if(r.f>=1){r.p=r.n;r.n=null;const n=r.p[1]*N+r.p[0];if(own[n]<0)own[n]=i;sense(r)}}
+if(idle===3&&done<0)done=t;if(done>0&&t-done>3.5)reset();
+for(let j=0;j<N;j++)for(let i=0;i<N;i++){const n=j*N+i,x=OX+i*Z,y=OY+j*Z;if(!seen[n]){g.fillStyle='rgba(120,150,200,0.09)'}else if(shelf[n]){g.fillStyle='rgba(222,229,238,0.9)'}else if(own[n]>=0){g.globalAlpha=0.5;g.fillStyle=COL[own[n]]}else{g.fillStyle='rgba(92,200,245,0.16)'}g.fillRect(x+2,y+2,Z-4,Z-4);g.globalAlpha=1}
+g.strokeStyle='rgba(238,241,245,0.6)';g.lineWidth=3;g.strokeRect(OX,OY,N*Z,N*Z);
+for(let i=0;i<3;i++){const r=R[i],cp=r.n?[r.p[0]+(r.n[0]-r.p[0])*r.f,r.p[1]+(r.n[1]-r.p[1])*r.f]:r.p,X=OX+cp[0]*Z+Z/2,Y=OY+cp[1]*Z+Z/2;g.strokeStyle='rgba(242,169,59,0.12)';g.lineWidth=1;for(let a=0;a<24;a++){const an=a*6.283/24;g.beginPath();g.moveTo(X,Y);g.lineTo(X+Math.cos(an)*3.2*Z,Y+Math.sin(an)*3.2*Z);g.stroke()}g.fillStyle=COL[i];g.beginPath();g.arc(X,Y,14,0,6.283);g.fill();g.fillStyle='#0A1120';g.beginPath();g.arc(X,Y,5,0,6.283);g.fill()}}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="under">Simplified layout. Each colour: squares one robot covered. White: shelves found so far by the lasers. Dark squares: shelf backs no robot can ever see.</p>
+<div class="foot"><p>Part 3 · TurtleBot 4</p><p class="pg"></p></div>
+<aside>Our project, 1 of 2. Now our project. Picture a warehouse at night. A team of TurtleBots has to drive over every free square of the floor together, like several cleaning robots sharing one floor. And nobody gives them a map.
+
+How we split the work. Each robot runs the whole sense, estimate, map, plan, act loop by itself: it draws its own map with SLAM, and it drives itself with Nav2, exactly the ideas from the last two slides. On top sits one coordinator that decides only one thing: which square each robot should visit next, planned so that no two robots' paths ever collide. That decision is the algorithm from the paper we implemented, ConCPP, online concurrent coverage path planning.
+
+How the ideas helped. Because of SLAM the team could start with no map at all: the shelves, in white in the animation, appear as the lasers discover them, and the coordinator keeps re-planning with what is known so far. Because of Nav2 the coordinator never has to steer anybody: it just says "go to that square". One nice detail: some shelf backs face the wall, so no laser can ever see those squares; the coordinator learns to give up on squares nobody can observe instead of waiting forever.</aside>
+</section>

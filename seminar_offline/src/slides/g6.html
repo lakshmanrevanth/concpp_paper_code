@@ -1,0 +1,39 @@
+<section id="g6">
+<p class="eyebrow r" style="--i:0">Go2-W · 12 · A to B</p>
+<h2 class="t r" style="--i:1">Five runs to 3.4 cm</h2>
+<div class="g4-body" style="display:grid; grid-template-columns:1fr 500px; gap:32px; align-items:stretch">
+<div style="display:flex; flex-direction:column; gap:26px; justify-content:center">
+<table class="g4-tbl r" style="--i:2">
+<tr><th style="width:80px">Run</th><th>Outcome</th><th style="width:400px">Engineering Fix</th></tr>
+<tr><td>1</td><td>Stopped safely at 1.7 m (late pose)</td><td>Accept updates up to 1.0 s old</td></tr>
+<tr><td>2</td><td>Succeeded, 24 cm short of B</td><td>Tightened goal tolerance</td></tr>
+<tr><td>3</td><td>Stalled 18 cm short (&lt; 0.07 m/s)</td><td>Minimum approach speed 0.10 m/s</td></tr>
+<tr><td>4</td><td>0.75 m off (12° heading drift)</td><td>Pre-start localization check</td></tr>
+<tr class="hi"><td>5</td><td>Auto mode: 3.4 cm from B</td><td>25 s, zero human input</td></tr>
+</table>
+<div class="g4-concepts r" style="--i:3"><p class="lbl">Concepts</p><p class="g4-chip">Stale measurements</p><p class="g4-chip">Heading drift</p><p class="g4-chip">Pose tracking from a verified start</p></div>
+</div>
+<div class="g4-card hi g4-result p" style="--i:4">
+<p class="g4-tag">Lab · 3 December 2026</p>
+<p class="g4-big">3.4 cm</p>
+<p class="g4-h">Autonomous arrival accuracy at Point B</p>
+<p class="g4-p">2.76 m lab route completed in 25 seconds with zero operator intervention.</p>
+</div>
+</div>
+<div class="foot"><p>Part 4 · Go2-W · Lab</p><p class="pg"></p></div>
+<aside>Go2-W, 12. The goal in the lab was simple to say: drive from point A to point B by itself. It took five runs, and every run that went wrong taught one lesson.
+
+Run 1: a position update arrived a bit late, and the safety rules stopped the robot, safely, at 1.7 metres. Nothing was broken: on a real robot, messages are always a little late, so we now accept pose updates up to one second old. Stale measurements.
+
+Run 2: it worked, but stopped 24 centimetres short of B, so we tightened the goal tolerance.
+
+Run 3: near the goal the planner slowed below 7 centimetres per second, and the real robot simply did not move: real motors need a minimum command. So the final approach now keeps at least 0.10 metres per second.
+
+Run 4: the robot ended 0.75 metres off, because its heading estimate had drifted by 12 degrees. That is why the robot now checks "where am I?" before every run, and refuses to start if the laser and the map disagree. Pose tracking only works from a verified start.
+
+Run 5, in auto mode: 3.4 centimetres from B, in 25 seconds, with zero human input.
+
+The final number, on the right. On the 3rd of December, in the lab, the Go2-W drove the 2.76-metre route from A to B by itself in 25 seconds, with nobody touching anything, and stopped 3.4 centimetres from point B.
+
+That is the whole story of this part on a real robot: know where you are, plan, drive, and keep checking. And measure everything again on the real robot, because the simulator will not tell you about the upside-down laser, the late clock or the odometry that never moves.</aside>
+</section>

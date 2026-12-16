@@ -1,0 +1,20 @@
+<section id="p2" class="divider" data-transition="fade">
+<div class="p" style="position:absolute; left:1180px; top:200px; width:640px; height:640px; --i:2"><svg aria-label="A drone seen from above, with its sensing cone" width="640" height="640" viewBox="0 0 640 640"><path d="M320 320 L600 170 A320 320 0 0 1 600 470 Z" fill="#10192B" fill-opacity="0.12"/><g stroke="#10192B" stroke-width="16" stroke-linecap="round"><line x1="230" y1="230" x2="410" y2="410"/><line x1="410" y1="230" x2="230" y2="410"/></g><g fill="none" stroke="#10192B" stroke-width="6"><circle cx="210" cy="210" r="62"/><circle cx="430" cy="210" r="62"/><circle cx="210" cy="430" r="62"/><circle cx="430" cy="430" r="62"/></g><rect x="282" y="282" width="76" height="76" rx="18" fill="#10192B"/><circle cx="560" cy="250" r="9" fill="#10192B"/><circle cx="585" cy="330" r="9" fill="#10192B"/><circle cx="560" cy="400" r="9" fill="#10192B"/></svg></div>
+<p class="eyebrow r" style="--i:0">Part 2 of 4 · Drones</p>
+<h2 class="dv-title r" style="--i:1">Robi’s flying cousin</h2>
+<p class="dv-sub r" style="--i:2">Meet Robi’s flying cousin: no wheels to count, never still, no GPS indoors. First, how <i>any</i> drone finds its way. Then, our team of drones exploring an indoor hall together.</p>
+<div class="road r" style="--i:2"><p class="on">① How it works · 3 slides</p><p>② Our project · 5 slides</p></div>
+<p class="dv-q r" style="--i:3">“With no wheels to count, how does a drone know where it is?”</p>
+<p class="poll-q r" style="--i:4">Raise your hand:</p>
+<div class="poll r" style="--i:5"><p class="opt"><b>A</b> GPS</p><p class="opt"><b>B</b> It feels its own motion, and looks</p><p class="opt"><b>C</b> It can’t</p></div>
+<p class="dv-ans fragment"><b>B.</b> Indoors there is no GPS. The drone feels its motion with an inner ear (IMU) and checks it with a camera: Robi’s ideas, minus wheel counting.</p>
+<aside>Roadmap for this part (it is on the slide): First three slides: how any drone finds its way, the general ideas. Then three slides on our project, the swarm. Each slide has a plain explanation first; the small "For engineers" box is for the technical people in the room, so you can skip it or dwell on it depending on the audience.
+
+Part 2: drones. I start with the hardest case on purpose.
+
+A drone has no wheels, so the cheapest trick from part 1, counting wheel turns, is gone. It is also never still: even hovering, it is constantly correcting its own wobble. And indoors there is no GPS.
+
+The project in this part is a team of quadcopters flying at the same height in a cluttered indoor arena. Their job is coverage: together, visit every reachable part of the room, without a central computer telling them what to do. All of this ran in Gazebo Harmonic, a physics simulator, with the real PX4 flight-control software in the loop, the same autopilot code that flies real drones.
+
+[Poll: read the question, ask for hands for A, B and C, then click to reveal.] The answer is B. Indoors there is no GPS signal, so the drone has to feel its own motion with an inner ear, an IMU, and check it by looking around, with a camera. The same ideas Robi used, minus the wheel counting.</aside>
+</section>

@@ -1,0 +1,190 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#0D1524}canvas{display:block}#out{display:none}</style></head>
+<body><canvas width="1920" height="1080"></canvas><pre id="out"></pre><script>
+window.NOFIT=true;
+const P=new URLSearchParams(location.search);
+window.REC={start:+P.get('start'),count:+P.get('count'),header:function(g,T){g.setTransform(1,0,0,1,0,0);
+g.fillStyle='#F2A93B';g.font='600 26px system-ui, sans-serif';g.textAlign='left';g.fillText('HOW A ROBOT FINDS ITS WAY',64,72);
+g.fillStyle='#F4EFE4';g.font='700 56px system-ui, sans-serif';g.fillText('Robi’s night: sense, estimate, map, plan, act',64,140);
+g.fillStyle='#66758F';g.font='22px system-ui, sans-serif';g.textAlign='right';g.fillText('live simulation · '+T.toFixed(0)+' s',1856,72)}};
+const W=1664,H=760;
+/* ---- shared by every "Robi" embed. Define W and H (design px) before this include. ---- */
+const c=document.querySelector('canvas'),g=c.getContext('2d');let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+if(!window.NOFIT){addEventListener('resize',fit);fit();}
+function run(draw){let t0=null,last=null;function loop(t){if(t0===null){t0=t;last=t}const dt=Math.min(0.05,(t-last)/1000);last=t;g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw((t-t0)/1000,dt);requestAnimationFrame(loop)}requestAnimationFrame(loop)}
+function ptr(e){const r=c.getBoundingClientRect();return[((e.clientX-r.left)*c.width/r.width-ox)/k,((e.clientY-r.top)*c.height/r.height-oy)/k]}
+let SEED=11;function rnd(){SEED=(SEED*16807)%2147483647;return SEED/2147483647}
+function gauss(){let u=0;for(let i=0;i<6;i++)u+=rnd();return (u-3)/Math.SQRT1_2}
+function ang(a){return Math.atan2(Math.sin(a),Math.cos(a))}
+
+/* Robi's house, in metres. x right, y down. */
+const HW=16,HH=9,RES=0.25,GW=64,GH=36;
+const WALLS=[[0,0,16,0],[16,0,16,9],[16,9,0,9],[0,9,0,0],[6,0,6,1.4],[6,3,6,6],[6,7.6,6,9],[0,4.6,2,4.6],[3.6,4.6,6,4.6],[10.5,0,10.5,5],[10.5,6.6,10.5,9]];
+const FURN=[[0.3,7.8,3,0.9,'counter'],[3.4,6,1.4,1,'table'],[0.4,0.4,3,0.9,'sofa'],[4.2,2,1,1,'chair'],[13,0.4,2.6,3,'bed'],[15.1,6,0.6,2.6,'wardrobe'],[7.9,7.7,0.7,0.7,'plant']];
+const ROOMS=[['LIVING ROOM',3,3.4],['KITCHEN',3,5.3],['HALLWAY',8.25,4.3],['GRANDMA’S ROOM',12.9,8.45]];
+const KITCHEN=[1.5,6.4],GRANDMA=[12.2,2.3];
+let BOXES=[],S=[],OCC=null;
+function segd(px,py,s){const ex=s[2]-s[0],ey=s[3]-s[1],L=ex*ex+ey*ey;let u=L?((px-s[0])*ex+(py-s[1])*ey)/L:0;u=Math.max(0,Math.min(1,u));return Math.hypot(s[0]+u*ex-px,s[1]+u*ey-py)}
+function rects(){return FURN.concat(BOXES)}
+function free(px,py,r){if(px<r||py<r||px>HW-r||py>HH-r)return false;for(const w of WALLS)if(segd(px,py,w)<r)return false;for(const f of rects())if(px>f[0]-r&&px<f[0]+f[2]+r&&py>f[1]-r&&py<f[1]+f[3]+r)return false;return true}
+function rebuild(){S=WALLS.map(w=>w.slice());for(const f of rects()){const[x,y,w,h]=f;S.push([x,y,x+w,y],[x+w,y,x+w,y+h],[x+w,y+h,x,y+h],[x,y+h,x,y])}
+OCC=new Uint8Array(GW*GH);for(let j=0;j<GH;j++)for(let i=0;i<GW;i++)OCC[j*GW+i]=free((i+.5)*RES,(j+.5)*RES,0.2)?0:1}
+rebuild();
+function cast(px,py,a,m){const dx=Math.cos(a),dy=Math.sin(a);let best=m;for(const s of S){const ex=s[2]-s[0],ey=s[3]-s[1];const den=dx*ey-dy*ex;if(Math.abs(den)<1e-9)continue;const t=((s[0]-px)*ey-(s[1]-py)*ex)/den,u=((s[0]-px)*dy-(s[1]-py)*dx)/den;if(t>0&&u>=0&&u<=1&&t<best)best=t}return best}
+function randFree(r){for(let n=0;n<500;n++){const x=rnd()*HW,y=rnd()*HH;if(free(x,y,r))return[x,y]}return KITCHEN.slice()}
+
+/* grid planning */
+function cellOf(p){return[Math.max(0,Math.min(GW-1,Math.floor(p[0]/RES))),Math.max(0,Math.min(GH-1,Math.floor(p[1]/RES)))]}
+function cc(i){return[(i%GW+.5)*RES,(((i/GW)|0)+.5)*RES]}
+function hpush(Q,e){Q.push(e);let i=Q.length-1;while(i>0){const p=(i-1)>>1;if(Q[p][0]<=Q[i][0])break;const t=Q[p];Q[p]=Q[i];Q[i]=t;i=p}}
+function hpop(Q){const top=Q[0],last=Q.pop();if(Q.length){Q[0]=last;let i=0;for(;;){const l=2*i+1,r=l+1;let m=i;if(l<Q.length&&Q[l][0]<Q[m][0])m=l;if(r<Q.length&&Q[r][0]<Q[m][0])m=r;if(m===i)break;const t=Q[m];Q[m]=Q[i];Q[i]=t;i=m}}return top}
+function inflate(occ,r1,r2){const N=GW*GH,d=new Int16Array(N).fill(99),q=[];for(let i=0;i<N;i++)if(occ[i]){d[i]=0;q.push(i)}
+for(let h=0;h<q.length;h++){const i=q[h],x=i%GW,y=(i/GW)|0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=GW||ny>=GH)continue;const j=ny*GW+nx;if(d[j]>d[i]+1){d[j]=d[i]+1;q.push(j)}}}
+const block=new Uint8Array(N),pen=new Float32Array(N);for(let i=0;i<N;i++){if(d[i]<=r1)block[i]=1;else if(d[i]<=r2)pen[i]=(r2-d[i]+1)*0.8}return{block,pen,d}}
+function nearestOpen(block,cell){const s=cell[1]*GW+cell[0];if(!block[s])return cell;const seen=new Uint8Array(GW*GH),q=[s];seen[s]=1;for(let h=0;h<q.length;h++){const i=q[h];if(!block[i])return[i%GW,(i/GW)|0];const x=i%GW,y=(i/GW)|0;for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=GW||ny>=GH)continue;const j=ny*GW+nx;if(!seen[j]){seen[j]=1;q.push(j)}}}return cell}
+function astar(block,pen,s,gl){const N=GW*GH,gs=new Float32Array(N).fill(1e9),par=new Int32Array(N).fill(-1),cl=new Uint8Array(N),seen=[];
+const si=s[1]*GW+s[0],goal=gl[1]*GW+gl[0];const hh=i=>{const dx=Math.abs(i%GW-gl[0]),dy=Math.abs(((i/GW)|0)-gl[1]);return Math.max(dx,dy)+0.414*Math.min(dx,dy)};
+gs[si]=0;const Q=[[hh(si),si]];
+while(Q.length){const i=hpop(Q)[1];if(cl[i])continue;cl[i]=1;seen.push(i);if(i===goal)break;const x=i%GW,y=(i/GW)|0;
+for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){if(!dx&&!dy)continue;const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=GW||ny>=GH)continue;const j=ny*GW+nx;if(block[j]||cl[j])continue;if(dx&&dy&&(block[y*GW+nx]||block[ny*GW+x]))continue;
+const ng=gs[i]+(dx&&dy?1.414:1)+(pen?pen[j]:0);if(ng<gs[j]){gs[j]=ng;par[j]=i;hpush(Q,[ng+hh(j),j])}}}
+if(!cl[goal])return{path:null,seen,cost:0};const p=[];for(let i=goal;i!==-1;i=par[i])p.push(i);p.reverse();return{path:p,seen,cost:gs[goal]*RES}}
+function smooth(p){if(p.length<3)return p;for(let it=0;it<2;it++){const q=[p[0]];for(let i=0;i<p.length-1;i++){const a=p[i],b=p[i+1];q.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75])}q.push(p[p.length-1]);p=q}return p}
+function route(pts,occ){const inf=inflate(occ||OCC,1,3);let out=[];for(let q=1;q<pts.length;q++){const a=nearestOpen(inf.block,cellOf(pts[q-1])),b=nearestOpen(inf.block,cellOf(pts[q]));const r=astar(inf.block,inf.pen,a,b);if(!r.path)continue;const seg=r.path.map(cc);out=out.concat(out.length?seg.slice(1):seg)}return smooth(out)}
+/* pure pursuit: returns [v,w,index,done] */
+function steer(path,idx,x,y,th,v){while(idx<path.length-1&&Math.hypot(path[idx][0]-x,path[idx][1]-y)<0.5)idx++;const tx=path[idx][0],ty=path[idx][1];const a=ang(Math.atan2(ty-y,tx-x)-th);const last=idx===path.length-1,dg=Math.hypot(tx-x,ty-y);
+if(last&&dg<0.1)return[0,0,idx,true];let sp=v*Math.max(0,Math.cos(a))**2;if(last)sp=Math.min(sp,dg*1.5+0.05);return[sp,Math.max(-2.2,Math.min(2.2,3*a)),idx,false]}
+function drive(path,x,y,th,v,dt){const T=[];let idx=0;for(let n=0;n<40000;n++){const s=steer(path,idx,x,y,th,v);idx=s[2];if(s[3])break;th+=s[1]*dt;x+=Math.cos(th)*s[0]*dt;y+=Math.sin(th)*s[0]*dt;T.push([x,y,th,s[0]*dt,s[1]*dt])}return T}
+
+/* drawing */
+function view(x,y,w,h){const M=Math.min(w/HW,h/HH),X0=x+(w-HW*M)/2,Y0=y+(h-HH*M)/2;return{M,X:m=>X0+m*M,Y:m=>Y0+m*M,mx:p=>(p-X0)/M,my:p=>(p-Y0)/M}}
+function rr(x,y,w,h,r){g.beginPath();if(g.roundRect)g.roundRect(x,y,w,h,r);else g.rect(x,y,w,h);g.fill()}
+function drawHouse(V,o){o=o||{};const M=V.M;
+if(o.floor!==false){g.fillStyle='#111A2E';g.fillRect(V.X(0),V.Y(0),HW*M,HH*M)}
+if(o.labels!==false){g.font='600 '+Math.max(12,Math.round(M*.2))+'px system-ui, sans-serif';g.textAlign='center';g.fillStyle='rgba(141,155,179,.6)';for(const r of ROOMS)g.fillText(r[0],V.X(r[1]),V.Y(r[2]))}
+if(o.furn!==false){g.fillStyle='#25324F';for(const f of FURN)rr(V.X(f[0]),V.Y(f[1]),f[2]*M,f[3]*M,M*.08)}
+if(o.flabels){g.font=Math.max(11,Math.round(M*.17))+'px system-ui, sans-serif';g.textAlign='center';g.fillStyle='rgba(182,194,212,.6)';for(const f of FURN)if(f[2]>0.9)g.fillText(f[4],V.X(f[0]+f[2]/2),V.Y(f[1]+f[3]/2)+M*.06)}
+g.strokeStyle=o.wall||'#DEE5EE';g.lineWidth=M*.12;g.lineCap='square';g.beginPath();for(const w of WALLS){g.moveTo(V.X(w[0]),V.Y(w[1]));g.lineTo(V.X(w[2]),V.Y(w[3]))}g.stroke();g.lineCap='butt'}
+function drawBoxes(V,alpha){const M=V.M;for(const b of BOXES){g.globalAlpha=alpha==null?1:alpha;g.fillStyle='#8A6A3A';g.fillRect(V.X(b[0]),V.Y(b[1]),b[2]*M,b[3]*M);g.strokeStyle='#C9A066';g.lineWidth=2;g.strokeRect(V.X(b[0]),V.Y(b[1]),b[2]*M,b[3]*M);g.beginPath();g.moveTo(V.X(b[0]),V.Y(b[1]));g.lineTo(V.X(b[0]+b[2]),V.Y(b[1]+b[3]));g.moveTo(V.X(b[0]+b[2]),V.Y(b[1]));g.lineTo(V.X(b[0]),V.Y(b[1]+b[3]));g.stroke();g.globalAlpha=1}}
+function drawRobi(V,x,y,th,o){o=o||{};const M=V.M,R=(o.r||0.3)*M,X=V.X(x),Y=V.Y(y),col=o.col||'#F2A93B';g.save();g.translate(X,Y);g.rotate(th);g.globalAlpha=o.alpha==null?1:o.alpha;
+if(o.ghost){g.setLineDash([5,4]);g.strokeStyle=col;g.lineWidth=2.5;g.beginPath();g.arc(0,0,R,0,6.283);g.stroke();g.setLineDash([]);g.beginPath();g.moveTo(R*.3,0);g.lineTo(R*1.25,0);g.stroke();g.restore();return}
+if(o.ring){g.strokeStyle=col;g.lineWidth=3;g.beginPath();g.arc(0,0,R,0,6.283);g.stroke();g.beginPath();g.moveTo(0,0);g.lineTo(R*1.3,0);g.stroke();g.restore();return}
+g.fillStyle=col;g.beginPath();g.arc(0,0,R,0,6.283);g.fill();g.fillStyle='#10192B';g.beginPath();g.arc(0,0,R*.4,0,6.283);g.fill();g.fillStyle=col;g.beginPath();g.arc(0,0,R*.16,0,6.283);g.fill();
+g.fillStyle='#10192B';g.beginPath();g.moveTo(R*.95,0);g.lineTo(R*.58,-R*.3);g.lineTo(R*.58,R*.3);g.closePath();g.fill();g.restore();
+if(o.tea)drawCup(X+R*.55,Y-R*1.75,R*.85,o.t||0)}
+function drawCup(x,y,s,t){g.fillStyle='#EEF1F5';g.beginPath();g.moveTo(x-s*.5,y-s*.3);g.lineTo(x+s*.5,y-s*.3);g.lineTo(x+s*.38,y+s*.4);g.lineTo(x-s*.38,y+s*.4);g.closePath();g.fill();
+g.strokeStyle='#EEF1F5';g.lineWidth=Math.max(2,s*.12);g.beginPath();g.arc(x+s*.55,y,s*.2,-1.4,1.4);g.stroke();
+g.strokeStyle='rgba(238,241,245,.55)';g.lineWidth=Math.max(1.5,s*.08);for(let i=-1;i<=1;i+=2){g.beginPath();for(let q=0;q<=6;q++){const yy=y-s*.45-q*s*.12,xx=x+i*s*.18+Math.sin(q*1.1+t*4+i)*s*.08;q?g.lineTo(xx,yy):g.moveTo(xx,yy)}g.stroke()}}
+function drawGoal(V,x,y,t,label){const X=V.X(x),Y=V.Y(y),M=V.M,p=(t*0.9)%1;g.strokeStyle='#EEF1F5';g.lineWidth=3;g.globalAlpha=1-p;g.beginPath();g.arc(X,Y,M*(.18+.55*p),0,6.283);g.stroke();g.globalAlpha=1;g.beginPath();g.arc(X,Y,M*.18,0,6.283);g.stroke();g.fillStyle='#EEF1F5';g.beginPath();g.arc(X,Y,M*.06,0,6.283);g.fill();
+if(label){g.font='600 '+Math.max(14,Math.round(M*.24))+'px system-ui, sans-serif';g.textAlign='center';g.fillText(label,X,Y-M*.45)}}
+function bubble(x,y,text,size,alpha){g.globalAlpha=alpha==null?1:alpha;g.font='600 '+size+'px system-ui, sans-serif';const w=g.measureText(text).width+size*1.1,h=size*1.8;g.fillStyle='#EEF1F5';rr(x-w/2,y-h,w,h,h/2);g.beginPath();g.moveTo(x-8,y-2);g.lineTo(x+8,y-2);g.lineTo(x-4,y+10);g.closePath();g.fill();g.fillStyle='#10192B';g.textAlign='center';g.fillText(text,x,y-h*.32);g.globalAlpha=1}
+function label(text,x,y,size,col,align){g.font='600 '+size+'px system-ui, sans-serif';g.fillStyle=col||'#EEF1F5';g.textAlign=align||'left';g.fillText(text,x,y)}
+function wrap(text,x,y,maxw,lh){const words=text.split(' ');let line='',yy=y;for(const w of words){const t=line?line+' '+w:w;if(g.measureText(t).width>maxw&&line){g.fillText(line,x,yy);line=w;yy+=lh}else line=t}if(line)g.fillText(line,x,yy);return yy}
+/* small HTML buttons over the canvas */
+function btn(text,css,fn){const b=document.createElement('button');b.textContent=text;b.style.cssText='position:absolute;font:600 15px system-ui,sans-serif;color:#EEF1F5;background:rgba(21,32,58,.92);border:1px solid #33415F;border-radius:8px;padding:7px 14px;cursor:pointer;'+css;b.onpointerdown=e=>e.stopPropagation();b.onclick=e=>{e.stopPropagation();fn(b)};document.body.appendChild(b);return b}
+document.addEventListener('contextmenu',e=>e.preventDefault());
+/* particle cloud stats around the best guess (ignores the few random re-seeded guesses) */
+function pfStats(PS,c0){let sx=0,sy=0,cs=0,sn=0,m=0;const near=p=>Math.hypot(p[0]-c0[0],p[1]-c0[1])<1;for(const p of PS)if(near(p)){sx+=p[0];sy+=p[1];cs+=Math.cos(p[2]);sn+=Math.sin(p[2]);m++}
+if(!m)return{est:[c0[0],c0[1],0],spread:9,frac:0};sx/=m;sy/=m;let v=0;for(const p of PS)if(near(p))v+=(p[0]-sx)**2+(p[1]-sy)**2;return{est:[sx,sy,Math.atan2(sn,cs)],spread:Math.sqrt(v/m),frac:m/PS.length}}
+
+c.width=1920;c.height=1080;k=1920/1664;ox=0;oy=1080-760*k-24;
+/* "Robi's night, live": the whole loop at once. Needs house.js. W=1664,H=760. window.REC = {start,count} records frames. */
+const V=view(0,0,1180,664),DT=1/30,PX=1204;
+const NP=500,RA=[],LR=[];for(let i=0;i<16;i++)RA.push(i*6.283/16);for(let i=0;i<90;i++)LR.push(i*6.283/90);
+const CH=['Wake up','Find myself','Deliver tea','The cat!','Lost & found','Tea delivered','A box!','Home'];
+const L={laser:true,guesses:true,drift:true,route:true};
+let badN=0,goodN=0,lastPop=-9,R,O,PS,MH,MF,goal,path,pi,phase,chap,cap,toast,toastT,pl,replans,lostN,lostT,bestE,spread,est,conf,wasConf,trail,otrail,tm,T,n,kidnapDone,manual,tea,safety,occ,inf,vNow,cupAt,planT,checkT,paused=false;
+function reset(){SEED=21;BOXES=[];rebuild();R=[1.5,6.4,-0.4];O=R.slice();PS=[];for(let i=0;i<NP;i++)PS.push(uni());MH=new Uint16Array(GW*GH);MF=new Uint16Array(GW*GH);
+goal=null;path=null;pi=0;phase='wake';chap=0;manual=false;tea=true;cupAt=null;replans=0;lostN=0;lostT=0;badN=0;goodN=0;lastPop=-9;bestE=9;spread=9;est=[0,0,0];conf=false;wasConf=false;trail=[];otrail=[];tm=0;T=0;n=0;kidnapDone=false;safety=0;vNow=0;planT=0;checkT=0;
+pl={sense:0,est:0,map:0,plan:0,act:0};occ=new Uint8Array(GW*GH);inf=inflate(occ,1,3);say('Robi wakes up in the kitchen. It has no idea where it is: 500 guesses are spread over the whole house. It turns on the spot to look around.');toast='';toastT=0}
+function uni(){const p=randFree(0.2);return[p[0],p[1],rnd()*6.283,1]}
+function say(s){cap=s}
+function pop(s){toast=s;toastT=2.6}
+function mapOcc(){for(let i=0;i<GW*GH;i++)occ[i]=MH[i]>=2&&MH[i]*4>=MF[i]?1:0;return occ}
+function plan(quiet){if(!goal)return;inf=inflate(mapOcc(),1,3);const s=nearestOpen(inf.block,cellOf(est)),gc=nearestOpen(inf.block,cellOf(goal));const r=astar(inf.block,inf.pen,s,gc);pl.plan=1;if(!quiet)replans++;
+if(r.path){path=smooth(r.path.map(cc));pi=0}else path=null}
+function pfUpdate(){const Z=RA.map(a=>cast(R[0],R[1],R[2]+a,8)+0.03*gauss());let be=1e9;const Ls=[];
+let bp=PS[0];for(const p of PS){let s=0;if(!free(p[0],p[1],0.15))s=99;else for(let i=0;i<RA.length;i++){const e=Math.min(1.5,Math.abs(cast(p[0],p[1],p[2]+RA[i],8)-Z[i]));s+=e*e}Ls.push(s);if(s<be){be=s;bp=p}}bp=bp.slice();
+bestE=Math.sqrt(be/RA.length);let sum=0;for(let i=0;i<NP;i++){PS[i][3]=Math.exp(-(Ls[i]-be)/(2*0.35*0.35));sum+=PS[i][3]}
+const out=[],st=sum/NP;let r=rnd()*st,cum=0,j=0;for(let i=0;i<NP;i++){const u=r+i*st;while(cum+PS[j][3]<u&&j<NP-1){cum+=PS[j][3];j++}const p=PS[j];out.push([p[0]+0.035*gauss(),p[1]+0.035*gauss(),p[2]+0.03*gauss(),1])}PS=out;
+if(bestE>0.5){lostN++;if(lostN>=2){for(let i=0;i<NP;i++)if(rnd()<0.5)PS[i]=uni();lostN=0}}else lostN=0;for(let i=0;i<NP;i++)if(rnd()<0.015)PS[i]=uni();
+if(lostT>6){for(let i=0;i<NP;i++)if(rnd()<0.3)PS[i]=[R[0]+0.6*gauss(),R[1]+0.6*gauss(),R[2]+0.4*gauss(),1];lostT=0}
+const ps=pfStats(PS,bp),jump=Math.hypot(ps.est[0]-est[0],ps.est[1]-est[1]);est=ps.est;spread=ps.frac>0.5?ps.spread:9;if(bestE>0.5)badN++;else badN=0;
+if(ps.frac>0.7&&ps.spread<0.35&&bestE<0.25&&jump<0.3)goodN++;else goodN=0;if(!conf){if(goodN>=8)conf=true}else if(badN>=2||ps.frac<0.4||jump>1.0){conf=false;goodN=0}pl.est=1}
+function mapUpdate(){if(!conf)return;pl.map=1;for(const a of LR){const d=cast(R[0],R[1],R[2]+a,5),A=est[2]+a,ca=Math.cos(A),sa=Math.sin(A);let last=-1;
+for(let s=0.2;s<d-0.15;s+=0.15){const c2=cellOf([est[0]+ca*s,est[1]+sa*s]),i=c2[1]*GW+c2[0];if(i!==last){MF[i]=Math.min(60000,MF[i]+1);last=i}}
+if(d<5){const c2=cellOf([est[0]+ca*(d+0.05),est[1]+sa*(d+0.05)]);MH[c2[1]*GW+c2[0]]+=1}}}
+function setGoal(p,m){goal=p;plan(true);if(m)say(m)}
+function step(){T+=DT;tm+=DT;n++;for(const k2 in pl)pl[k2]=Math.max(0,pl[k2]-DT*2.5);if(toastT>0)toastT-=DT;pl.sense=1;
+let v=0,w=0;safety=Math.max(0,safety-DT);
+if(!conf){w=0.9;lostT+=DT}else if(goal&&path){const s=steer(path,pi,est[0],est[1],est[2],0.8);pi=s[2];v=s[0];w=s[1];if(s[3]||Math.hypot(goal[0]-est[0],goal[1]-est[1])<0.3){v=0;w=0;arrived()}}
+if(v>0){const nx=R[0]+Math.cos(R[2]+w*DT)*v*DT*6,ny=R[1]+Math.sin(R[2]+w*DT)*v*DT*6;if(!free(nx,ny,0.3)){v=0;if(safety<=0)pop('Safety stop: too close!');safety=1;planT=99}}
+vNow=v;if(v>0.05)pl.act=1;
+R[2]+=w*DT;R[0]+=Math.cos(R[2])*v*DT;R[1]+=Math.sin(R[2])*v*DT;
+const dd=v*DT*1.02,dh=w*DT*1.03+0.006*v*DT;O[2]+=dh;O[0]+=Math.cos(O[2])*dd;O[1]+=Math.sin(O[2])*dd;
+for(const p of PS){p[2]+=w*DT+0.02*gauss()*Math.abs(w*DT)+0.002*gauss();const d=v*DT*(1+0.1*gauss());p[0]+=Math.cos(p[2])*d;p[1]+=Math.sin(p[2])*d}
+if(n%(phase==='wake'?12:3)===0)pfUpdate();if(n%3===0)mapUpdate();
+if(n%6===0){trail.push([R[0],R[1]]);otrail.push([O[0],O[1]]);if(trail.length>400){trail.shift();otrail.shift()}}
+if(conf&&!wasConf&&phase!=='wake'){say('Found myself again. Re-plan from here and carry on.');chap=manual?chap:4;plan()}
+if(!conf&&wasConf&&phase!=='wake'){say('The laser no longer matches the guesses: Robi is lost. Stop, spread the guesses again, look around.');pop('Lost!');if(!manual)chap=4}
+wasConf=conf;
+if(goal&&conf){planT+=DT;checkT+=DT;if(checkT>0.4){checkT=0;inf=inflate(mapOcc(),1,3);let bad=false;for(let i=pi;i<(path?path.length:0);i+=2){const c2=cellOf(path[i]);if(inf.block[c2[1]*GW+c2[0]]){bad=true;break}}if(bad||!path){plan();if(T-lastPop>4){pop(phase==='go2'&&BOXES.length?'Laser sees a box: re-plan!':'New wall seen: re-plan');lastPop=T}planT=0}}if(planT>3){plan(true);planT=0}}
+story()}
+function arrived(){if(phase==='go1'){phase='arrive';chap=5;tm=0;tea=false;cupAt=goal.slice();goal=null;path=null;say('Tea delivered to Grandma! One full trip: wake up, find myself, draw the map, plan, drive.')}
+else if(phase==='go2'){phase='home';chap=7;tm=0;goal=null;path=null;say('Home. Every step used one loop: sense, estimate, map, plan, act. Click the map to give Robi your own goal.')}
+else if(phase==='manual'){goal=null;path=null;say('Arrived! Click another goal, right-click to drop a box, or press Kidnap Robi.')}}
+function story(){if(manual)return;
+if(phase==='wake'&&conf&&tm>3.5){phase='found';chap=1;tm=0;say('Found myself! The guesses agree with the laser. From now on Robi draws the map as it goes (white = wall, blue = floor seen).')}
+if(phase==='found'&&tm>2.5){phase='go1';chap=2;setGoal(GRANDMA.slice(),'Mission: tea to Grandma. Robi plans a route on the map drawn so far; dark unknown areas are assumed free until the laser says otherwise.')}
+if(phase==='go1'&&!kidnapDone&&R[0]>7.3){kidnapDone=true;chap=3;R=[3.0,2.4,0.3];pop('Meow!');say('The cat pushes Robi into the living room! The wheels did not turn, so the wheel count (grey ghost) never noticed.')}
+if(phase==='arrive'&&tm>3){phase='go2';chap=6;tm=0;BOXES=[[7.5,5.85,0.9,0.9]];rebuild();setGoal(KITCHEN.slice(),'Back to the kitchen. But someone left a box in the hallway… Robi’s map does not know yet.')}
+if(phase==='home'&&tm>7)reset()}
+/* drawing */
+function txt(s,x,y,size,col,w){g.font=(w||400)+' '+size+'px system-ui, sans-serif';g.fillStyle=col;g.textAlign='left';g.fillText(s,x,y)}
+function draw(){const M=V.M,t=T;
+g.fillStyle='#0B1222';g.fillRect(V.X(0),V.Y(0),HW*M,HH*M);
+for(let i=0;i<GW*GH;i++){const h=MH[i],f=MF[i];if(!h&&!f)continue;const p=cc(i);g.fillStyle=(h>=2&&h*4>=f)?'#DEE5EE':'#1B2A48';g.fillRect(V.X(p[0]-RES/2),V.Y(p[1]-RES/2),RES*M+0.6,RES*M+0.6)}
+g.strokeStyle='rgba(222,229,238,.13)';g.lineWidth=2;for(const f of FURN)g.strokeRect(V.X(f[0]),V.Y(f[1]),f[2]*M,f[3]*M);for(const b of BOXES){g.setLineDash([6,5]);g.strokeStyle='rgba(201,160,102,.6)';g.strokeRect(V.X(b[0]),V.Y(b[1]),b[2]*M,b[3]*M);g.setLineDash([])}
+g.strokeStyle='rgba(222,229,238,.16)';g.lineWidth=4;g.beginPath();for(const w of WALLS){g.moveTo(V.X(w[0]),V.Y(w[1]));g.lineTo(V.X(w[2]),V.Y(w[3]))}g.stroke();
+g.font='600 15px system-ui, sans-serif';g.textAlign='center';g.fillStyle='rgba(141,155,179,.5)';for(const r of ROOMS)g.fillText(r[0],V.X(r[1]),V.Y(r[2]));
+g.lineCap='round';g.lineJoin='round';
+g.strokeStyle='rgba(242,169,59,.35)';g.lineWidth=3;g.beginPath();trail.forEach((p,i)=>i?g.lineTo(V.X(p[0]),V.Y(p[1])):g.moveTo(V.X(p[0]),V.Y(p[1])));g.stroke();
+if(L.drift){g.save();g.beginPath();g.rect(V.X(0),V.Y(0),HW*M,HH*M);g.clip();g.strokeStyle='rgba(141,155,179,.6)';g.setLineDash([6,6]);g.lineWidth=2.5;g.beginPath();otrail.forEach((p,i)=>i?g.lineTo(V.X(p[0]),V.Y(p[1])):g.moveTo(V.X(p[0]),V.Y(p[1])));g.stroke();g.setLineDash([]);drawRobi(V,O[0],O[1],O[2],{ghost:true,col:'#8D9BB3',r:0.32});g.font='13px system-ui, sans-serif';g.fillStyle='#8D9BB3';g.textAlign='center';g.fillText('wheel count only',V.X(O[0]),V.Y(O[1])+M*.6);g.restore()}
+if(L.route&&path&&goal){g.strokeStyle='#F2A93B';g.lineWidth=4;g.setLineDash([10,8]);g.beginPath();g.moveTo(V.X(R[0]),V.Y(R[1]));for(let i=pi;i<path.length;i+=2)g.lineTo(V.X(path[i][0]),V.Y(path[i][1]));g.stroke();g.setLineDash([])}
+if(goal)drawGoal(V,goal[0],goal[1],t,phase==='go1'?'Grandma':phase==='go2'?'kitchen':'your goal');
+if(cupAt)drawCup(V.X(cupAt[0])+26,V.Y(cupAt[1])-18,26,t);
+if(L.laser){g.lineWidth=1.2;g.strokeStyle='rgba(242,169,59,.16)';g.beginPath();const hits=[];for(let i=0;i<90;i+=2){const a=R[2]+LR[i],d=cast(R[0],R[1],a,5);const x=R[0]+Math.cos(a)*d,y=R[1]+Math.sin(a)*d;g.moveTo(V.X(R[0]),V.Y(R[1]));g.lineTo(V.X(x),V.Y(y));if(d<5)hits.push([x,y])}g.stroke();g.fillStyle='#F2A93B';for(const h of hits)g.fillRect(V.X(h[0])-2.5,V.Y(h[1])-2.5,5,5)}
+if(L.guesses){g.fillStyle='rgba(92,200,245,.8)';for(const p of PS)g.fillRect(V.X(p[0])-2,V.Y(p[1])-2,4,4)}
+drawRobi(V,R[0],R[1],R[2],{tea:tea,t:t,r:0.32});if(conf&&L.guesses)drawRobi(V,est[0],est[1],est[2],{ring:true,col:'#5CC8F5',r:0.46});
+if(toastT>0){bubble(V.X(R[0]),V.Y(R[1])-30,toast,17,Math.min(1,toastT*2))}
+/* side panel */
+txt('ROBI’S LOOP · LIVE',PX,26,18,'#F2A93B',600);
+const explored=(()=>{let k2=0;for(let i=0;i<GW*GH;i++)if(MH[i]||MF[i])k2++;return Math.round(k2/(GW*GH)*100)})();
+const plen=path?(()=>{let s=0;for(let i=pi+1;i<path.length;i++)s+=Math.hypot(path[i][0]-path[i-1][0],path[i][1]-path[i-1][1]);return s})():0;
+const rows=[['SENSE','laser: 90 distances, 10× a second','sense','#EEF1F5'],['ESTIMATE',conf?'500 guesses agree (±'+spread.toFixed(2)+' m)':'guesses disagree: searching…','est','#5CC8F5'],
+['MAP',conf?'drawing · '+explored+'% of the house seen':'paused: not sure where I am','map','#5CC8F5'],['PLAN',path&&goal?'A* route '+plen.toFixed(1)+' m · re-planned '+replans+'×':'no goal right now','plan','#F2A93B'],
+['ACT',safety>0?'SAFETY STOP':vNow>0.05?'driving '+vNow.toFixed(1)+' m/s':(!conf?'turning to look around':'waiting'),'act','#F2A93B']];
+rows.forEach((r,i)=>{const y=44+i*60,a=pl[r[2]];g.fillStyle='#15203A';rr(PX,y,460,50,10);g.fillStyle=r[3];g.globalAlpha=0.25+0.75*a;rr(PX,y,8,50,4);g.globalAlpha=1;
+txt(r[0],PX+22,y+22,15,r[3],700);txt(r[1],PX+22,y+42,16,r[2]==='act'&&safety>0?'#EE785A':'#B6C2D4');});
+g.fillStyle='#15203A';rr(PX,356,460,196,12);g.fillStyle='#F2A93B';rr(PX,356,6,196,3);g.font='500 21px system-ui, sans-serif';g.fillStyle='#EEF1F5';g.textAlign='left';wrap(cap,PX+22,388,420,29);
+txt('Click the map: new goal · Right-click: add or remove a box',PX,574,14,'#8D9BB3');
+/* chapter strip */
+const cw=1664/CH.length;CH.forEach((s,i)=>{const x=i*cw+4,y=684;const cur=!manual&&i===chap,past=!manual&&i<chap;g.fillStyle=cur?'#F2A93B':past?'#1B2846':'#111A2E';rr(x,y,cw-8,52,26);
+g.font='600 17px system-ui, sans-serif';g.textAlign='center';g.fillStyle=cur?'#10192B':past?'#EEF1F5':'#66758F';g.fillText((i+1)+' · '+s,x+(cw-8)/2,y+32)});
+if(manual){g.fillStyle='rgba(10,17,32,.75)';g.fillRect(0,680,1664,60);g.font='600 19px system-ui, sans-serif';g.textAlign='center';g.fillStyle='#F2A93B';g.fillText('Free play: your goals. Press “Restart story” to watch Robi’s night again.',832,716)}}
+reset();
+if(window.REC){const out=[];const total=REC.start+REC.count;for(let f=0;f<total;f++){if(f>0)step();if(f>=REC.start){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0D1524';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw();if(REC.header)REC.header(g,T);out.push(c.toDataURL('image/jpeg',0.88))}}document.getElementById('out').textContent=out.join('\n');}
+else{
+const bs={};const mk=(id,text,css,fn)=>{bs[id]=btn(text,css,fn)};
+const tog=id=>b=>{L[id]=!L[id];b.style.borderColor=L[id]?'#F2A93B':'#33415F';b.style.opacity=L[id]?1:.55};
+[['laser','Laser'],['guesses','Guesses'],['drift','Wheel count'],['route','Route']].forEach(([id,tx],i)=>{mk(id,tx,'top:596px;left:'+(PX+i*116)+'px;width:110px;font-size:14px;padding:7px 4px;border-color:#F2A93B',tog(id))});
+mk('pause','❚❚ Pause','top:636px;left:'+PX+'px;width:108px',b=>{paused=!paused;b.textContent=paused?'▶ Play':'❚❚ Pause'});
+mk('kid','Kidnap Robi','top:636px;left:'+(PX+116)+'px;width:140px',()=>{let p;for(let q=0;q<50;q++){p=randFree(0.4);if(Math.hypot(p[0]-R[0],p[1]-R[1])>4)break}R=[p[0],p[1],rnd()*6.283];pop('Kidnapped!')});
+mk('rs','↺ Restart story','top:636px;left:'+(PX+264)+'px;width:196px;background:#F2A93B;color:#10192B;border:0',()=>{reset();paused=false;bs.pause.textContent='❚❚ Pause'});
+c.addEventListener('pointerdown',e=>{const[x,y]=ptr(e),mx=V.mx(x),my=V.my(y);if(mx<0||my<0||mx>HW||my>HH)return;
+if(e.button===2||e.shiftKey){const i=BOXES.findIndex(b=>mx>b[0]&&mx<b[0]+b[2]&&my>b[1]&&my<b[1]+b[3]);if(i>=0)BOXES.splice(i,1);else{if(Math.hypot(mx-R[0],my-R[1])<1)return;BOXES.push([mx-0.45,my-0.45,0.9,0.9])}rebuild();pop(i>=0?'Box removed':'A box appeared!')}
+else{if(!free(mx,my,0.3))return;manual=true;phase='manual';tea=false;setGoal([mx,my],'Your goal! Robi plans a route on its map so far, then drives. Watch all five steps light up.')}});
+let acc=0,lastT=null;function loop(ts){if(lastT===null)lastT=ts;const rd=Math.min(0.1,(ts-lastT)/1000);lastT=ts;if(!paused){acc+=rd;let s=0;while(acc>=DT&&s<4){step();acc-=DT;s++}if(s===4)acc=0}
+g.setTransform(1,0,0,1,0,0);g.fillStyle='#0D1524';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw();requestAnimationFrame(loop)}requestAnimationFrame(loop);}
+
+</script></body></html>

@@ -1,0 +1,38 @@
+<section id="hook">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0">Before we start · a 15-second experiment</p>
+<h2 class="t r" style="--i:1">Everyone: close your eyes, point at the door</h2>
+<div class="col">
+<p class="pt r" style="--i:2"><b>1. Look</b> around this room for 3 seconds.</p>
+<p class="pt r" style="--i:3"><b>2. Close</b> your eyes. Point at the door, and keep pointing.</p>
+<p class="pt r" style="--i:4"><b>3. Open</b> your eyes. How close were you?</p>
+<p class="pt key fragment">Your memory of the room was a <b>map</b>. Your eyes-shut guess was an <b>estimate</b>. Opening your eyes was a <b>correction</b>.</p>
+<p class="pt key fragment">You just did <b>localization</b>. Robots do exactly this, 10 to 50 times a second.</p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden;cursor:pointer}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+let phase=0,pt=0;const LOOK=3,DARK=10;
+c.addEventListener('pointerdown',()=>{phase=phase===0||phase===3?1:phase;pt=0});
+function eye(x,y,s,open){g.lineWidth=6;g.strokeStyle='#EEF1F5';g.beginPath();g.moveTo(x-s,y);g.quadraticCurveTo(x,y-s*open*.9,x+s,y);g.quadraticCurveTo(x,y+s*open*.9,x-s,y);g.stroke();if(open>0.3){g.fillStyle='#5CC8F5';g.beginPath();g.arc(x,y,s*.32*open,0,6.283);g.fill()}else{for(let i=-2;i<=2;i++){g.beginPath();g.moveTo(x+i*s*.32,y+s*.12);g.lineTo(x+i*s*.4,y+s*.38);g.stroke()}}}
+run((t,dt)=>{pt+=dt;const cx=W/2,cy=230,R=150;
+if(phase===1&&pt>LOOK){phase=2;pt=0}if(phase===2&&pt>DARK){phase=3;pt=0}
+g.lineWidth=18;g.strokeStyle='#1B2846';g.beginPath();g.arc(cx,cy,R,0,6.283);g.stroke();
+if(phase===0){eye(cx,cy-10,80,0.9+0.1*Math.sin(t*3));label('Click to start',cx,cy+120,30,'#F2A93B','center')}
+if(phase===1){const f=pt/LOOK;g.strokeStyle='#F2A93B';g.beginPath();g.arc(cx,cy,R,-Math.PI/2,-Math.PI/2+f*6.283);g.stroke();eye(cx,cy-30,70,1);label('LOOK AROUND',cx,cy+70,34,'#F2A93B','center');label(String(Math.ceil(LOOK-pt)),cx,cy+118,40,'#EEF1F5','center')}
+if(phase===2){g.fillStyle='rgba(0,0,0,.55)';g.fillRect(0,0,W,H);const f=pt/DARK;g.strokeStyle='#5CC8F5';g.beginPath();g.arc(cx,cy,R,-Math.PI/2,-Math.PI/2+(1-f)*6.283);g.stroke();eye(cx,cy-60,50,0.05);label(String(Math.ceil(DARK-pt)),cx,cy+40,96,'#EEF1F5','center');label('Eyes closed · point at the door',cx,cy+110,28,'#5CC8F5','center');label('keep pointing…',cx,470,24,'#8D9BB3','center')}
+if(phase===3){const fl=Math.max(0,1-pt*2);g.fillStyle='rgba(242,169,59,'+(0.5*fl)+')';g.fillRect(0,0,W,H);g.strokeStyle='#F2A93B';g.beginPath();g.arc(cx,cy,R,0,6.283);g.stroke();eye(cx,cy-30,80,Math.min(1,pt*2));label('OPEN YOUR EYES!',cx,cy+80,40,'#F2A93B','center');label('How close were you?',cx,cy+124,28,'#EEF1F5','center');label('click to run it again',cx,490,20,'#8D9BB3','center')}
+});
+</script></template></div>
+<p class="under"><b>Click the circle</b> to start: 3 seconds to look, then 10 seconds with eyes closed, pointing.</p>
+<div class="foot"><p>Part 1 · Robi’s story</p><p class="pg"></p></div>
+<aside>Let's start with you, not with robots. Everyone please play along, it takes 15 seconds.
+
+[Click the circle on the slide.] Look around this room for three seconds: where are the walls, where is the door. Now close your eyes. Point at the door, and keep pointing. [Wait while the countdown runs; maybe ask: "Is anyone sure? Is anyone drifting?"] Now open your eyes. How close were you? Most people are close but not exactly on it.
+
+[Next click: reveal.] Think about what your brain just did. Your memory of the room was a map. While your eyes were shut, your brain kept a guess of where the door is relative to you: an estimate, and the longer you wait, the less sure you are. When you opened your eyes, you instantly corrected the guess.
+
+[Next click.] That is localization. A map, a guess that drifts, and a correction from your senses. Robots do exactly this, ten to fifty times a second. Now let's meet our robot.
+
+Textbook terms (Principles of Robot Autonomy, ch 11): your memory of the room is the map; your eyes-shut guess is the prior belief, which spreads out as you move (prediction); opening your eyes applies Bayes’ rule (correction). Localization means estimating a state you can never measure directly.</aside>
+</section>

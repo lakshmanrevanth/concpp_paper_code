@@ -1,0 +1,40 @@
+<section id="b1">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0"><span class="kind g">How it works</span>Drones · 1 of 3</p>
+<h2 class="t r" style="--i:1">A drone’s inner ear</h2>
+<div class="col">
+<p class="pt r" style="--i:2">No wheels to count. A drone <b>feels</b> every tilt and push with an <b>IMU</b>, hundreds of times a second, like your inner ear.</p>
+<p class="pt r" style="--i:3">Alone, it drifts away within seconds: small errors pile up faster and faster.</p>
+<p class="pt key r" style="--i:4">So it does what Robi did: <span class="robi">predict</span> with the inner ear, <span class="robi">correct</span> by looking (camera, height sensor, GPS outdoors).</p>
+<p class="tech r" style="--i:5">IMU = gyro + accelerometer; double integration ⇒ position error ∝ t². PX4 <b>EKF2</b> (extended Kalman filter) fuses IMU with baro, GPS, optical flow, VIO or UWB. Our swarm used EKF2’s fused pose as odometry.</p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=928,H=524;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+function drone(x,y,col,fill,a,t){g.globalAlpha=a;g.strokeStyle=col;g.lineWidth=5;g.lineCap='round';g.beginPath();g.moveTo(x-30,y-30);g.lineTo(x+30,y+30);g.moveTo(x+30,y-30);g.lineTo(x-30,y+30);g.stroke();g.lineWidth=3;for(const [dx,dy] of [[-30,-30],[30,-30],[-30,30],[30,30]]){g.beginPath();g.ellipse(x+dx,y+dy,20,20*Math.abs(Math.cos(t*30+dx)),0,0,6.283);g.stroke()}if(fill){g.fillStyle=col;g.fillRect(x-11,y-11,22,22)}else{g.lineWidth=3;g.strokeRect(x-11,y-11,22,22)}g.globalAlpha=1}
+const CYC=11;let sd=3;function rnd(){sd=(sd*16807)%2147483647;return sd/2147483647-0.5}const jit=[];for(let i=0;i<4000;i++)jit.push([rnd(),rnd()]);
+function draw(t){const u=t%CYC,cx=250,cy=190;
+const tx=cx+Math.sin(t*0.8)*30,ty=cy+Math.sin(t*1.3)*12;
+const ix=tx+4*u*u,iy=ty+0.9*u*u;
+const j=jit[Math.floor(t*12)%4000],fx=tx+j[0]*10,fy=ty+j[1]*10;
+g.strokeStyle='rgba(120,150,200,0.08)';g.lineWidth=1;for(let i=0;i<W;i+=40){g.beginPath();g.moveTo(i,0);g.lineTo(i,330);g.stroke()}
+g.setLineDash([6,8]);g.strokeStyle='rgba(92,200,245,0.6)';g.lineWidth=2;g.beginPath();g.moveTo(tx,ty);g.lineTo(ix,iy);g.stroke();g.setLineDash([]);
+drone(ix,iy,'#5CC8F5',false,0.85,t);drone(fx,fy,'#EEF1F5',false,0.7,t);drone(tx,ty,'#F2A93B',true,1,t);
+const X0=70,Y0=490,GW=820,GH=120;g.strokeStyle='rgba(238,241,245,0.35)';g.lineWidth=2;g.beginPath();g.moveTo(X0,Y0-GH-10);g.lineTo(X0,Y0);g.lineTo(X0+GW,Y0);g.stroke();
+g.strokeStyle='#5CC8F5';g.lineWidth=4;g.beginPath();for(let s=0;s<=u;s+=0.05){const x=X0+s/CYC*GW,y=Y0-Math.min(GH,Math.hypot(4*s*s,0.9*s*s)*0.24);s?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();
+g.strokeStyle='#EEF1F5';g.lineWidth=4;g.beginPath();for(let s=0;s<=u;s+=0.05){const jj=jit[Math.floor(s*40)%4000];const x=X0+s/CYC*GW,y=Y0-6-jj[0]*6;s?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="under"><b>Amber</b>: the real drone, hovering. <i>Blue</i>: where the IMU alone thinks it is. White: the fused (EKF) estimate. Chart: position error over 11 seconds.</p>
+<div class="foot"><p>Part 2 · Drones</p><p class="pg"></p></div>
+<aside>How it works. Tell the plain version first; read the "For engineers" box only if the audience is technical.
+
+A drone has no wheels to count, so it has to feel its own motion. It does that with an IMU: a gyroscope that feels rotation and an accelerometer that feels pushes. It is the same idea as the inner ear that keeps you balanced, and it measures hundreds of times per second.
+
+The catch: to get position from acceleration you add it up twice. A tiny constant error in acceleration becomes an error in speed that grows steadily, and an error in position that grows with the square of time. Watch the blue drone: that is where the IMU alone thinks the drone is. In a few seconds it has wandered off, while the real drone, amber, is just hovering. The blue line in the chart curves upward: that is the square of time.
+
+The fix is the predict-and-correct idea from part 1, in its Kalman-filter form. The PX4 autopilot runs an estimator called EKF2: it predicts with the IMU, and corrects with anything that measures position or height: a barometer for altitude, GPS outdoors, and indoors a downward camera, an optical-flow sensor or radio beacons such as UWB. The white drone is that fused estimate: a bit of jitter, but it stays with the real one.
+
+In our simulation each drone used this fused estimate from PX4 as its odometry. On real hardware indoors, without GPS, the plan is visual-inertial odometry or UWB, which is listed as future work in the report.</aside>
+</section>

@@ -1,0 +1,25 @@
+<section id="g4loc">
+<p class="eyebrow r" style="--i:0">Go2-W · 4 · Localization with a known map</p>
+<h2 class="t r" style="--i:1">Three ways to be lost</h2>
+<div class="g4-body">
+<div class="g4-grid3">
+<div class="g4-card r" style="--i:2"><p class="g4-tag">Pose tracking</p><p class="g4-h">Start pose roughly known</p><p class="g4-p">The Go2-W starts on its dock or at Point A. A Gaussian filter (EKF) is enough.</p></div>
+<div class="g4-card r" style="--i:3"><p class="g4-tag">Global localization</p><p class="g4-h">Start pose unknown</p><p class="g4-p">Booted somewhere in the building. Needs a multimodal belief (particle / histogram filter).</p></div>
+<div class="g4-card hi r" style="--i:4"><p class="g4-tag">Kidnapped robot</p><p class="g4-h">Moved without knowing it</p><p class="g4-p">Someone carries the Go2-W to another room. It must notice and recover, e.g. by injecting random particles.</p></div>
+</div>
+<div class="g4-grid3">
+<div class="g4-card r" style="--i:5"><p class="g4-tag">Occupancy grid map</p><p class="g4-p">Cells that are free, occupied or unknown, each holding P(occupied). Smaller cells give more detail at more cost. <b>Our choice for the lab.</b></p></div>
+<div class="g4-card r" style="--i:6"><p class="g4-tag">Feature &amp; topological maps</p><p class="g4-p">Compact landmarks (points, lines) with exact geometry; or a graph of places (nodes) and connections (edges).</p></div>
+<div class="g4-card r" style="--i:7"><p class="g4-tag">Map-aware models</p><p class="g4-p"><b>Motion:</b> prune poses inside walls or off the map. <b>Measurement:</b> where each LiDAR beam should hit the map, with beams treated as independent.</p></div>
+</div>
+<div class="g4-concepts r" style="--i:8"><p class="lbl">Also matters</p><p class="g4-chip">Static vs. dynamic scenes</p><p class="g4-chip">Passive vs. active localization</p><p class="g4-chip">Single vs. multi-robot</p></div>
+</div>
+<div class="foot"><p class="g4-src">Source: Principles of Robot Autonomy, Ch. 13 · Go2-W notes, §5</p><p class="pg"></p></div>
+<aside>Go2-W, 4. Suppose we already have a map. There are three ways to be lost, from easy to hard.
+
+Pose tracking: we roughly know where we start, on the dock or at point A, so a Gaussian filter like an EKF is enough. Global localization: the robot boots somewhere and has no idea where; now the belief must hold many possibilities at once, so we need a particle or histogram filter. The kidnapped robot: someone carries it to another room without telling it. It must notice that it is wrong and recover, for example by sprinkling in random particles.
+
+The bottom row is about the map itself. An occupancy grid splits the floor into cells, each with a probability of being occupied; that is what we used in the lab. Feature maps keep only landmarks; topological maps keep a graph of places. And the map makes the models smarter: poses inside walls can be thrown away, and for each pose we can predict where every LiDAR beam should hit.
+
+Also worth knowing: whether the scene changes, whether the robot moves to help itself localize, and whether there are several robots.</aside>
+</section>

@@ -1,0 +1,82 @@
+<section id="a3">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0">Chapter 3 · Open your eyes</p>
+<div class="track r" style="--i:0"><p class="done">1 · The job</p><p class="done">2 · In the dark</p><p class="on">3 · Eyes open</p><p class="">4 · Whom to trust?</p><p class="">5 · Lost!</p><p class="">6 · The map</p><p class="">7 · The way</p><p class="">8 · Tea!</p></div>
+<h2 class="t r" style="--i:1">Robi opens its eyes: the laser draws the room</h2>
+<div class="col s2">
+<p class="beat r" style="--i:2">Robi stops: “My count may be wrong. Let me <b>look</b>.” Its laser spins and measures how far away every wall is.</p>
+<p class="idea r" style="--i:3">Each distance becomes a <b>dot</b>. Together the dots draw the shape of the walls around Robi.</p>
+<p class="idea r" style="--i:4">Robi slides that shape over its map. When the dots sit on the walls: <b>“I’m here!”</b></p>
+<p class="why r" style="--i:5">Looking removes the drift: the map pulls Robi’s guess back to the truth.</p>
+<p class="term r" style="--i:6"><span>LiDAR scan</span><span>Scan matching</span><span>Correction</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+const V=view(14,82,900,384);
+const TR=[8.6,6.9,0.4];const SC=[];SEED=4;for(let i=0;i<120;i++){const a=i*6.283/120,d=cast(TR[0],TR[1],TR[2]+a,7.5);if(d<7.5)SC.push([a,d+0.02*gauss()])}
+const CAND=[[3.0,2.5,1.3],[12.8,6.6,-0.9],[8.0,6.3,0.05],TR];
+const STEPS=[['The laser turns a full circle. Each beam measures how far the wall is (the bubble), and Robi draws a dot that far away, in that direction.',6],
+['Now hide the house. These dots are ALL Robi knows: the shape of the walls around it. Where on the map does this shape fit?',5],
+['Robi slides the shape over its map and scores each spot: how many dots touch a wall? Red dots float in empty air: wrong spot!',9],
+['Here almost every dot lands on a wall: best score. The shape fits, so this is where Robi is!',5]];
+let mode='auto',si=0,u=0,G=TR.slice(),drag=null;
+function pts(p){return SC.map(([a,d])=>[p[0]+Math.cos(p[2]+a)*d,p[1]+Math.sin(p[2]+a)*d])}
+function score(p){let n=0;for(const q of pts(p)){let m=9;for(const s of S){const d=segd(q[0],q[1],s);if(d<m)m=d}if(m<0.12)n++}return n/SC.length}
+const SCORES=CAND.map(score);
+function lerpP(a,b,f){return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+ang(b[2]-a[2])*f]}
+function ease(f){f=Math.max(0,Math.min(1,f));return(1-Math.cos(Math.PI*f))/2}
+function user(){mode='user';G=[7.4,5.9,-0.05]}
+c.addEventListener('pointerdown',e=>{if(mode!=='user')user();const[x,y]=ptr(e);drag={x,y,rot:e.button===2||e.shiftKey};c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(!drag)return;const[x,y]=ptr(e);if(drag.rot)G[2]+=(x-drag.x)*0.008;else{G[0]+=(x-drag.x)/V.M;G[1]+=(y-drag.y)/V.M}drag.x=x;drag.y=y});
+c.addEventListener('pointerup',()=>drag=null);
+c.addEventListener('wheel',e=>{e.preventDefault();if(mode!=='user')user();G[2]+=e.deltaY>0?0.04:-0.04},{passive:false});
+btn('↺ Replay','right:150px;bottom:12px',()=>{mode='auto';si=0;u=0});
+btn('✋ Your turn','right:14px;bottom:12px;background:#F2A93B;color:#10192B;border:0',()=>user());
+function caption(n,text,col){g.fillStyle='#15203A';rr(14,8,900,64,12);g.fillStyle=col||'#F2A93B';g.beginPath();g.arc(48,40,20,0,6.283);g.fill();
+g.fillStyle='#10192B';g.font='700 22px system-ui, sans-serif';g.textAlign='center';g.fillText(n,48,48);g.fillStyle='#EEF1F5';g.font='600 21px system-ui, sans-serif';g.textAlign='left';wrap(text,82,34,820,26)}
+function chips(){const names=['1 · Beams','2 · The shape','3 · Try spots','4 · Found!','Your turn'];names.forEach((s,i)=>{const cur=mode==='auto'?i===si:i===4,x=14+i*128;g.fillStyle=cur?'#F2A93B':'#15203A';rr(x,480,120,32,16);g.fillStyle=cur?'#10192B':'#8D9BB3';g.font='600 14px system-ui, sans-serif';g.textAlign='center';g.fillText(s,x+60,501)})}
+function dots(P,col,r){g.save();g.beginPath();g.rect(V.X(0)-6,V.Y(0)-6,HW*V.M+12,HH*V.M+12);g.clip();g.fillStyle=col;for(const q of P)g.fillRect(V.X(q[0])-r,V.Y(q[1])-r,2*r,2*r);g.restore()}
+run((t,dt)=>{const M=V.M;
+if(mode==='auto'){u+=dt;if(u>STEPS[si][1]){u=0;si=(si+1)%STEPS.length}const f=u/STEPS[si][1];
+ if(si===0){drawHouse(V,{});const n=Math.floor(SC.length*Math.min(1,f*1.25));const P=pts(TR);
+  g.lineWidth=1.5;for(let i=0;i<n;i++){g.strokeStyle=i>n-6?'rgba(242,169,59,.9)':'rgba(242,169,59,.12)';g.beginPath();g.moveTo(V.X(TR[0]),V.Y(TR[1]));g.lineTo(V.X(P[i][0]),V.Y(P[i][1]));g.stroke()}
+  dots(P.slice(0,n),'#5CC8F5',3.5);drawRobi(V,TR[0],TR[1],TR[2],{r:0.36});
+  if(n>0&&n<SC.length){const q=P[n-1];bubble(V.X(q[0]),V.Y(q[1])-10,SC[n-1][1].toFixed(1)+' m',15,1)}
+  caption('1',STEPS[0][0])}
+ if(si===1){const fade=ease(f*2);g.globalAlpha=1-0.93*fade;drawHouse(V,{});drawRobi(V,TR[0],TR[1],TR[2],{r:0.36});g.globalAlpha=1;
+  dots(pts(TR),'#5CC8F5',3.5+1.5*fade);if(f>0.5)label('?',V.X(TR[0]),V.Y(TR[1])+14,44,'#EEF1F5','center');caption('2',STEPS[1][0])}
+ if(si===2){drawHouse(V,{});const seg=STEPS[2][1]/3;const k=Math.min(2,Math.floor(u/seg)),fu=(u-k*seg)/seg;const from=k===0?TR:CAND[k-1];
+  const mv=ease(fu/0.4);const P0=k===0&&fu<0.4?lerpP([TR[0],TR[1]-2.5,TR[2]],CAND[0],mv):lerpP(from,CAND[k],mv);const settled=fu>0.45;
+  dots(pts(P0),settled?(SCORES[k]>0.9?'#F2A93B':'#EE785A'):'#5CC8F5',3.5);drawRobi(V,P0[0],P0[1],P0[2],{ring:true,col:'#5CC8F5',r:0.36});
+  if(settled)bubble(V.X(P0[0]),V.Y(P0[1])-30,'Wrong spot: only '+Math.round(SCORES[k]*100)+'% of dots on walls ✗',15,1);caption('3',STEPS[2][0])}
+ if(si===3){drawHouse(V,{});const P0=lerpP(CAND[2],TR,ease(u/0.8));dots(pts(P0),'#F2A93B',3.5);drawRobi(V,P0[0],P0[1],P0[2],{r:0.36});
+  const p=(t*1.2)%1;g.strokeStyle='rgba(242,169,59,'+(1-p)+')';g.lineWidth=3;g.beginPath();g.arc(V.X(P0[0]),V.Y(P0[1]),M*(.4+.9*p),0,6.283);g.stroke();
+  if(u>0.8)bubble(V.X(P0[0]),V.Y(P0[1])-30,Math.round(SCORES[3]*100)+'% of dots on walls ✓  Found you!',15,1);caption('4',STEPS[3][0])}
+}else{drawHouse(V,{});const sc=score(G),ok=sc>0.9,P=pts(G);
+ g.lineWidth=1;g.strokeStyle=ok?'rgba(242,169,59,.12)':'rgba(92,200,245,.10)';g.beginPath();for(const q of P){g.moveTo(V.X(G[0]),V.Y(G[1]));g.lineTo(V.X(q[0]),V.Y(q[1]))}g.stroke();
+ dots(P,ok?'#F2A93B':'#5CC8F5',3.5);drawRobi(V,G[0],G[1],G[2],ok?{r:0.36}:{ring:true,col:'#5CC8F5',r:0.36});
+ g.fillStyle='#1B2846';g.fillRect(V.X(0),V.Y(9)+6,300,10);g.fillStyle=ok?'#F2A93B':'#5CC8F5';g.fillRect(V.X(0),V.Y(9)+6,300*sc,10);
+ if(ok)bubble(V.X(G[0]),V.Y(G[1])-30,'Fits! Found you: '+Math.round(sc*100)+'%',15,1);
+ caption('✋',ok?'You did scan matching! The dots sit on the walls, so this is where Robi is.':'Your turn: drag the blue dots until they sit on the walls ('+Math.round(sc*100)+'% now). Mouse wheel turns them.','#5CC8F5')}
+chips();
+});
+</script></template></div>
+<p class="under">Plays by itself in 4 steps. Press <b>Your turn</b> (or just drag) to try it yourself; <b>Replay</b> starts the story again.</p>
+<div class="foot"><p>Part 1 · Robi’s story</p><p class="pg"></p></div>
+<aside>Remember the drift from chapter 2: Robi's count is already off. So Robi stops and opens its eyes. It has a map of the house, the white lines; where that map came from is a story for chapter 6. Now it has to find itself on it. This animation tells it in four steps; you can just narrate along.
+
+Step 1, how the dots are drawn. Robi's laser eye spins ten times a second, shooting out beams in every direction. Each beam comes back with one number: how far away the wall is in that direction, two metres here, four metres there; the bubble shows it. Robi then draws a dot exactly that far away, in that direction. One full turn gives hundreds of dots.
+
+Step 2. Now forget the house for a moment. These dots are all Robi actually has: a dotted shape of the walls around it. It's like being in a dark room and feeling the walls with a long stick. The question is: where in the house does this shape belong?
+
+Step 3. Robi takes the shape and tries it on the map. Living room? Most dots land in empty space: no. Grandma's room? No. Close to the right spot but slightly turned? Better, but not quite.
+
+Step 4. Here: almost every dot lands exactly on a wall. The shape fits, so this is where Robi is. That's all scan matching is: finding where a jigsaw piece goes by its shape. A computer tries thousands of positions in a split second, and gets it right to a few centimetres.
+
+[Interactive: press "Your turn" and invite someone to drag the dots onto the walls; the mouse wheel turns them. The bar fills up as more dots land on walls; above 90 percent it turns amber.]
+
+Textbook terms: this is the correction (measurement update) step. The measurement model p(z | x, m) asks how likely this scan is from a given pose on the map; beams are treated as independent and multiplied. Bayes’ rule turns prior times likelihood into the posterior, and the normalizer eta makes it sum to one. Scan matching and ICP are the practical way to find the best-scoring pose.
+
+Next: the wheels and the laser now disagree a little. Whom should Robi trust?</aside>
+</section>

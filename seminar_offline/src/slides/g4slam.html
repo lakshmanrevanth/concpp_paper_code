@@ -1,0 +1,26 @@
+<section id="g4slam">
+<p class="eyebrow r" style="--i:0">Go2-W · 5 · SLAM</p>
+<h2 class="t r" style="--i:1">No map yet: estimate both at once</h2>
+<div class="g4-body" style="gap:22px">
+<div class="g4-row">
+<div class="g4-card r" style="--i:2"><p class="g4-tag">Online SLAM</p><p class="g4-p">Current pose + map, p(x<sub>t</sub>, m | z<sub>1:t</sub>, u<sub>1:t</sub>). Needed for real-time navigation.</p></div>
+<div class="g4-card r" style="--i:3"><p class="g4-tag">Full SLAM</p><p class="g4-p">Whole trajectory + map, p(x<sub>1:t</sub>, m | z<sub>1:t</sub>, u<sub>1:t</sub>). Needed for globally consistent maps.</p></div>
+<div class="g4-card r" style="--i:4"><p class="g4-tag">Drift</p><p class="g4-p">Dead reckoning (integrating odometry alone) accumulates error without bound.</p></div>
+<div class="g4-card hi r" style="--i:5"><p class="g4-tag">Loop closure</p><p class="g4-p">Recognize a revisited place and constrain two distant poses. Removes drift; a false one can wreck the map.</p></div>
+</div>
+<div class="g4-row">
+<div class="g4-card r" style="--i:6"><p class="g4-tag">Front-end · Perception</p><p class="g4-h" style="font-size:28px">Raw sensor data → constraints with uncertainty</p><p class="g4-p">Feature extraction (LiDAR edges, planes) → data association → outlier rejection (RANSAC) → loop-closure detection → scan registration (<b>ICP</b>).</p></div>
+<p class="g4-arrow r" style="--i:6">→</p>
+<div class="g4-card r" style="--i:7"><p class="g4-tag">Back-end · Inference</p><p class="g4-h" style="font-size:28px">Poses + map that best fit all constraints</p><p class="g4-p">Filtering (EKF-SLAM, FastSLAM) or smoothing / optimization (pose graph, factor graph).</p></div>
+</div>
+<p class="g4-note r" style="--i:8"><b>ICP</b> aligns two point clouds by pairing nearest points and solving for the rigid transform. It needs a good initial guess from odometry/IMU. <b>Scan-to-scan</b> vs. <b>scan-to-map</b>. LiDAR front-ends also <b>deskew</b> scans, which matters on a Go2-W whose body moves during each sweep.</p>
+</div>
+<div class="foot"><p class="g4-src">Source: Principles of Robot Autonomy, Ch. 14 · Go2-W notes, §6</p><p class="pg"></p></div>
+<aside>Go2-W, 5. Now the hard case: no map yet. We must estimate the pose and the map at the same time. That is SLAM.
+
+Online SLAM keeps only the current pose plus the map, which is what real-time navigation needs. Full SLAM keeps the whole trajectory plus the map, which is what gives a globally consistent map. Why bother? Drift: if you only add up odometry, the error grows without limit. The cure is loop closure: recognise a place you have seen before and tie the two poses together. That removes the drift, but one false loop closure can wreck the whole map.
+
+Every SLAM system has two halves. The front-end turns raw sensor data into constraints: extract features, match them, reject outliers, detect loops, and register scans, typically with ICP. The back-end finds the poses and map that best fit all those constraints, either by filtering or by optimizing a pose graph.
+
+ICP, in one sentence: pair each point with its nearest neighbour in the other cloud and solve for the rotation and shift that aligns them. It needs a good first guess from odometry. And on the Go2-W the body moves during every sweep, so scans must also be deskewed.</aside>
+</section>

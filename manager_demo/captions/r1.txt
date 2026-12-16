@@ -1,0 +1,7 @@
+Cells covered            400 / 400   (100 %)
+Mission time             161 s  (simulated)
+Planning rounds          39   (0.78 s total planning)
+Collisions               0
+Cells covered twice      0
+Navigation failures      0
+SLAM position error      8 cm on average

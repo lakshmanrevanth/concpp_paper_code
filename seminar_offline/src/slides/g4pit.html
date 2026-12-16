@@ -1,0 +1,22 @@
+<section id="g4pit">
+<p class="eyebrow r" style="--i:0">Go2-W · 7 · Go2-W specific pitfalls</p>
+<h2 class="t r" style="--i:1">Where the theory meets the floor</h2>
+<div class="g4-body">
+<div class="g4-grid3">
+<div class="g4-card r" style="--i:2"><p class="g4-tag">Mode-dependent noise</p><p class="g4-p">One fixed Q for rolling and walking is usually wrong. Switch or adapt it.</p></div>
+<div class="g4-card hi r" style="--i:3"><p class="g4-tag">Wheel slip</p><p class="g4-p">Tiles, ramps and turning in place bias odometry. Lean on LiDAR corrections; gate odometry with the IMU.</p><p class="g4-badge">Seen in lab: slip filter</p></div>
+<div class="g4-card r" style="--i:4"><p class="g4-tag">Body motion</p><p class="g4-p">Legs act as suspension and stairs tilt the sensor head. Use an SE(3) state there, not only (x, y, θ).</p></div>
+</div>
+<div class="g4-grid3">
+<div class="g4-card r" style="--i:5"><p class="g4-tag">Dynamic scenes</p><p class="g4-p">People and opened doors produce outliers. Use robust kernels, validation gates, conservative loop closure.</p></div>
+<div class="g4-card r" style="--i:6"><p class="g4-tag">Repetitive corridors</p><p class="g4-p">Identical structure gives multimodal beliefs. A particle filter or a distinctive start pose (the dock) helps.</p></div>
+<div class="g4-card hi r" style="--i:7"><p class="g4-tag">Frames &amp; extrinsics</p><p class="g4-p">LiDAR → IMU → base transforms must be calibrated. Factor graphs can even estimate them as variables.</p><p class="g4-badge">Seen in lab: LiDAR upside down, 14° tilt</p></div>
+</div>
+</div>
+<div class="foot"><p class="g4-src">Source: Go2-W notes, §7</p><p class="pg"></p></div>
+<aside>Go2-W, 7. Where the theory meets the floor: six pitfalls that are specific to a robot like the Go2-W. The two in amber we actually hit in the lab.
+
+Mode-dependent noise: rolling and walking have very different noise, so one fixed process noise Q is usually wrong. Wheel slip: tiles, ramps and especially turning on the spot make the wheels lie; lean on the LiDAR and gate the odometry with the IMU. We needed exactly that: our slip filter. Body motion: the legs act as suspension and stairs tilt the head, so there you need a full 3-D state.
+
+Dynamic scenes: people and doors create outliers, so use robust methods and be careful with loop closures. Repetitive corridors: identical-looking places give several possible poses; a particle filter or a distinctive start, like the dock, helps. And frames and extrinsics: the transforms from LiDAR to IMU to the robot base must be calibrated. Ours was the extreme case: the LiDAR was mounted upside down and tilted 14 degrees. The next slide shows what that meant.</aside>
+</section>

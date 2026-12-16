@@ -228,7 +228,11 @@ def _setup(context):
     out_dir = tempfile.mkdtemp(prefix='tb4_multi_')
 
     # start cells: spread along the bottom aisle (free in both layouts)
-    starts = [(min(grid - 1, int(round((k + 0.5) * grid / n - 0.5))), 0) for k in range(n)]
+    if arg('start') == 'cluster':
+        # all robots side by side in the first (bottom) row, from the left wall
+        starts = [(k, 0) for k in range(n)]
+    else:
+        starts = [(min(grid - 1, int(round((k + 0.5) * grid / n - 0.5))), 0) for k in range(n)]
     assert not set(starts) & set(obst_cells)
     names = [f'robot{k + 1}' for k in range(n)]
     # yaw 0 (facing east, along the bottom aisle): each robot's map frame is its start
@@ -380,6 +384,9 @@ def generate_launch_description():
         DeclareLaunchArgument('layout', default_value='empty20',
                               description='warehouse (12x12 shelf-aisle crop of warehouse-20-40-10-2-2) | '
                                           'warehouse20 (20x20 crop, for 10 robots) | empty | empty20'),
+        DeclareLaunchArgument('start', default_value='spread',
+                              description='spread = robots spread along the bottom row; '
+                                          'cluster = all robots side by side in the first row, from the left corner'),
         DeclareLaunchArgument('cell_size', default_value='0.6',
                               description='cell size in metres (paper real TurtleBot test: 0.61 m)'),
         DeclareLaunchArgument('planner', default_value='concpp',

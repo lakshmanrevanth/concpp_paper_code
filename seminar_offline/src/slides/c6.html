@@ -1,0 +1,24 @@
+<section id="c6">
+<video class="clip" src="assets/media/tb4_how_it_finds_its_way.mp4" muted loop playsinline preload="auto" aria-label="Animated step-by-step explainer: how a TurtleBot 4 counts its wheels, scans with its laser, builds a map, finds itself, gets a goal, plans a route and steers there, then the whole team" style="position:absolute; left:128px; top:270px; width:1180px; height:664px; object-fit:contain; background:#0A1120; border-radius:14px"></video>
+<video class="clip" src="assets/media/tb4_10robots.mp4" poster="assets/media/tb4_still.jpg" muted loop playsinline preload="auto" aria-label="TurtleBot 4 robots in Gazebo covering an empty room, next to the shared map coloured by which robot covered each cell" style="position:absolute; left:1340px; top:288px; width:452px; height:172px; object-fit:contain; background:#0A1120; border-radius:12px"></video>
+<p style="position:absolute; left:1340px; top:470px; width:452px; font-size:22px; line-height:1.38; color:#8D9BB3; margin:0">And the real thing: our TurtleBot 4 team in the Gazebo simulator, sped up.</p>
+<div class="r" style="position:absolute; left:1340px; top:580px; width:452px; display:flex; flex-direction:column; gap:14px; --i:2">
+<p class="tag" style="font-family:'Space Grotesk', Arial, sans-serif; font-size:22px; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:#F2A93B; margin:0">What each idea did for us</p>
+<p class="pt" style="font-size:24px"><b>SLAM</b>: no map needed</p>
+<p class="pt" style="font-size:24px"><b>Coordinator</b>: picks each robot’s next square</p>
+<p class="pt" style="font-size:24px"><b>Filter</b>: teammates aren’t walls</p>
+<p class="pt key" style="font-size:24px"><b>Nav2</b>: each robot drives itself</p>
+</div>
+<p class="eyebrow r" style="--i:0"><span class="kind p">Our project</span>TurtleBot 4 · 2 of 2</p>
+<h2 class="t r" style="--i:1">Putting it together: one robot, then the team</h2>
+<div class="foot"><p>Part 3 · TurtleBot 4 · Gazebo simulation, ROS 2, Nav2, SLAM Toolbox</p><p class="pg"></p></div>
+<aside>Our project, 2 of 2. This video puts the whole part together for one robot, then the team. It plays by itself; narrate along with the captions.
+
+One robot: it counts its wheels and its guess slowly drifts; it looks around, and every laser answer is a dot; while it drives, the dots become a map and each new scan is matched to it, so the drift snaps away. Then the coordinator gives it the next square, the walls are made fat, A star finds the route, and the controller steers by chasing a point a little ahead.
+
+Watch when a teammate crosses: its laser hits turn red and are ignored. That was one more lesson from our project: to a robot's laser, a teammate looks like a wall that moves, and if SLAM saw it, it would draw ghost walls into the map. So we filter out the beams that hit other robots before SLAM sees them.
+
+One more lesson, for engineers: with a whole team, the robots' programs all announcing themselves on the network at once flooded it, and some robots could not find their own SLAM program. A Fast DDS discovery server fixed that.
+
+On the right, the real thing in the Gazebo simulator, and what each idea did for us: SLAM meant no map was needed; the coordinator only had to pick squares; the teammate filter kept the maps clean; and Nav2 let every robot drive itself.</aside>
+</section>

@@ -29,7 +29,10 @@ per robot, and the coverage planner. ROS 2 Jazzy, Ubuntu 24.04.
 | Run **10 TurtleBot 4 robots with ConCPP** (current work) | [src/tb4_concpp/README.md](src/tb4_concpp/README.md) |
 | Run the Go2-W, the 3-robot experiments, the benchmarks | [src/unitree_go2w_ros2/README.md](src/unitree_go2w_ros2/README.md) |
 | Understand each algorithm and code file | [src/unitree_go2w_ros2/go2w_coverage/README.md](src/unitree_go2w_ros2/go2w_coverage/README.md) |
-| See results and videos | `coverage_logs/` (section 5) |
+| See results and videos | `coverage_logs/` (section 5), [manager_demo/README.md](manager_demo/README.md) |
+| Run the Go2-W in the **Living Labs** building (lobby coverage, SLAM, A-to-B goals) | [living_labs_gazebo/README.md](living_labs_gazebo/README.md), [living_labs_gazebo/lobby_demo/README.md](living_labs_gazebo/lobby_demo/README.md) |
+| Present the **seminar deck** (offline HTML slides) | [seminar_offline/README.md](seminar_offline/README.md) |
+| Look at NVIDIA **Alpamayo 2 Edge** (driving VLA model, kept alongside) | [alpamayo2-edge-main/README.md](alpamayo2-edge-main/README.md) |
 
 ---
 
@@ -57,6 +60,16 @@ go2w_ws/                                   ROS 2 workspace = repository root
 │       ├── go2w_config/                   SLAM, Nav2, EKF settings, worlds, maps
 │       ├── go2w_control/                  stand-up pose, Twist -> TwistStamped relay, walking mode
 │       └── champ/                         CHAMP legged controller (third party, walking mode only)
+│
+├── living_labs_gazebo/                    Living Labs building as a Gazebo world + Go2-W (standalone, no colcon build)
+│   ├── start.sh, sim.launch.py            start the scene (--no-robot / --headless / --ros)
+│   ├── models/, worlds/                   building meshes, Go2-W model, world file
+│   └── lobby_demo/                        lobby cell coverage + SLAM, known-map AMCL mode, A-to-B goto,
+│                                          recorded runs (output/), maps/, videos/, report/
+├── manager_demo/                          10-robot TB4 ConCPP demo videos (spread and first-row start)
+├── seminar_offline/                       offline HTML seminar deck (index.html), its sources and build scripts
+├── seminar_offline.zip                    zipped copy of seminar_offline/ for sharing
+├── alpamayo2-edge-main/                   NVIDIA Alpamayo 2 Edge source (third party, Apache 2.0, unmodified)
 │
 ├── coverage_logs/                         results of every run (reports, plots, CSV, videos)
 ├── maps/                                  saved SLAM maps of the Go2-W room
@@ -123,7 +136,20 @@ src/tb4_concpp/scripts/run_gui.sh              # Gazebo + RViz, 10 robots, empty
 src/tb4_concpp/scripts/run_headless.sh         # no windows; prints the result and stops
 src/tb4_concpp/scripts/run_demo_video.sh       # run + record videos to ~/tb4_concpp_logs/demo_videos
 src/tb4_concpp/scripts/run_gui.sh layout:=warehouse20   # with the paper's warehouse shelves
+src/tb4_concpp/scripts/run_gui.sh start:=cluster        # all robots side by side in the first row
 src/tb4_concpp/scripts/kill_sim.sh             # stop everything
+```
+
+### Go2-W in the Living Labs building
+
+```bash
+cd ~/go2w_ws/living_labs_gazebo
+./start.sh                       # building + Go2-W in Gazebo (./start.sh --ros to bridge to ROS 2)
+cd lobby_demo
+./run_demo.sh                    # lobby cell coverage with SLAM, Gazebo + RViz
+./run_demo.sh map:=$PWD/maps/lobby_map.yaml   # known map: AMCL instead of SLAM
+./goto_demo.sh                   # A-to-B mode; then in a second terminal: ./goto.sh escalator gates
+./kill_demo.sh                   # stop everything
 ```
 
 ### Go2-W
@@ -168,6 +194,9 @@ collisions, Nav2 failures, SLAM error against Gazebo ground truth), `timeline.cs
 | `coverage_logs/paper_comparison/` | grid benchmark CSVs (paper Table I metrics) |
 | `coverage_logs/demo_videos/` | Gazebo / RViz demo videos |
 | `coverage_logs/*.log` | console logs of headless runs |
+| `living_labs_gazebo/lobby_demo/output/run_<date>/` | Living Labs lobby runs: map, snapshots, pose graph, `report.json` |
+| `living_labs_gazebo/lobby_demo/videos/` | Living Labs lobby demo videos |
+| `manager_demo/*.mp4` | edited 10-robot demo videos with captions |
 
 Folder names use local time (IST); sort by modification time to find the newest:
 `ls -dt coverage_logs/*/ | head`.
@@ -181,6 +210,10 @@ Headline Gazebo results (0 collisions in all of them):
 | TurtleBot 4, 3 robots, warehouse 12 x 12 | 158 s | 232 s | 145 s |
 | TurtleBot 4, 10 robots, warehouse 20 x 20 (240 free cells) | – | 351 s, 100 % | – |
 | TurtleBot 4, 10 robots, empty 20 x 20 (400 cells) | – | 160 s, 100 % | – |
+| TurtleBot 4, 10 robots, empty 20 x 20, all start in first row | – | 477 s, 100 % | – |
+
+Living Labs lobby (one Go2-W, cell coverage with Nav2, known map + AMCL): 96/96 free cells of 1.2 m,
+369 s, AMCL error 0.10 m on average.
 
 ---
 
@@ -204,4 +237,5 @@ Headline Gazebo results (0 collisions in all of them):
 - OnDemCPP: [iitkcpslab/OnDemCPP](https://github.com/iitkcpslab/OnDemCPP); R. Mitra, I. Saha, ICRA 2024.
 - ConCPP: R. Mitra, I. Saha, *Online Concurrent Multi-Robot Coverage Path Planning*.
 - TurtleBot 4 model: `ros-jazzy-turtlebot4-simulator`.
+- Alpamayo 2 Edge: NVIDIA, Apache 2.0 ([HuggingFace](https://huggingface.co/nvidia/Alpamayo2-Edge)); see `alpamayo2-edge-main/LICENSE`.
 - Warehouse map: MAPF benchmarks, Stern et al., SoCS 2019 ([movingai.com](https://movingai.com/benchmarks/mapf)).

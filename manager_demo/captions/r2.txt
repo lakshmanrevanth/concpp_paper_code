@@ -1,0 +1,1 @@
+10 robots run about 65 ROS processes on one computer (Fast DDS discovery server).

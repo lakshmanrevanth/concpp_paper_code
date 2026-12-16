@@ -1,0 +1,21 @@
+<section id="b8">
+<video class="clip" src="assets/media/drones_timelapse.mp4" controls muted playsinline loop preload="metadata" aria-label="Six-times timelapse: ten x500 depth-camera drones in Gazebo spreading out radially across a cluttered 24 by 24 metre arena, beside the passive observer's live fused coverage map" style="position:absolute; left:128px; top:270px; width:1128px; height:690px; object-fit:contain; background:#0A1120; border-radius:14px"></video>
+<p class="eyebrow r" style="--i:0"><span class="kind p">Our project</span>Drones · 5 of 5</p>
+<h2 class="t r" style="--i:1">Ten drones, one hall, no boss</h2>
+<div class="r" style="position:absolute; left:1292px; top:270px; width:500px; display:flex; flex-direction:column; gap:14px; --i:2">
+<p class="tag" style="font-family:'Space Grotesk', Arial, sans-serif; font-size:22px; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:#F2A93B; margin:0">6× timelapse · what you see</p>
+<p class="pt" style="font-size:22px; line-height:1.36; padding-left:18px"><b>10 gz_x500_depth UAVs</b>, all at the same altitude, <b>z = 2.5 m</b></p>
+<p class="pt" style="font-size:22px; line-height:1.36; padding-left:18px"><b>24 m × 24 m</b> cluttered arena<br><span style="color:#66758F; font-size:19px">aerial_ondemcpp_arena.sdf</span></p>
+<p class="pt" style="font-size:22px; line-height:1.36; padding-left:18px"><b>Emergent 10-sector radial dispersion</b>: nobody assigns zones</p>
+<p class="pt" style="font-size:22px; line-height:1.36; padding-left:18px">The <b>Passive Observer</b> fuses P2P map deltas live: <b>99.0–100%</b> coverage</p>
+<p class="pt key" style="font-size:22px; line-height:1.36; padding-left:18px"><b>10/10</b> drones active to the end · <b>zero collisions</b></p>
+</div>
+<div class="foot"><p>Part 2 · Drones · Gazebo Harmonic + PX4 SITL, 10 UAVs, sped up 6×</p><p class="pg"></p></div>
+<aside>Our project, 5 of 5. The real run: everything from this part, working together. The video is sped up six times; click it, or use its controls, to pause.
+
+Ten x500 quadcopters with depth cameras, the gz_x500_depth model, in the Gazebo simulator with the real PX4 autopilot in the loop. They all fly at the same height, 2.5 metres, so they cannot dodge each other by climbing; avoiding each other has to come from the planner. The arena is 24 by 24 metres and deliberately cluttered: chicanes, pillars, an enclosed room and a U-shaped trap.
+
+Watch the start: every drone heads out along its own angle, so the hall splits into ten sectors without anyone assigning them. That is the radial dispersion rule from the last slide.
+
+The map you see is drawn by the passive observer, a separate program that only listens to the same peer-to-peer messages the drones exchange. It flies nothing and commands nothing; it just fuses the map news. Team coverage ends between 99.0 and 100 percent, all ten drones stay active to the end, and there were no collisions.</aside>
+</section>

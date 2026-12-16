@@ -1,0 +1,31 @@
+<section id="g5">
+<p class="eyebrow r" style="--i:0">Go2-W · 10 · Navigation with seatbelts</p>
+<h2 class="t r" style="--i:1">Plan on the laptop, brake on the robot</h2>
+<div class="g4-body" style="gap:34px">
+<div class="g4-row" style="gap:14px">
+<div class="g4-card cy r" style="padding:24px; --i:2"><p class="g4-h" style="font-size:28px">1. Localization</p><p class="g4-p">LiDAR vs map check.</p></div>
+<p class="g4-arrow r" style="--i:2">→</p>
+<div class="g4-card r" style="padding:24px; --i:3"><p class="g4-h" style="font-size:28px">2. Nav2 Laptop</p><p class="g4-p">Pure Pursuit at 0.15 m/s.</p></div>
+<p class="g4-arrow r" style="--i:3">→</p>
+<div class="g4-card r" style="padding:24px; --i:4"><p class="g4-h" style="font-size:28px">3. Wi-Fi Link</p><p class="g4-p">−47 dBm, 0% packet loss.</p></div>
+<p class="g4-arrow r" style="--i:4">→</p>
+<div class="g4-card hi r" style="padding:24px; --i:5"><p class="g4-h" style="font-size:28px">4. Safety Bridge</p><p class="g4-p">Caps speed; blocks reverse.</p></div>
+<p class="g4-arrow r" style="--i:5">→</p>
+<div class="g4-card r" style="padding:24px; --i:6"><p class="g4-h" style="font-size:28px">5. Motion API</p><p class="g4-p">Unitree Move / StopMove.</p></div>
+</div>
+<div class="g4-row">
+<div class="g4-card rd r" style="padding:24px; --i:7"><p class="g4-h" style="font-size:28px">Collision Monitor</p><p class="g4-p">Stops at 0.40–0.70 m.</p></div>
+<div class="g4-card rd r" style="padding:24px; --i:8"><p class="g4-h" style="font-size:28px">Manual Override</p><p class="g4-p">Space bar / remote halt.</p></div>
+<div class="g4-card rd r" style="padding:24px; --i:9"><p class="g4-h" style="font-size:28px">Silence = Stop</p><p class="g4-p">Halts after 0.5 s timeout.</p></div>
+<div class="g4-card rd r" style="padding:24px; --i:10"><p class="g4-h" style="font-size:28px">Time Limit</p><p class="g4-p">120 s cap per goal.</p></div>
+</div>
+</div>
+<div class="foot"><p>Part 4 · Go2-W</p><p class="pg"></p></div>
+<aside>Go2-W, 10. Navigation on the real robot is the Nav2 stack from part 1, but wrapped in seatbelts, because a 15 kilogram robot driving itself in a lab full of people and furniture has to be safe first. The general rule: the clever part, the planner, decides where to go; small, simple, independent rules decide whether it is allowed to move.
+
+Top row, left to right, the command chain. Before anything moves, a localization check compares the live LiDAR with the map; if they disagree, it refuses to send the goal. Then Nav2 on the laptop plans the route and follows it with a Pure Pursuit controller at 0.15 metres per second. The commands go over Wi-Fi; on the 3rd of December the link jammed at minus 80 dBm, and the cure was simply putting the phone hotspot about a metre from the robot: now minus 47 dBm, no packets lost. On the robot, a safety bridge we wrote turns Nav2's commands into Unitree Move and StopMove calls, but it caps speed at 0.2 metres per second and 0.4 radians per second and never reverses.
+
+Bottom row, in red, every way to stop: a collision monitor in Nav2 that stops if anything comes within 40 to 70 centimetres; the space bar or the handheld remote; if Nav2 goes silent for half a second, the robot stops on its own; and a 120-second limit per goal. Any one of them can stop the robot.
+
+At first the operator also had to hold down a key the whole time, a dead-man switch. On the 3rd of December we added an auto mode: type "auto" once and the robot follows Nav2 with no key held, all other stops still active. That is the mode of the final run.</aside>
+</section>

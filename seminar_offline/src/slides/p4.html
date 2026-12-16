@@ -1,0 +1,21 @@
+<section id="p4" class="divider" data-transition="fade">
+<div class="p" style="position:absolute; left:1180px; top:200px; width:640px; height:640px; --i:2"><svg aria-label="Path from point A to point B with a robot dog on wheels" width="640" height="640" viewBox="0 0 640 640"><path d="M130 520 C 230 420 260 300 360 250 S 500 150 520 110" fill="none" stroke="#10192B" stroke-width="8" stroke-dasharray="4 22" stroke-linecap="round"/><circle cx="130" cy="520" r="34" fill="none" stroke="#10192B" stroke-width="8"/><circle cx="520" cy="110" r="34" fill="#10192B"/><g fill="#10192B"><rect x="260" y="330" width="150" height="56" rx="20"/><rect x="390" y="300" width="56" height="44" rx="14"/><circle cx="282" cy="414" r="20"/><circle cx="388" cy="414" r="20"/></g><g stroke="#10192B" stroke-width="12" stroke-linecap="round"><line x1="282" y1="380" x2="282" y2="400"/><line x1="388" y1="380" x2="388" y2="400"/></g></svg></div>
+<p class="eyebrow r" style="--i:0">Part 4 of 4 · Unitree Go2-W</p>
+<h2 class="dv-title r" style="--i:1">From simulation to a real lab: A to B</h2>
+<p class="dv-sub r" style="--i:2">Six weeks across three worlds: hospital sim, city sim, and autonomous A-to-B driving in the lab.</p>
+<p class="dv-q r" style="--i:3">“Simulation worked. Why didn’t the real robot?”</p>
+<p class="poll-q r" style="--i:4">Reality check · Why didn’t the real robot work? Raise your hand:</p>
+<div class="poll r" style="--i:5"><p class="opt"><b>A</b> Laser upside down</p><p class="opt"><b>B</b> Clock 41 s late</p><p class="opt"><b>C</b> Zero movement reported</p></div>
+<p class="dv-ans fragment"><b>D.</b> All three, and more. Reality hides surprises that a simulator never shows.</p>
+<aside>Part 4, the story I like most, because it is about the gap between simulation and reality.
+
+The Go2-W is a Unitree robot dog with wheels on its feet: it can walk, or roll like a car. Over six weeks we went from a simulated Go2-W in a hospital world, to a simulated city with a learned path follower, to the real robot in the lab. The goal was simple to state: put the robot on point A, and have it drive itself to point B with nobody touching anything. In the end it did. Getting there took every idea from part 1, plus a few lessons that no simulator teaches you.
+
+Roadmap: first the robot, then the theory of localization and mapping in six short slides, then what actually happened on the real robot, with two demo videos, and the final A-to-B result.
+
+[Poll: raise your hand for A, B or C. Then click to reveal the answer.]
+
+The software worked perfectly in simulation. On the real robot, nothing worked at first. Which of these was the reason? A: the laser scanner was mounted upside down. B: the sensor clock was 41 seconds late. C: the robot reported that it had never moved.
+
+[Click.] The answer is D: all three, and more. We will meet each one in this part. Reality hides surprises that a simulator never shows.</aside>
+</section>

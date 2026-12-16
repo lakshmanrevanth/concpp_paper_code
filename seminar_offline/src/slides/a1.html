@@ -1,0 +1,50 @@
+<section id="a1">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0">Chapter 1 · Meet Robi</p>
+<div class="track r" style="--i:0"><p class="on">1 · The job</p><p class="">2 · In the dark</p><p class="">3 · Eyes open</p><p class="">4 · Whom to trust?</p><p class="">5 · Lost!</p><p class="">6 · The map</p><p class="">7 · The way</p><p class="">8 · Tea!</p></div>
+<h2 class="t r" style="--i:1">Robi has one job tonight</h2>
+<div class="col s2">
+<p class="beat r" style="--i:2">9 pm. Grandma calls: “A cup of tea, please!” Robi is in the <b>kitchen</b>. The lights are <b>off</b>.</p>
+<p class="idea r" style="--i:3">Robi must keep answering two questions: <b>Where am I?</b> and <b>How do I get there?</b></p>
+<p class="idea r" style="--i:4">Its senses (wheel counters, a spinning laser, an inner ear) never say “you are in the kitchen”. Robi has to <b>work it out</b>, and it is never 100 % sure.</p>
+<p class="why r" style="--i:5">A robot that doesn’t know where it is can’t use a map, and can’t reach Grandma.</p>
+<p class="term r" style="--i:6"><span>Localization: where am I?</span><span>Navigation: how do I get there?</span><span>Pose: position + heading</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+const V=view(330,40,590,440),RX=165,RY=215,RR=70;
+const P=route([KITCHEN,GRANDMA]);
+run((t)=>{
+/* anatomy panel */
+label('ROBI, SEEN FROM ABOVE',RX,40,16,'#8D9BB3','center');
+const sp=t*2.2;for(let i=0;i<24;i++){const a=sp+i*0.05;g.strokeStyle='rgba(242,169,59,'+(0.5-i*0.02)+')';g.lineWidth=2;g.beginPath();g.moveTo(RX+Math.cos(a)*RR*.4,RY+Math.sin(a)*RR*.4);g.lineTo(RX+Math.cos(a)*150,RY+Math.sin(a)*150);g.stroke()}
+g.fillStyle='#10192B';rr(RX-RR-14,RY-34,18,68,6);rr(RX+RR-4,RY-34,18,68,6);
+const wa=t*5;g.strokeStyle='#5CC8F5';g.lineWidth=3;for(const sx of[RX-RR-5,RX+RR+5]){for(let q=0;q<3;q++){const yy=RY-30+((wa*10+q*22)%66);g.beginPath();g.moveTo(sx-6,yy);g.lineTo(sx+6,yy);g.stroke()}}
+g.fillStyle='#F2A93B';g.beginPath();g.arc(RX,RY,RR,0,6.283);g.fill();g.fillStyle='#10192B';g.beginPath();g.arc(RX,RY,RR*.4,0,6.283);g.fill();g.fillStyle='#F2A93B';g.beginPath();g.arc(RX,RY,RR*.15,0,6.283);g.fill();
+g.fillStyle='#10192B';g.beginPath();g.moveTo(RX,RY-RR*.95);g.lineTo(RX-RR*.3,RY-RR*.58);g.lineTo(RX+RR*.3,RY-RR*.58);g.closePath();g.fill();
+const im=0.5+0.5*Math.sin(t*4);g.fillStyle='rgba(92,200,245,'+(0.6+0.4*im)+')';rr(RX+18,RY+22,22,22,4);
+g.strokeStyle='rgba(238,241,245,.5)';g.lineWidth=1.5;g.beginPath();g.moveTo(RX,RY-8);g.lineTo(RX,RY-118);g.moveTo(RX-RR-14,RY+10);g.lineTo(RX-118,RY+120);g.moveTo(RX+40,RY+40);g.lineTo(RX+70,RY+120);g.stroke();
+label('laser eye (LiDAR)',RX,RY-124,18,'#F2A93B','center');label('wheel counters',RX-150,RY+142,18,'#5CC8F5','left');label('inner ear (IMU)',RX+150,RY+142,18,'#5CC8F5','right');
+g.fillStyle='#15203A';rr(30,400,270,80,12);drawCup(70,442,34,t);label('Mission',110,432,18,'#8D9BB3');label('Tea → Grandma',110,460,22,'#EEF1F5');
+/* house panel */
+drawHouse(V,{flabels:false});
+g.setLineDash([2,10]);g.lineCap='round';g.strokeStyle='rgba(238,241,245,.55)';g.lineWidth=3;g.lineDashOffset=-t*20;g.beginPath();P.forEach((p,i)=>i?g.lineTo(V.X(p[0]),V.Y(p[1])):g.moveTo(V.X(p[0]),V.Y(p[1])));g.stroke();g.setLineDash([]);g.lineCap='butt';
+drawGoal(V,GRANDMA[0],GRANDMA[1],t,'Grandma');
+const rx=KITCHEN[0],ry=KITCHEN[1];for(let i=0;i<36;i++){const a=t*2.2+i*6.283/36,d=cast(rx,ry,a,5);if(d<5){g.fillStyle='rgba(242,169,59,.8)';g.fillRect(V.X(rx+Math.cos(a)*d)-2,V.Y(ry+Math.sin(a)*d)-2,4,4)}}
+drawRobi(V,rx,ry,-0.3,{tea:true,t:t,r:0.34});
+const q=Math.floor(t/3)%2,f=Math.min(1,(t%3)*3,(3-t%3)*3);bubble(V.X(rx)+(q?60:30),V.Y(ry)-48,q?'How do I get there?':'Where am I?',18,f);
+});
+</script></template></div>
+<p class="under"><b>Left</b>: Robi’s body, seen from above. <b>Right</b>: Grandma’s house. Robi starts in the kitchen, and has to reach the white ring.</p>
+<div class="foot"><p>Part 1 · Robi’s story</p><p class="pg"></p></div>
+<aside>Meet Robi. Seen from above, Robi is a round robot with a tray, here carrying a cup of tea.
+
+It has three senses, and it's worth knowing them because every robot in this talk has some version of them. First, wheel counters, shown in blue on the wheels: they count how many times each wheel turns, like counting your steps. Second, a laser eye on top, called a LiDAR: it spins around about ten times a second and measures the distance to everything around it. Third, an inner ear, the little blue chip, called an IMU: it feels turning and acceleration, exactly like the balance organ in your ear.
+
+On the right is Grandma's house: living room, kitchen, hallway, and Grandma's room. Robi starts in the kitchen. Its job: reach the white ring next to Grandma's bed.
+
+To do that it has to answer two questions, all the time. Where am I? That is called localization. And how do I get there? That is called navigation. The robot runs a loop: sense, guess where I am, plan, move, and repeat, ten to fifty times a second. The rest of this part is how Robi answers those two questions, starting with the simplest idea.
+
+Textbook terms: the pose is a random variable in SE(2) (x, y, heading). Sensors give only local information; the global pose must be estimated, so the robot keeps a belief, a probability distribution over all poses.</aside>
+</section>

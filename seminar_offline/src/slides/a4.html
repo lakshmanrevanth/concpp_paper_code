@@ -1,0 +1,57 @@
+<section id="a4">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0">Chapter 5 · Keep many guesses</p>
+<div class="track r" style="--i:0"><p class="done">1 · The job</p><p class="done">2 · In the dark</p><p class="done">3 · Eyes open</p><p class="done">4 · Whom to trust?</p><p class="on">5 · Lost!</p><p class="">6 · The map</p><p class="">7 · The way</p><p class="">8 · Tea!</p></div>
+<h2 class="t r" style="--i:1">Plot twist: the cat moves Robi</h2>
+<div class="col s2">
+<p class="beat r" style="--i:2">The cat shoves Robi into another room. The wheels never turned, so Robi has <b>no idea</b> where it is.</p>
+<p class="idea r" style="--i:3">Robi scatters <b>hundreds of guesses</b> (blue dots) over the map. Each asks: “if I stood here, would my laser see this?”</p>
+<p class="idea r" style="--i:4">Wrong guesses vanish, good ones are copied. After a few moves the dots gather on one spot: <b>found!</b></p>
+<p class="why r" style="--i:5">One guess can’t handle “I could be anywhere”. Many guesses can, even right after the robot is switched on.</p>
+<p class="term r" style="--i:6"><span>Particle filter</span><span>AMCL</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden;cursor:crosshair}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+const V=view(14,40,900,470);
+const WP=[[2.6,2.6],[8.2,2.0],[12.0,5.8],[12.6,7.6],[8.4,6.8],[1.6,6.4]];let wi=0;
+let R=[1.6,6.4,0],path=route([R,WP[0]]),pi=0;const NP=400;let found=false,frac=0,PS=[],acc=0,lostN=0,flash=0,bestE=9,spread=9,est=[0,0,0];
+function uni(){const p=randFree(0.2);return[p[0],p[1],rnd()*6.283,1]}
+function scatter(f){for(let i=0;i<PS.length;i++)if(rnd()<f)PS[i]=uni()}
+for(let i=0;i<NP;i++)PS.push(uni());
+const RA=[];for(let i=0;i<12;i++)RA.push(i*6.283/12);
+c.addEventListener('pointerdown',e=>{const[x,y]=ptr(e),mx=V.mx(x),my=V.my(y);if(free(mx,my,0.35)){R=[mx,my,rnd()*6.283];path=route([R,WP[wi]]);pi=0;flash=1.6}});
+function update(){const Z=RA.map(a=>cast(R[0],R[1],R[2]+a,8)+0.03*gauss());let mx=-1e9;const L=[];let be=1e9;
+let bp=PS[0];for(const p of PS){let s=0;if(!free(p[0],p[1],0.15))s=99;else for(let i=0;i<RA.length;i++){const e=Math.min(1.5,Math.abs(cast(p[0],p[1],p[2]+RA[i],8)-Z[i]));s+=e*e}L.push(s);if(s<be){be=s;bp=p}}bp=bp.slice();
+bestE=Math.sqrt(be/RA.length);let sum=0;for(let i=0;i<PS.length;i++){PS[i][3]=Math.exp(-(L[i]-be)/(2*0.35*0.35));sum+=PS[i][3]}
+const out=[],step=sum/NP;let r=rnd()*step,cum=0,j=0;for(let i=0;i<NP;i++){const u=r+i*step;while(cum+PS[j][3]<u&&j<PS.length-1){cum+=PS[j][3];j++}const p=PS[j];out.push([p[0]+0.04*gauss(),p[1]+0.04*gauss(),p[2]+0.03*gauss(),1])}PS=out;
+if(bestE>0.5){lostN++;if(lostN>=2){scatter(0.5);lostN=0}}else lostN=0;scatter(0.02);
+const st=pfStats(PS,bp);est=st.est;frac=st.frac;spread=st.frac>0.5?st.spread:9;if(!found){if(frac>0.7&&spread<0.3&&bestE<0.3)found=true}else if(bestE>0.5||frac<0.4)found=false}
+run((t,dt)=>{drawHouse(V,{});
+let s=steer(path,pi,R[0],R[1],R[2],0.9);pi=s[2];if(s[3]){wi=(wi+1)%WP.length;path=route([R,WP[wi]]);pi=0;s=[0,0]}
+const dth=s[1]*dt,dd=s[0]*dt;R[2]+=dth;R[0]+=Math.cos(R[2])*dd;R[1]+=Math.sin(R[2])*dd;
+for(const p of PS){p[2]+=dth+0.02*gauss()*Math.abs(dth)+0.002*gauss();const d=dd*(1+0.1*gauss());p[0]+=Math.cos(p[2])*d;p[1]+=Math.sin(p[2])*d}
+acc+=dt;if(acc>0.15){acc=0;update()}
+const M=V.M;g.strokeStyle='rgba(242,169,59,.25)';g.lineWidth=1.5;g.beginPath();for(const a of RA){const d=cast(R[0],R[1],R[2]+a,8);g.moveTo(V.X(R[0]),V.Y(R[1]));g.lineTo(V.X(R[0]+Math.cos(R[2]+a)*d),V.Y(R[1]+Math.sin(R[2]+a)*d))}g.stroke();
+g.fillStyle='rgba(92,200,245,.75)';for(const p of PS)g.fillRect(V.X(p[0])-2,V.Y(p[1])-2,4,4);
+drawRobi(V,R[0],R[1],R[2],{r:0.32});if(found)drawRobi(V,est[0],est[1],est[2],{ring:true,col:'#5CC8F5',r:0.45});
+if(flash>0){flash-=dt;bubble(V.X(R[0]),V.Y(R[1])-30,'Meow! The cat moved Robi',16,Math.min(1,flash*2))}
+const err=Math.hypot(est[0]-R[0],est[1]-R[1]);g.fillStyle='rgba(10,17,32,.88)';rr(24,52,300,62,10);
+label(found?'Found! the dots agree':(frac<0.2?'Lost: guessing everywhere':'Wrong guesses disappearing…'),38,78,19,found?'#F2A93B':'#EE785A');label(Math.round(frac*100)+'% of the dots in one spot',38,104,16,'#B6C2D4');
+label('click anywhere to be the cat',24,505,16,'#8D9BB3');
+});
+</script></template></div>
+<p class="under"><b>Try it</b>: click anywhere to move Robi. <i>Blue dots</i>: Robi’s 400 guesses; <i>blue ring</i>: its best guess. <b>Amber</b>: the real Robi and its laser beams.</p>
+<div class="foot"><p>Part 1 · Robi’s story</p><p class="pg"></p></div>
+<aside>Plot twist. Halfway to Grandma's room, Grandma's cat pushes Robi into another room. The wheels didn't turn, so Robi's count is useless, and its laser shape trick needs at least a rough idea of where to start. Robi is completely lost. (Robots really have this problem; it's called the kidnapped robot problem. It also happens every time you switch a robot on.)
+
+So Robi does something clever: instead of one guess, it makes hundreds. Every blue dot is one guess: "maybe I'm here, facing this way." At the start they are sprinkled all over the house.
+
+Now each guess plays a little game: "If I were really standing here, what would my laser see?" It compares that with what the laser really sees right now. A guess standing in the kitchen expects kitchen walls; if the laser sees a long hallway, that guess is wrong, and it disappears. Guesses whose picture matches get copied, so more dots gather there.
+
+Robi drives a little, every dot moves the same way, and the game repeats, many times a second. Within a few rounds the dots crowd together on one spot: that's where Robi is. Think of a search party: everyone spreads out, and when someone shouts "here!", everyone walks over.
+
+[Interactive: click somewhere on the map: you're the cat.] Robi jumps. For a moment the dots stay in the old place, but suddenly none of them matches what the laser sees. Robi notices, sprinkles guesses all over the house again, and finds itself in a few seconds. Engineers call this a particle filter; on real robots the version is called AMCL.
+
+Textbook terms: being carried by the cat is the kidnapped-robot problem; starting with no idea is global localization. The belief is now multimodal, so a single Gaussian (Kalman filter) cannot hold it. Monte Carlo localization uses a particle filter: sample, weight by the measurement likelihood, resample. Augmented MCL injects a few random particles so it can recover from kidnapping. AMCL in Nav2 is this algorithm.</aside>
+</section>

@@ -1,0 +1,41 @@
+<section id="cover" class="cover" data-transition="fade">
+<div class="xe" style="position:absolute; left:0; top:0; width:1920px; height:1080px"><template><style>html,body{margin:0;height:100%;background:#0D1524;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=1920,H=1080;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.max(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+const S=[];function R(a,b,cc,d){S.push([a,b,cc,b],[cc,b,cc,d],[cc,d,a,d],[a,d,a,b])}function L(a,b,cc,d){S.push([a,b,cc,d])}
+R(1010,150,1820,930);R(1250,400,1580,680);L(1400,930,1400,870);L(1820,520,1760,520);R(1030,540,1075,640);R(1760,170,1800,210);R(1330,190,1420,225);R(1480,750,1560,790);L(1250,540,1180,540);
+const P=[];(function(){const cx=1415,cy=540,hw=285,hh=270,r=90;const corners=[[cx+hw-r,cy-hh+r,-Math.PI/2],[cx+hw-r,cy+hh-r,0],[cx-hw+r,cy+hh-r,Math.PI/2],[cx-hw+r,cy-hh+r,Math.PI]];for(const [x,y,a0] of corners){for(let i=0;i<=12;i++){const a=a0+i/12*Math.PI/2;P.push([x+r*Math.cos(a),y+r*Math.sin(a)])}}P.push(P[0]);})();
+const Ls=[0];for(let i=1;i<P.length;i++)Ls.push(Ls[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));const TOT=Ls[Ls.length-1];
+function at(s){s=((s%TOT)+TOT)%TOT;let i=1;while(Ls[i]<s)i++;const f=(s-Ls[i-1])/(Ls[i]-Ls[i-1]);const a=P[i-1],b=P[i];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,Math.atan2(b[1]-a[1],b[0]-a[0])]}
+function cast(px,py,a,m){const dx=Math.cos(a),dy=Math.sin(a);let best=m;for(const s of S){const ex=s[2]-s[0],ey=s[3]-s[1];const den=dx*ey-dy*ex;if(Math.abs(den)<1e-9)continue;const t=((s[0]-px)*ey-(s[1]-py)*ex)/den,u=((s[0]-px)*dy-(s[1]-py)*dx)/den;if(t>0&&u>=0&&u<=1&&t<best)best=t}return best}
+let hits=[],t0=null,spin=0;const V=120;
+function draw(t){if(t0===null)t0=t;let el=t-t0;if(el>2.2*TOT/V){t0=t;hits=[];el=0}
+const s=el*V,[x,y,h]=at(s+40);
+g.strokeStyle='rgba(120,150,200,0.05)';g.lineWidth=1;for(let i=0;i<W;i+=60){g.beginPath();g.moveTo(i,0);g.lineTo(i,H);g.stroke()}for(let j=0;j<H;j+=60){g.beginPath();g.moveTo(0,j);g.lineTo(W,j);g.stroke()}
+spin+=0.21;const rays=[];for(let i=0;i<48;i++){const a=spin+i*Math.PI*2/48;const d=cast(x,y,a,760);rays.push([a,d]);if(d<760&&Math.random()<0.5)hits.push([x+Math.cos(a)*d,y+Math.sin(a)*d])}
+if(hits.length>14000)hits.splice(0,2000);
+g.lineWidth=1.2;for(const [a,d] of rays){g.strokeStyle='rgba(242,169,59,0.10)';g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(a)*d,y+Math.sin(a)*d);g.stroke()}
+g.fillStyle='rgba(140,210,245,0.75)';for(const p of hits)g.fillRect(p[0]-1.6,p[1]-1.6,3.2,3.2);
+g.fillStyle='rgba(242,169,59,0.95)';for(const [a,d] of rays){if(d<760)g.fillRect(x+Math.cos(a)*d-2.5,y+Math.sin(a)*d-2.5,5,5)}
+const un=26+10*Math.sin(el*1.7);g.strokeStyle='rgba(92,200,245,0.55)';g.lineWidth=2;g.beginPath();g.ellipse(x,y,un*1.4,un,h,0,Math.PI*2);g.stroke();
+const gr=g.createRadialGradient(x,y,0,x,y,70);gr.addColorStop(0,'rgba(242,169,59,0.35)');gr.addColorStop(1,'rgba(242,169,59,0)');g.fillStyle=gr;g.beginPath();g.arc(x,y,70,0,Math.PI*2);g.fill();
+g.fillStyle='#F2A93B';g.beginPath();g.arc(x,y,15,0,Math.PI*2);g.fill();g.strokeStyle='#10192B';g.lineWidth=4;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(h)*14,y+Math.sin(h)*14);g.stroke();
+const lg=g.createLinearGradient(0,0,1300,0);lg.addColorStop(0,'rgba(13,21,36,1)');lg.addColorStop(0.62,'rgba(13,21,36,0.92)');lg.addColorStop(1,'rgba(13,21,36,0)');g.fillStyle=lg;g.fillRect(0,0,1300,H)}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0D1524';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="eyebrow r" style="--i:0">Robotics seminar · localization &amp; navigation</p>
+<h1 class="hero r" style="--i:1">Where am I?<br>How do I get there?</h1>
+<p class="hero-sub r" style="--i:2">First, one little robot’s story, from scratch. Then the same ideas on three robots we built and ran: a drone swarm, a TurtleBot 4 team and a Unitree Go2-W robot dog.</p>
+<div class="chips r" style="--i:3; margin-top:44px">
+<p class="chip">Robi’s story · the basics</p>
+<p class="chip">Drone swarm · Gazebo + PX4</p>
+<p class="chip">TurtleBot 4 · robot team</p>
+<p class="chip-a">Go2-W · a real robot dog</p>
+</div>
+<aside>Opening. Behind me is a small robot exploring a building it has never seen. The orange dot is the robot. The thin orange lines are its laser beams; every beam that hits a wall leaves a blue dot, and those dots slowly become a map. That one picture contains the whole talk: the robot has to work out where it is, and decide where to go next, at the same time.
+
+Today I'll first tell you a story about one small home robot, Robi, and build up every idea from scratch, from the simplest trick to the clever ones. Then we'll see the same ideas on three very different robots we worked with: a swarm of drones, a team of TurtleBot 4 wheeled robots in a warehouse, and a Unitree Go2-W robot dog on wheels that we took from simulation to a real lab.
+
+No robotics background needed. If you have ever found your way to the bathroom in a dark hotel room, you already know the ideas.</aside>
+</section>

@@ -1,0 +1,1 @@
+RViz: merged SLAM map + coverage (one colour per robot, R1-R10 = robots)

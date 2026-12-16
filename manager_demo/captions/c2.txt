@@ -1,0 +1,1 @@
+A central ConCPP planner gives each robot the next uncovered cell and a collision-free timed path.

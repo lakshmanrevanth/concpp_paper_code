@@ -1,0 +1,46 @@
+<section id="b2">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0"><span class="kind g">How it works</span>Drones · 2 of 3</p>
+<h2 class="t r" style="--i:1">Every ray casts a vote</h2>
+<div class="col">
+<p class="pt r" style="--i:2">A <b>depth camera</b> measures how far away every pixel is.</p>
+<p class="pt r" style="--i:3">Each ray says: the squares I flew through are <b>empty</b>, the square I hit is a <b>wall</b>. The votes add up on a grid: that is the map.</p>
+<p class="pt key r" style="--i:4">One bad reading can’t invent a wall: a square needs <b>several votes</b>, like asking many witnesses.</p>
+<p class="tech r" style="--i:5"><b>Occupancy grid</b> with hit/miss counts and neighbour support. Ours: 25 rays over 60° at flight height, 0.25 m cells; frames tilted &gt; 13° are skipped, or the floor would be mapped as a wall.</p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=928,H=524;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+const Z=13,CW=70,RH=39,OX=9,OY=9;const wall=new Uint8Array(CW*RH);let lo=new Float32Array(CW*RH);
+function bx(x,y,w,h){for(let i=x;i<x+w;i++)for(let j=y;j<y+h;j++)wall[j*CW+i]=1}
+bx(0,0,70,1);bx(0,38,70,1);bx(0,0,1,39);bx(69,0,1,39);bx(24,0,1,15);bx(24,22,1,17);bx(46,14,1,25);bx(8,10,7,5);bx(32,26,6,6);bx(55,4,8,3);bx(56,24,3,3);bx(55,29,3,3);
+const WP=[[10,30],[18,20],[34,18],[40,8],[54,10],[62,18],[62,34],[54,34],[52,22],[50,10],[36,10],[30,22],[20,18],[12,26],[10,30]];const CL=[0];for(let i=1;i<WP.length;i++)CL.push(CL[i-1]+Math.hypot(WP[i][0]-WP[i-1][0],WP[i][1]-WP[i-1][1]));const TOT=CL[CL.length-1];
+function at(s){s=((s%TOT)+TOT)%TOT;let i=1;while(CL[i]<s)i++;const f=(s-CL[i-1])/(CL[i]-CL[i-1]),a=WP[i-1],b=WP[i];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,Math.atan2(b[1]-a[1],b[0]-a[0])]}
+let yaw=0,last=0,cyc=-1;const V=6,CYC=TOT/V+3;
+function ray(x,y,a){const dx=Math.cos(a)*0.25,dy=Math.sin(a)*0.25;let px=x,py=y;for(let s=0;s<100;s++){px+=dx;py+=dy;const i=px|0,j=py|0;if(i<0||j<0||i>=CW||j>=RH)return;const n=j*CW+i;if(wall[n]||Math.random()<0.0015){lo[n]=Math.min(3.5,lo[n]+0.85);return[px,py]}if(s%4==3)lo[n]=Math.max(-2.5,lo[n]-0.4)}}
+function draw(t){const cy=Math.floor(t/CYC),u=t%CYC;if(cy!==cyc){cyc=cy;lo=new Float32Array(CW*RH);yaw=0}
+const p=at(Math.min(u*V,TOT-0.01));let d=p[2]-yaw;while(d>Math.PI)d-=6.283;while(d<-Math.PI)d+=6.283;yaw+=d*0.08;
+const tilt=(u%9)>7.6&&u<CYC-3;const hits=[];
+if(!tilt&&t-last>0.08){last=t;for(let i=0;i<25;i++){const a=yaw-0.52+i*1.04/24;const h=ray(p[0],p[1],a);if(h)hits.push(h)}}
+for(let j=0;j<RH;j++)for(let i=0;i<CW;i++){const v=lo[j*CW+i];if(v===0)continue;const x=OX+i*Z,y=OY+j*Z;if(v>=1.8){g.fillStyle='rgba(238,241,245,0.92)'}else if(v>0){g.fillStyle='rgba(242,169,59,'+(0.15+v/1.8*0.5)+')'}else{g.fillStyle='rgba(92,200,245,'+(0.05+(-v/2.5)*0.28)+')'}g.fillRect(x,y,Z-1,Z-1)}
+const X=OX+p[0]*Z,Y=OY+p[1]*Z;
+g.fillStyle=tilt?'rgba(238,120,90,0.10)':'rgba(242,169,59,0.12)';g.beginPath();g.moveTo(X,Y);g.arc(X,Y,320,yaw-0.52,yaw+0.52);g.closePath();g.fill();
+g.strokeStyle=tilt?'rgba(238,120,90,0.5)':'rgba(242,169,59,0.35)';g.lineWidth=1;for(let i=0;i<25;i+=2){const a=yaw-0.52+i*1.04/24;g.beginPath();g.moveTo(X,Y);g.lineTo(X+Math.cos(a)*60,Y+Math.sin(a)*60);g.stroke()}
+g.fillStyle=tilt?'#EE785A':'#F2A93B';g.beginPath();g.arc(X,Y,11,0,6.283);g.fill();if(tilt){g.strokeStyle='#EE785A';g.lineWidth=3;g.beginPath();g.arc(X,Y,22,0,6.283);g.stroke()}}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="under"><i>Blue cells</i>: voted free. <b>Orange cells</b>: a few wall votes, not trusted yet. White: confirmed wall. The red ring marks a tilted moment when the camera is ignored.</p>
+<div class="foot"><p>Part 2 · Drones</p><p class="pg"></p></div>
+<aside>How it works. Tell the plain version first; read the "For engineers" box only if the audience is technical.
+
+Knowing where you are is half the story; the drone also needs a map of what is around it, and it builds that itself while flying.
+
+Each drone carries a depth camera: every pixel tells you how far away things are. We take a thin horizontal slice around flight height, from 30 centimetres below to 45 centimetres above, and turn it into 25 rays spread over about 60 degrees.
+
+Then every ray votes. All the cells the ray passed through get a vote for "free, nothing here". The cell where it stopped gets a vote for "something solid here". The votes are added up in each cell of a 0.25 metre grid, so a single noisy reading cannot paint a phantom wall: in the animation you see orange cells with a few wall votes; only after enough votes, and with wall neighbours, do they turn white and count as confirmed. Random false hits stay orange and get voted back to free.
+
+One very practical rule: when a drone accelerates it tilts. Tilted more than about 13 degrees, the camera sees the floor, and the floor would get painted as a wall in front of you. So those frames are thrown away: the red ring in the animation. We also ignore hits near other drones, so teammates are never written into the map as walls.
+
+The statistics behind the votes are called log-odds; the idea is just careful vote counting.</aside>
+</section>

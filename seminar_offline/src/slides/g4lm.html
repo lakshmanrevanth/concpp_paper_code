@@ -1,0 +1,25 @@
+<section id="g4lm">
+<p class="eyebrow r" style="--i:0">Go2-W · 2 · Localization &amp; mapping</p>
+<h2 class="t r" style="--i:1">Turning local scans into a global picture</h2>
+<div class="g4-body" style="gap:40px">
+<div class="g4-row">
+<div class="g4-card r" style="--i:2"><p class="g4-tag">See · Perception</p><p class="g4-h">“Wall 1.2 m ahead”</p><p class="g4-p">Local, robot-relative, noisy observations from the L1 LiDAR and IMU.</p></div>
+<p class="g4-arrow r" style="--i:3">→</p>
+<div class="g4-card hi r" style="--i:3"><p class="g4-tag">Think · Localization &amp; mapping</p><p class="g4-h">Where am I? What is around me?</p><p class="g4-p">Fuse the stream of observations into a <b>global</b> estimate of pose and world.</p></div>
+<p class="g4-arrow r" style="--i:4">→</p>
+<div class="g4-card r" style="--i:4"><p class="g4-tag">Act · Planning &amp; control</p><p class="g4-h">Nav2 drives to B</p><p class="g4-p">Every estimation error flows straight into the robot’s motion.</p></div>
+</div>
+<div class="g4-grid2">
+<p class="g4-bar r" style="--i:5"><b>Localization:</b> estimate the robot’s pose relative to a global frame or a known map.</p>
+<p class="g4-bar r" style="--i:5"><b>Mapping:</b> build a model of the environment, given (estimated) robot poses.</p>
+<p class="g4-bar r" style="--i:6"><b>SLAM:</b> do both at once, when neither the pose nor the map is known.</p>
+<p class="g4-bar am r" style="--i:6"><b>Belief:</b> a probability distribution over states, not a single guess. It also tells the planner how unsure we are.</p>
+</div>
+</div>
+<div class="foot"><p class="g4-src">Source: Principles of Robot Autonomy (Gammelli, Lorenzetti, Luo, Zardini, Pavone), Part III</p><p class="pg"></p></div>
+<aside>Go2-W, 2. Before the real robot, the theory in a few slides, following the book Principles of Robot Autonomy.
+
+A robot works in a loop: see, think, act. The LiDAR and IMU only ever say local things, like "there is a wall 1.2 metres ahead of me". Localization and mapping is the thinking step that turns that stream of local observations into a global picture: where am I, and what is around me. Then the planner, Nav2 in our case, drives to B. Any error in the middle box flows straight into the robot's motion.
+
+Four words to remember. Localization: find my pose in a known map. Mapping: build the map, given my poses. SLAM: do both at once, when neither is known. And belief: the robot never holds a single guess, it holds a probability distribution, which also tells the planner how unsure it is.</aside>
+</section>

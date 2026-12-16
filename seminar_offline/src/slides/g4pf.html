@@ -1,0 +1,17 @@
+<section id="g4pf">
+<p class="eyebrow r" style="--i:0">Go2-W · 9 · Demo · Path following</p>
+<h2 class="t r" style="--i:1">Nav2 path following on the lab map</h2>
+<div class="g4-body">
+<div class="g4-row" style="gap:28px">
+<div class="g4-vcard r" style="--i:2"><div class="g4-vwrap"><video class="clip" data-manual src="assets/media/go2w_g4pf_1.mp4" poster="assets/media/go2w_g4pf_2.jpg" muted playsinline preload="auto" aria-label="RViz screen recording: the Go2-W's estimated pose on the SLAM map of the lab, following the planned Nav2 path"></video><span class="g4-play"></span><p class="g4-dur">0:55</p></div><div class="g4-vcap"><p class="g4-tag">RViz · What the robot believes</p><p class="g4-h">Pose on the SLAM map, following the planned path</p></div></div>
+<div class="g4-vcard r" style="--i:3"><div class="g4-vwrap"><video class="clip" data-manual src="assets/media/go2w_g4pf_3.mp4" poster="assets/media/go2w_g4pf_4.jpg" muted playsinline preload="auto" aria-label="Video in the lab: the Go2-W driving the same route by itself"></video><span class="g4-play"></span><p class="g4-dur">0:56</p></div><div class="g4-vcap"><p class="g4-tag am">Lab · What really happens</p><p class="g4-h">The Go2-W driving the same route</p></div></div>
+</div>
+<div class="g4-concepts r" style="--i:4"><p class="lbl">Concepts</p><p class="g4-chip">Pose tracking</p><p class="g4-chip">Occupancy grid + costmap</p><p class="g4-chip">Belief → planner</p><p class="hint">Click a video to play it</p></div>
+</div>
+<div class="foot"><p>Part 4 · Go2-W</p><p class="pg"></p></div>
+<aside>Go2-W, 9. Demo: path following. Click a video to play it, click again to pause. Both videos are silent.
+
+Left is what the robot believes, in RViz: its estimated pose on the SLAM map we built, and the path Nav2 planned. Right is what really happens in the lab: the Go2-W driving that same route.
+
+What to point out: this is pose tracking, the easy case from earlier, because the robot starts from a known pose. The map is the occupancy grid; Nav2 adds a costmap on top to keep a safe distance from walls. And the planner trusts the belief: if the pose on the left were wrong, the robot on the right would drive somewhere wrong.</aside>
+</section>

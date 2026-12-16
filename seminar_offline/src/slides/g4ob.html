@@ -1,0 +1,17 @@
+<section id="g4ob">
+<p class="eyebrow r" style="--i:0">Go2-W · 11 · Demo · Obstacle avoidance</p>
+<h2 class="t r" style="--i:1">A box in the way: replan and pass</h2>
+<div class="g4-body">
+<div class="g4-row" style="gap:28px">
+<div class="g4-vcard r" style="--i:2"><div class="g4-vwrap"><video class="clip" data-manual src="assets/media/go2w_g4ob_1.mp4" poster="assets/media/go2w_g4ob_2.jpg" muted playsinline preload="auto" aria-label="RViz screen recording: the LiDAR marks a box on the costmap, the costmap inflates around it and Nav2 replans around it"></video><span class="g4-play"></span><p class="g4-dur">1:28</p></div><div class="g4-vcap"><p class="g4-tag">RViz · What the robot believes</p><p class="g4-h">The LiDAR marks the box; the costmap inflates around it</p></div></div>
+<div class="g4-vcard r" style="--i:3"><div class="g4-vwrap"><video class="clip" data-manual src="assets/media/go2w_g4ob_3.mp4" poster="assets/media/go2w_g4ob_4.jpg" muted playsinline preload="auto" aria-label="Video in the lab: the Go2-W steering around a box placed on its route"></video><span class="g4-play"></span><p class="g4-dur">0:33</p></div><div class="g4-vcap"><p class="g4-tag am">Lab · What really happens</p><p class="g4-h">The Go2-W steering around the box</p></div></div>
+</div>
+<div class="g4-concepts r" style="--i:4"><p class="lbl">Concepts</p><p class="g4-chip">Dynamic scenes</p><p class="g4-chip">Measurement model</p><p class="g4-chip">Collision monitor</p><p class="hint">Click a video to play it</p></div>
+</div>
+<div class="foot"><p>Part 4 · Go2-W</p><p class="pg"></p></div>
+<aside>Go2-W, 11. Demo: obstacle avoidance. We put a box on the route that is not on the map. Click a video to play it, click again to pause.
+
+Left, RViz: the LiDAR sees the box and marks it in the costmap, and the costmap inflates a safety margin around it. Nav2 replans a path around that margin. Right, the lab: the Go2-W steering around the box and carrying on.
+
+The concepts: this is a dynamic scene, something that is not in the map. The measurement model is what tells the robot the box is real and not just noise. And if the planner ever got it wrong, the collision monitor from the previous slide would stop the robot before it touched the box.</aside>
+</section>

@@ -1,0 +1,102 @@
+<section id="t3">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0"><span class="kind g">How it works</span>TurtleBot 4 · 2 of 2</p>
+<h2 class="t r" style="--i:1">New building or known building?</h2>
+<div class="col s2">
+<p class="beat sit r" style="--i:2">A warehouse robot meets two situations: a <b>new building with no map</b>, and a <b>known building</b> where it must find itself on the map every time it starts.</p>
+<p class="idea r" style="--i:3"><b>No map:</b> draw it while driving. Each stop is a pin, each laser match a rubber band; coming back to a known spot snaps the drawing straight.</p>
+<p class="idea r" style="--i:4"><b>Map known:</b> scatter hundreds of guesses on the map and keep the ones whose laser view fits, until they gather on the robot.</p>
+<p class="why r" style="--i:5">Robots map a new place once, then find themselves in it every day. Knowing where it is, the robot can plan a route with A* and drive.</p>
+<p class="term r" style="--i:6"><span>SLAM</span><span>Loop closure</span><span>AMCL (particle filter)</span><span>Nav2</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+(()=>{
+/* Pins and rubber bands: how graph SLAM (SLAM Toolbox) draws a map, step by step, then AMCL uses it next day. 100 px = 1 m. */
+const WALLS=[[60,100,870,100],[870,100,870,460],[870,460,60,460],[60,460,60,100],[270,215,660,215],[660,215,660,345],[660,345,270,345],[270,345,270,215]];
+const LOOP=[[160,410],[160,150],[770,150],[770,410],[160,410]];
+const NP=10;
+function along(d){let segs=[];for(let i=0;i<4;i++){const a=LOOP[i],b=LOOP[i+1];segs.push([a,b,Math.hypot(b[0]-a[0],b[1]-a[1])])}const P=segs.reduce((s,x)=>s+x[2],0);d=((d%P)+P)%P;for(const [a,b,l] of segs){if(d<=l){const f=d/l;return [a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}d-=l}return LOOP[0]}
+const PER=2*(610+260);
+const TRUE=[];for(let k=0;k<=NP;k++)TRUE.push(along(PER*k/NP));
+const DL=0.028;const EST=[TRUE[0].slice()],ERR=[0];
+for(let k=1;k<=NP;k++){const th=DL*k,sx=(TRUE[k][0]-TRUE[k-1][0])*1.025,sy=(TRUE[k][1]-TRUE[k-1][1])*1.025;const p=EST[k-1];EST.push([p[0]+Math.cos(th)*sx-Math.sin(th)*sy,p[1]+Math.sin(th)*sx+Math.cos(th)*sy]);ERR.push(th)}
+function hit(ox,oy,dx,dy){let best=1e9;for(const w of WALLS){const ex=w[2]-w[0],ey=w[3]-w[1],den=dx*ey-dy*ex;if(Math.abs(den)<1e-9)continue;const t=((w[0]-ox)*ey-(w[1]-oy)*ex)/den,u=((w[0]-ox)*dy-(w[1]-oy)*dx)/den;if(t>0&&u>=0&&u<=1&&t<best)best=t}return best}
+const SCAN=TRUE.map(p=>{const pts=[];for(let a=0;a<360;a+=5){const r=a*Math.PI/180,dx=Math.cos(r),dy=Math.sin(r),t=hit(p[0],p[1],dx,dy);if(t<300)pts.push([p[0]+dx*t,p[1]+dy*t])}return pts});
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+function pose(k,s){const e=EST[k],t=TRUE[k];return [e[0]+(t[0]-e[0])*s,e[1]+(t[1]-e[1])*s,ERR[k]*(1-s)]}
+function tf(P,k,pt){const t=TRUE[k],dx=pt[0]-t[0],dy=pt[1]-t[1],c=Math.cos(P[2]),s=Math.sin(P[2]);return [P[0]+c*dx-s*dy,P[1]+s*dx+c*dy]}
+/* occupancy grid from the corrected scans */
+const CS=15,GX0=60,GY0=100,GNX=54,GNY=24,OCC=new Int8Array(GNX*GNY).fill(-1);
+function mark(x,y,v){const i=Math.floor((x-GX0)/CS),j=Math.floor((y-GY0)/CS);if(i<0||j<0||i>=GNX||j>=GNY)return;const q=j*GNX+i;if(v===1||OCC[q]!==1)OCC[q]=v}
+TRUE.forEach((p,k)=>{for(const q of SCAN[k]){const L=Math.hypot(q[0]-p[0],q[1]-p[1]);for(let d=0;d<L-CS*0.7;d+=6)mark(p[0]+(q[0]-p[0])*d/L,p[1]+(q[1]-p[1])*d/L,0)}});
+TRUE.forEach((p,k)=>{for(const q of SCAN[k])mark(q[0]-(q[0]-p[0])*0.02,q[1]-(q[1]-p[1])*0.02,1)});
+const FREE=[];for(let q=0;q<OCC.length;q++)if(OCC[q]===0)FREE.push(q);
+const TGT=[465,410];SEED=5;const PART=[];for(let i=0;i<160;i++){const q=FREE[Math.floor(rnd()*FREE.length)];PART.push([GX0+(q%GNX+rnd())*CS,GY0+(Math.floor(q/GNX)+rnd())*CS,gauss()*9,gauss()*7])}
+const STEPS=[
+ ['1 · Pins',10,'Drop pins. Every metre or so the robot stops, drops a pin where it thinks it is, and keeps the laser dots it sees from there. The pins are the skeleton of the map.'],
+ ['2 · Bands',5.5,'Add rubber bands. Each band is a measured distance between two neighbouring pins (e.g. 1.7 m), from the wheels and the scans. The map must agree with every band.'],
+ ['3 · Drift',5,'Drift. Every band is a little wrong, and the errors add up. Back at the start, the last pin lands far from the first one, and the walls are drawn twice. Faint lines: the real walls.'],
+ ['4 · Been here!',5,'Been here! The new scan matches the scan at the first pin, so the robot adds one more band: “these two pins are the same place”. That is a loop closure: it measures the total drift.'],
+ ['5 · Pull tight',5,'Pull tight. All bands pull at once and every pin moves a little until no band is stretched. The drift is spread over the whole trip, and the walls snap sharp.'],
+ ['6 · The map',4.5,'The map. The laser dots, now in the right places, are painted into a grid: white = wall, blue = free floor, dark = never seen. It is saved for every later day.'],
+ ['7 · Next day',7,'Next day: find yourself. The map is known, so AMCL scatters guesses on it and keeps the ones whose laser view fits, until they gather on the robot.']];
+let st=window.__ST||0,lt=window.__LT||0;
+function caption(n,text){g.fillStyle='#15203A';rr(14,6,900,66,12);g.fillStyle='#F2A93B';g.beginPath();g.arc(48,39,20,0,6.283);g.fill();g.fillStyle='#10192B';g.font='700 21px system-ui, sans-serif';g.textAlign='center';g.fillText(n,48,47);g.fillStyle='#EEF1F5';g.font='600 18px system-ui, sans-serif';g.textAlign='left';wrap(text,80,33,824,23)}
+function chips(){STEPS.forEach((s,i)=>{const on=i===st,x=14+i*114;g.fillStyle=on?'#F2A93B':(i<st?'#1E2C4A':'#15203A');rr(x,484,108,30,15);g.fillStyle=on?'#10192B':(i<st?'#C3CDDC':'#8D9BB3');g.font='600 14px system-ui, sans-serif';g.textAlign='center';g.fillText(s[0],x+54,504)})}
+c.addEventListener('pointerdown',e=>{const p=ptr(e);if(p[1]>480&&p[1]<518){const i=Math.floor((p[0]-14)/114);if(i>=0&&i<STEPS.length){st=i;lt=0}}});
+btn('↺ Replay','right:14px;bottom:10px',()=>{st=0;lt=0});
+function dot(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,6.283);g.fill()}
+function robot(x,y,a){g.fillStyle='#F2A93B';g.beginPath();g.arc(x,y,13,0,6.283);g.fill();g.strokeStyle='#10192B';g.lineWidth=3;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(a)*12,y+Math.sin(a)*12);g.stroke()}
+function pin(x,y,n,col){g.fillStyle=col;g.beginPath();g.arc(x,y,8,0,6.283);g.fill();g.strokeStyle='#0A1120';g.lineWidth=2;g.stroke();if(n!==null){g.fillStyle='#EEF1F5';g.font='700 13px system-ui, sans-serif';g.textAlign='center';g.fillText(n,x,y-13)}}
+function band(a,b,col,w,dash){g.strokeStyle=col;g.lineWidth=w;g.setLineDash(dash||[]);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([])}
+function rel(ax,ay,a,bx,by){const c=Math.cos(-a),s=Math.sin(-a),dx=bx-ax,dy=by-ay;return [c*dx-s*dy,s*dx+c*dy]}
+function stretch(P,k){const m=rel(EST[k][0],EST[k][1],ERR[k],EST[k+1][0],EST[k+1][1]),q=rel(P[k][0],P[k][1],P[k][2],P[k+1][0],P[k+1][1]);return Math.hypot(q[0]-m[0],q[1]-m[1])}
+function mix(t){t=Math.max(0,Math.min(1,t));const a=[242,169,59],b=[238,90,70];return 'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')+')'}
+run((t,dt)=>{lt+=dt;if(lt>STEPS[st][1]&&st<STEPS.length-1){st++;lt=0}
+ const s=st<4?0:st===4?ease((lt-0.4)/2.6):1;
+ const P=[];for(let k=0;k<=NP;k++)P.push(pose(k,s));
+ let npins=NP+1,rx=P[NP][0],ry=P[NP][1],ra=0;
+ if(st===0){const per=STEPS[0][1]/(NP+0.6),kf=lt/per,k=Math.min(NP,Math.floor(kf)),f=kf-k;npins=Math.min(NP+1,k+1);
+  if(k<NP&&f>0.45){const q=ease((f-0.45)/0.55);rx=P[k][0]+(P[k+1][0]-P[k][0])*q;ry=P[k][1]+(P[k+1][1]-P[k][1])*q;ra=Math.atan2(P[k+1][1]-P[k][1],P[k+1][0]-P[k][0])}else{rx=P[k][0];ry=P[k][1];ra=k<NP?Math.atan2(P[k+1][1]-P[k][1],P[k+1][0]-P[k][0]):0}
+  if(f<0.45){const pk=P[k];g.strokeStyle='rgba(242,169,59,.18)';g.lineWidth=1;for(const q of SCAN[k]){const w=tf(pk,k,q);g.beginPath();g.moveTo(pk[0],pk[1]);g.lineTo(w[0],w[1]);g.stroke()}}}
+ const mapA=st===5?ease(lt/1.5):st>5?1:0;
+ if(st>=5){for(let q=0;q<OCC.length;q++){const v=OCC[q];g.fillStyle=v===1?'rgba(238,241,245,'+(0.9*mapA)+')':v===0?'rgba(40,70,120,'+(0.55*mapA)+')':'rgba(0,0,0,0)';g.fillRect(GX0+(q%GNX)*CS,GY0+Math.floor(q/GNX)*CS,CS-1,CS-1)}}
+ if(st===2||st===3){g.strokeStyle='rgba(238,241,245,.22)';g.lineWidth=2;for(const w of WALLS){g.beginPath();g.moveTo(w[0],w[1]);g.lineTo(w[2],w[3]);g.stroke()}}
+ const dotA=st<5?1:st===5?1-mapA:0;
+ if(dotA>0)for(let k=0;k<npins;k++){const hl=st===3&&(k===0||k===NP)&&lt>0.8;for(const q of SCAN[k]){const w=tf(P[k],k,q);dot(w[0],w[1],hl?2.6:2,hl?'rgba(238,241,245,'+dotA+')':'rgba(92,200,245,'+(0.75*dotA)+')')}}
+ if(st<6){const nb=st===0?0:st===1?Math.min(NP,Math.floor(lt/(STEPS[1][1]-1)*NP)+1):NP;
+  for(let k=0;k<nb;k++){let col='#F2A93B',w=3;if(st>=3){const d=stretch(P,k);col=mix(d/30);w=3+Math.min(3,d/10)}band(P[k],P[k+1],col,w)}
+  if(st===1&&nb>0){const m=[(P[0][0]+P[1][0])/2,(P[0][1]+P[1][1])/2];g.fillStyle='#F2A93B';g.font='700 16px system-ui, sans-serif';g.textAlign='left';g.fillText((Math.hypot(TRUE[1][0]-TRUE[0][0],TRUE[1][1]-TRUE[0][1])/100).toFixed(1)+' m',m[0]+12,m[1])}
+  const showLoop=st===3?lt>1.2:st>3;
+  if(showLoop){const L=Math.hypot(P[NP][0]-P[0][0],P[NP][1]-P[0][1]);band(P[0],P[NP],st>=4?mix(L/30):'#EE785A',3+Math.min(4,L/12),[7,6])}
+  for(let k=0;k<npins;k++)pin(P[k][0],P[k][1],k===0?'start':null,k===0?'#EEF1F5':'#F2A93B');
+  if(st===2){const gap=Math.hypot(P[NP][0]-P[0][0],P[NP][1]-P[0][1]);const r=22+4*Math.sin(t*5);g.strokeStyle='#EE785A';g.lineWidth=3;g.beginPath();g.arc((P[0][0]+P[NP][0])/2,(P[0][1]+P[NP][1])/2,gap/2+r,0,6.283);g.stroke();g.fillStyle='#EE785A';g.font='700 17px system-ui, sans-serif';g.textAlign='left';g.fillText('same place, but '+(gap/100).toFixed(1)+' m apart!',Math.max(P[0][0],P[NP][0])+gap/2+30,Math.min(P[0][1],P[NP][1])-8)}
+  if(st===3&&lt>1.2){g.fillStyle='#EEF1F5';g.font='700 17px system-ui, sans-serif';g.textAlign='left';g.fillText('“been here!” loop closure',Math.max(P[0][0],P[NP][0])+24,Math.max(P[0][1],P[NP][1])+28)}
+  if(st===4&&lt>3){g.fillStyle='#8EE07A';g.font='700 17px system-ui, sans-serif';g.textAlign='left';g.fillText('no band stretched: map straight',190,440)}
+  robot(rx,ry,ra)}
+ if(st===6){const f=ease((lt-0.8)/4);for(const p of PART){const x=p[0]+(TGT[0]+p[2]-p[0])*f,y=p[1]+(TGT[1]+p[3]-p[1])*f;dot(x,y,3,'#5CC8F5')}if(lt>4.6){robot(TGT[0],TGT[1],Math.PI);g.fillStyle='#F2A93B';g.font='700 17px system-ui, sans-serif';g.textAlign='center';g.fillText('found!',TGT[0],TGT[1]-22)}}
+ caption(st+1,STEPS[st][2]);chips()});
+})();
+</script></template></div>
+<p class="under">Plays by itself in 7 steps: <b>pins</b> → <b>bands</b> → <b>drift</b> → <b>loop closure</b> → <b>pull tight</b> → <b>the map</b> → <i>AMCL next day</i>. Click a step to jump there; <b>Replay</b> starts again.</p>
+<div class="foot"><p>Part 3 · TurtleBot 4</p><p class="pg"></p></div>
+<aside>How it works, 2 of 2. A warehouse robot meets two situations: a new building with no map, and a known building where it must find itself every time it starts. The animation walks through both in seven steps; it plays by itself, so narrate along with the caption.
+
+Step 1, pins. The robot drives through the new building. Every metre or so it stops, drops a pin where it thinks it is, and keeps the laser dots it sees from there. The pins are the skeleton of the map; each pin carries its own little picture of the walls.
+
+Step 2, rubber bands. Between neighbouring pins goes a rubber band that says how far apart they should be, for example 1.7 metres. That number comes from counting the wheels and from matching the two laser pictures against each other. The bands are the facts the map has to agree with.
+
+Step 3, drift. Every band is a little bit wrong, and the errors add up, exactly like counting steps in the dark. Back at the start, the last pin lands well away from the first one, and the walls get drawn twice. The faint lines are the real walls.
+
+Step 4, been here. The robot's new laser picture matches the picture it took at the very first pin. So it adds one more band: these two pins are the same place. That is a loop closure, and it is the one fact that reveals how much drift piled up on the whole trip. Notice it is stretched and red.
+
+Step 5, pull tight. Now all bands pull at once, and every pin moves a little until no band is stretched. The drift is spread over the whole trip instead of being dumped at the end, and the walls snap sharp. This is why the robot keeps all the pins instead of only the latest position: it can still fix the past.
+
+Step 6, the map. The laser dots, now in the right places, are painted into a grid: white squares are walls, blue squares are free floor, dark squares were never seen. That grid is saved.
+
+Step 7, next day. The map is known, so the robot only has to find itself on it. AMCL scatters guesses over the free floor and keeps the ones whose expected laser view fits the real one, until they gather on the robot.
+
+For engineers: this is graph-based SLAM as in SLAM Toolbox. Nodes are poses, edges are odometry and scan-match constraints with information matrices, a loop closure adds an edge, and sparse nonlinear least squares (Gauss-Newton or Levenberg-Marquardt) re-optimises every pose. The output is an occupancy grid. AMCL is Monte Carlo localization with KLD-adaptive particle counts and a likelihood-field laser model. Once it knows where it is, Nav2 plans the route with A star on that grid and drives.</aside>
+</section>

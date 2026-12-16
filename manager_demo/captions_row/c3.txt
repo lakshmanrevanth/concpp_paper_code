@@ -1,0 +1,1 @@
+Robots that reach their goal get a new plan while the planner keeps the others moving.

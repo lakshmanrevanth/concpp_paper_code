@@ -1,0 +1,26 @@
+<section id="g4est">
+<p class="eyebrow r" style="--i:0">Go2-W · 3 · The estimation problem</p>
+<h2 class="t r" style="--i:1">What we estimate, and from what</h2>
+<div class="g4-body" style="display:grid; grid-template-columns:1fr 500px; gap:32px; align-items:start">
+<table class="g4-tbl r" style="--i:2">
+<tr><th style="width:210px">Item</th><th>What it means on the Go2-W</th></tr>
+<tr><td>State x<sub>t</sub></td><td>Flat indoor driving: planar pose (x, y, θ) ∈ SE(2). Stairs, ramps, rough terrain: full 3-D pose ∈ SE(3), often plus velocities and IMU biases.</td></tr>
+<tr><td>Controls u<sub>t</sub></td><td>Commanded body velocity (v, ω), or measured wheel speeds / joint motion.</td></tr>
+<tr><td>Proprioceptive</td><td>IMU, 12 leg-joint encoders, 4 wheel encoders → <b>odometry</b> (wheel odometry when rolling, leg kinematics when walking).</td></tr>
+<tr><td>Exteroceptive</td><td>Head-mounted 4-D hemispherical LiDAR (L1 on our unit), front wide-angle camera; higher trims add a 3-D LiDAR and Jetson Orin dock.</td></tr>
+<tr><td>Map m</td><td>2-D occupancy grid for navigation, 3-D point-cloud / voxel map for terrain, or a pose graph of LiDAR keyframes.</td></tr>
+</table>
+<div style="display:flex; flex-direction:column; gap:22px">
+<div class="g4-card hi r" style="--i:3"><p class="g4-tag">Two motion modes, two noise profiles</p><p class="g4-p"><b>Rolling:</b> fast and smooth, but wheels slip on dust, tiles and slopes.</p><p class="g4-p"><b>Walking:</b> the body pitches and bounces, shaking the LiDAR; a sliding foot corrupts leg odometry.</p></div>
+<div class="g4-card r" style="--i:4"><p class="g4-tag">In this project</p><p class="g4-p">Rolling mode on a flat lab floor, so the state is the planar pose <b>(x, y, θ)</b>, and the map is a <b>2-D occupancy grid</b> built with SLAM Toolbox.</p></div>
+</div>
+</div>
+<div class="foot"><p class="g4-src">Source: Go2-W Localization &amp; Mapping notes, §1</p><p class="pg"></p></div>
+<aside>Go2-W, 3. What exactly are we estimating, and from which measurements?
+
+The state: on a flat floor, just the planar pose, x, y and heading. On stairs or rough ground you would need the full 3-D pose, often with velocities and IMU biases too. The controls: the velocity we command, or the wheel and joint motion we measure. Proprioceptive sensors look inward: the IMU, 12 leg-joint encoders and 4 wheel encoders, which together give odometry. Exteroceptive sensors look outward: the LiDAR in the head and the front camera. And the map can be a 2-D occupancy grid, a 3-D point cloud, or a graph of LiDAR keyframes.
+
+The Go2-W has two motion modes with two noise profiles. Rolling is fast and smooth, but wheels slip. Walking makes the body pitch and bounce, which shakes the LiDAR, and a sliding foot spoils leg odometry.
+
+In our project: rolling on a flat lab floor, so the state is x, y, heading, and the map is a 2-D occupancy grid from SLAM Toolbox.</aside>
+</section>

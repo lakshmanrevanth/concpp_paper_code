@@ -1,0 +1,1 @@
+Gazebo Harmonic simulation  |  ROS 2 Jazzy  |  SLAM + Nav2 on every robot

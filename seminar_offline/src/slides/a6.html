@@ -1,0 +1,122 @@
+<section id="a6">
+<div class="stage"></div>
+<p class="eyebrow r" style="--i:0">Chapter 7 · Plan, then drive</p>
+<div class="track r" style="--i:0"><p class="done">1 · The job</p><p class="done">2 · In the dark</p><p class="done">3 · Eyes open</p><p class="done">4 · Whom to trust?</p><p class="done">5 · Lost!</p><p class="done">6 · The map</p><p class="on">7 · The way</p><p class="">8 · Tea!</p></div>
+<h2 class="t r" style="--i:1">Finding the way: how A* finds Grandma</h2>
+<div class="col s2">
+<p class="beat r" style="--i:2">Robi knows where it is and has its map. Grandma is waiting. <b>Which way?</b></p>
+<p class="idea r" style="--i:3">A* scores every floor tile: <b>steps walked + steps still to go</b>. It always checks the lowest score first, so it heads straight for Grandma.</p>
+<p class="idea r" style="--i:4">At Grandma, follow the arrows back to Robi: the <b>shortest path</b>. A box in the way? Run A* again.</p>
+<p class="why r" style="--i:5">It finds the shortest safe route fast, even on real maps with millions of tiles.</p>
+<p class="term r" style="--i:6"><span>Path planning</span><span>A*</span><span>Replanning</span></p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:928px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden;cursor:crosshair}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const W=928,H=524;
+/*@house*/
+const MAP=["......#....#....","...........#....","......#....#....","##.####....#....","......#....#....","......#.........","...TT......#....","......#....#.BB.","......#....#.BB."];
+const NX=16,NY=9,CS=Math.min(900/NX,388/NY),OX=14+(900-NX*CS)/2,OY=80+(388-NY*CS)/2;
+const V={M:CS,X:m=>OX+m*CS,Y:m=>OY+m*CS};
+const DIRS=[[1,0],[0,-1],[-1,0],[0,1]];
+let BLK,FREE,box=[],mode,ph,u,R,T,A,K,acc,Gs,Ps,CL,OP,cur,way,steps,pts,ps,boxDone,boxMsg,msg;
+function build(){BLK=new Uint8Array(NX*NY);for(let y=0;y<NY;y++)for(let x=0;x<NX;x++)BLK[y*NX+x]=MAP[y][x]!=='.'?1:0;for(const b of box)BLK[b]=1;FREE=0;for(let i=0;i<NX*NY;i++)if(!BLK[i])FREE++}
+const cellXY=i=>[i%NX+.5,((i/NX)|0)+.5],cellAt=(x,y)=>Math.max(0,Math.min(NY-1,Math.floor(y)))*NX+Math.max(0,Math.min(NX-1,Math.floor(x)));
+const togo=(i,t)=>Math.abs(i%NX-t%NX)+Math.abs(((i/NX)|0)-((t/NX)|0));
+/* A*: score = steps walked from Robi (g) + steps still to go if there were no walls (h); always check the lowest score next */
+function searchA(s,t){const g=new Int16Array(NX*NY).fill(-1),par=new Int16Array(NX*NY).fill(-1),closed=new Uint8Array(NX*NY);g[s]=0;const open=[s],ev=[];let found=false;
+ while(open.length){let bi=0;for(let q=1;q<open.length;q++){const a=open[q],b=open[bi],fa=g[a]+togo(a,t),fb=g[b]+togo(b,t);if(fa<fb||(fa===fb&&togo(a,t)<togo(b,t)))bi=q}
+  const i=open.splice(bi,1)[0];closed[i]=1;const e={cur:i,upd:[]};ev.push(e);if(i===t){found=true;break}
+  const x=i%NX,y=(i/NX)|0;for(const[dx,dy]of DIRS){const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=NX||ny>=NY)continue;const j=ny*NX+nx;if(BLK[j]||closed[j])continue;const ng=g[i]+1;if(g[j]<0||ng<g[j]){if(g[j]<0)open.push(j);g[j]=ng;par[j]=i;e.upd.push([j,ng,i])}}}
+ let path=null;if(found){path=[t];let i=t;while(i!==s){i=par[i];path.push(i)}}
+ let dj=0;if(found){const D=new Int16Array(NX*NY).fill(-1);D[s]=0;let q=[s];while(q.length){const nq=[];for(const i of q){const x=i%NX,y=(i/NX)|0;for(const[dx,dy]of DIRS){const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=NX||ny>=NY)continue;const j=ny*NX+nx;if(BLK[j]||D[j]>=0)continue;D[j]=D[i]+1;nq.push(j)}}q=nq}for(let i=0;i<NX*NY;i++)if(D[i]>=0&&D[i]<=g[t])dj++}
+ return{s,t,ev,found,path,len:found?g[t]:-1,dj}}
+function apply(e){CL[e.cur]=1;OP[e.cur]=0;cur=e.cur;for(const[j,gg,p]of e.upd){Gs[j]=gg;Ps[j]=p;OP[j]=1}}
+function chaikin(p){for(let it=0;it<2;it++){const o=[p[0]];for(let i=0;i<p.length-1;i++){const a=p[i],b=p[i+1];o.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75])}o.push(p[p.length-1]);p=o}return p}
+function go(p){ph=p;u=0}
+function startSearch(f){const s=cellAt(R[0],R[1]);A=searchA(s,T);A.fast=f;Gs=new Int16Array(NX*NY).fill(-1);Ps=new Int16Array(NX*NY).fill(-1);CL=new Uint8Array(NX*NY);OP=new Uint8Array(NX*NY);Gs[s]=0;OP[s]=1;cur=-1;K=0;acc=0;way=null;steps=0;pts=null;go('search')}
+function reset(){box=[];build();mode='auto';R=[1.5,6.5,0];T=1*NX+14;boxDone=false;boxMsg=false;msg='';A=null;way=null;pts=null;go('goal')}
+reset();
+c.addEventListener('contextmenu',e=>e.preventDefault());
+c.addEventListener('pointerdown',e=>{const[px,py]=ptr(e),x=Math.floor((px-OX)/CS),y=Math.floor((py-OY)/CS);if(x<0||y<0||x>=NX||y>=NY)return;const i=y*NX+x;mode='user';boxMsg=false;
+ if(e.button===2||e.shiftKey){if(MAP[y][x]!=='.'||i===cellAt(R[0],R[1])||i===T)return;const k2=box.indexOf(i);if(k2>=0)box.splice(k2,1);else box.push(i);build();msg=k2>=0?'Box removed: run A* again!':'New box: those tiles are blocked. Run A* again!'}
+ else{if(BLK[i])return;T=i;msg='New target! A* scores the tiles again: walked + still to go…'}startSearch(true)});
+btn('↺ Replay','right:150px;bottom:10px',()=>reset());
+btn('✋ Your turn','right:14px;bottom:10px;background:#F2A93B;color:#10192B;border:0',()=>{mode='user';msg='Your turn: click any free tile to make it the target. Right-click drops or removes a box.';if(ph==='goal'||ph==='grid')startSearch(true)});
+function caption(n,text){g.fillStyle='#15203A';rr(14,6,900,66,12);g.fillStyle='#F2A93B';g.beginPath();g.arc(48,39,20,0,6.283);g.fill();g.fillStyle='#10192B';g.font='700 21px system-ui, sans-serif';g.textAlign='center';g.fillText(n,48,47);g.fillStyle='#EEF1F5';g.font='600 19px system-ui, sans-serif';g.textAlign='left';wrap(text,80,32,824,24)}
+function chips(ci){['1 · Which way?','2 · Floor tiles','3 · A* search','4 · Path back','5 · Drive'].forEach((s,i)=>{const on=i===ci,x=14+i*122;g.fillStyle=on?'#F2A93B':'#15203A';rr(x,482,114,30,15);g.fillStyle=on?'#10192B':'#8D9BB3';g.font='600 14px system-ui, sans-serif';g.textAlign='center';g.fillText(s,x+57,502)})}
+function sq(i,col){const x=i%NX,y=(i/NX)|0;g.fillStyle=col;g.fillRect(OX+x*CS+1,OY+y*CS+1,CS-2,CS-2)}
+function num(i,txt,col,size){const p=cellXY(i);g.fillStyle=col;g.font='700 '+(size||15)+'px system-ui, sans-serif';g.textAlign='center';g.fillText(txt,V.X(p[0]),V.Y(p[1])+5)}
+function arrow(i,j,col,len){const a=cellXY(i),b=cellXY(j),an=Math.atan2(b[1]-a[1],b[0]-a[0]),cx=V.X(a[0])+Math.cos(an)*CS*0.36,cy=V.Y(a[1])+Math.sin(an)*CS*0.36,L=len||6;g.fillStyle=col;g.beginPath();g.moveTo(cx+Math.cos(an)*L,cy+Math.sin(an)*L);g.lineTo(cx+Math.cos(an+2.4)*L,cy+Math.sin(an+2.4)*L);g.lineTo(cx+Math.cos(an-2.4)*L,cy+Math.sin(an-2.4)*L);g.fill()}
+run((t,dt)=>{u+=dt;
+ /* ---- logic ---- */
+ if(ph==='goal'&&u>4)go('grid');
+ if(ph==='grid'&&u>4)startSearch(false);
+ if(ph==='search'){acc+=dt;for(;;){const per=A.fast?0.03:(K<6?0.95:0.17);if(K>=A.ev.length||acc<per)break;acc-=per;apply(A.ev[K]);K++}
+  if(K>=A.ev.length){if(A.found)go('reach');else msg='No way through! Right-click a box to remove it.'}}
+ if(ph==='reach'&&u>(A.fast?0.6:3.6))go('trace');
+ if(ph==='trace'){const per=A.fast?0.05:0.3;steps=Math.min(A.path.length,Math.floor(u/per)+1);if(u>A.path.length*per+(A.fast?0.3:1.8)){way=A.path.slice().reverse();pts=chaikin(way.map(cellXY));pts[0]=[R[0],R[1]];ps={i:0};boxMsg=false;if(mode==='auto')msg='';go('drive')}}
+ if(ph==='drive'){while(ps.i<pts.length-1&&Math.hypot(pts[ps.i][0]-R[0],pts[ps.i][1]-R[1])<0.55)ps.i++;const tg=pts[ps.i],dx=tg[0]-R[0],dy=tg[1]-R[1],dist=Math.hypot(dx,dy);
+  if(ps.i===pts.length-1&&dist<0.06)go('arrive');else{const e=ang(Math.atan2(dy,dx)-R[2]);R[2]+=Math.max(-5,Math.min(5,6*e))*dt;let v=2.0*Math.max(0,Math.cos(e));if(ps.i===pts.length-1)v=Math.min(v,dist*2+0.1);R[0]+=Math.cos(R[2])*v*dt;R[1]+=Math.sin(R[2])*v*dt}
+  if(mode==='auto'&&!boxDone){const ci=way.indexOf(cellAt(R[0],R[1]));for(let j=Math.max(0,ci)+2;j<way.length-1;j++){const x=way[j]%NX,y=(way[j]/NX)|0;if(x>=8&&x<=9){const prev=way[j-1],hor=Math.abs((prev%NX)-x)>0;const other=hor?(y>0?way[j]-NX:way[j]+NX):way[j]+1;box=[way[j]];if(!BLK[other]&&other!==T)box.push(other);build();boxDone=true;boxMsg=true;startSearch(true);break}}}}
+ if(ph==='arrive'&&mode==='auto'&&u>4.5)reset();
+ /* ---- draw: floor tiles ---- */
+ for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){const i=y*NX+x,ch=MAP[y][x];sq(i,box.includes(i)?'#9A6B32':ch==='#'?'#DCE3EE':ch==='.'?'#16223D':'#33456B');
+  if(box.includes(i)){const X0=OX+x*CS,Y0=OY+y*CS;g.strokeStyle='#5A3A14';g.lineWidth=2;g.beginPath();g.moveTo(X0+7,Y0+7);g.lineTo(X0+CS-7,Y0+CS-7);g.moveTo(X0+CS-7,Y0+7);g.lineTo(X0+7,Y0+CS-7);g.stroke()}}
+ if(ph==='goal'||ph==='grid'){g.globalAlpha=ph==='goal'?0.9:Math.max(0,1-u/1.5);for(const[t2,x,y]of[['LIVING ROOM',3,1.6],['KITCHEN',3,5.2],['HALLWAY',8.9,3.6],['GRANDMA’S ROOM',13.9,4.0]])label(t2,V.X(x),V.Y(y),13,'#8D9BB3','center');g.globalAlpha=1}
+ if(ph!=='goal'){const a=ph==='grid'?Math.min(1,u/1.2):0.55;g.fillStyle='rgba(242,169,59,'+(0.75*a)+')';for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){if(BLK[y*NX+x])continue;for(const[dx,dy]of DIRS){const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=NX||ny>=NY||!BLK[ny*NX+nx])continue;const X0=OX+x*CS,Y0=OY+y*CS,b=4;if(dx===1)g.fillRect(X0+CS-1-b,Y0+1,b,CS-2);if(dx===-1)g.fillRect(X0+1,Y0+1,b,CS-2);if(dy===1)g.fillRect(X0+1,Y0+CS-1-b,CS-2,b);if(dy===-1)g.fillRect(X0+1,Y0+1,CS-2,b)}}}
+ if(ph==='grid'){g.strokeStyle='rgba(238,241,245,'+Math.min(0.5,u/2)+')';g.lineWidth=1;g.beginPath();for(let x=0;x<=NX;x++){g.moveTo(OX+x*CS,OY);g.lineTo(OX+x*CS,OY+NY*CS)}for(let y=0;y<=NY;y++){g.moveTo(OX,OY+y*CS);g.lineTo(OX+NX*CS,OY+y*CS)}g.stroke();if(u>1.5){label('free',V.X(8.5),V.Y(7.6),15,'#EEF1F5','center');label('blocked',V.X(6.5),V.Y(-0.25),15,'#EEF1F5','center')}}
+ /* ---- draw: the A* search ---- */
+ if(A&&ph!=='goal'&&ph!=='grid'){g.globalAlpha=ph==='drive'||ph==='arrive'?0.3:1;
+  for(let i=0;i<NX*NY;i++){if(Gs[i]<0)continue;const f=Gs[i]+togo(i,A.t);
+   if(ph==='search'&&i===cur){sq(i,'#5CC8F5');num(i,String(f),'#0A1120',16)}
+   else if(CL[i]){sq(i,'rgba(92,200,245,.30)');num(i,String(f),'#CDEBF8')}
+   else if(OP[i]){const x=i%NX,y=(i/NX)|0;g.strokeStyle='rgba(92,200,245,.8)';g.lineWidth=2;g.strokeRect(OX+x*CS+3,OY+y*CS+3,CS-6,CS-6);num(i,String(f),'#5CC8F5')}}
+  if(ph==='reach'||ph==='trace'){for(let i=0;i<NX*NY;i++)if(CL[i]&&Ps[i]>=0)arrow(i,Ps[i],'rgba(238,241,245,.6)',5)}
+  g.globalAlpha=1}
+ if(ph==='search'&&cur>=0){const p=cellXY(cur),q=cellXY(A.t);g.strokeStyle='rgba(238,241,245,.75)';g.lineWidth=2;g.setLineDash([5,5]);g.beginPath();g.moveTo(V.X(p[0]),V.Y(p[1]));g.lineTo(V.X(q[0]),V.Y(p[1]));g.lineTo(V.X(q[0]),V.Y(q[1]));g.stroke();g.setLineDash([]);
+  const gg=Gs[cur],hh=togo(cur,A.t);bubble(V.X(p[0]),V.Y(p[1])+(p[1]<1.6?CS*1.05:-CS*0.45),gg+' walked + '+hh+' to go = '+(gg+hh),14,1)}
+ if(ph==='trace'){const sh=A.path.slice(0,steps);for(const i of sh){sq(i,'rgba(242,169,59,.92)');num(i,String(Gs[i]),'#10192B',16)}for(let k2=0;k2<sh.length;k2++){const i=sh[k2];if(Ps[i]>=0&&i!==A.s)arrow(i,Ps[i],'#10192B',7)}
+  if(steps<A.path.length){const h=sh[sh.length-1],p=cellXY(h);bubble(V.X(p[0]),V.Y(p[1])+(p[1]<1.6?CS*1.05:-CS*0.45),'step '+Gs[h]+': came from…',13,1)}}
+ if(pts&&(ph==='drive'||ph==='arrive')){g.strokeStyle='#F2A93B';g.lineWidth=5;g.lineCap='round';g.beginPath();const s0=ph==='drive'?ps.i:pts.length-1;g.moveTo(V.X(R[0]),V.Y(R[1]));for(let i=s0;i<pts.length;i++)g.lineTo(V.X(pts[i][0]),V.Y(pts[i][1]));g.stroke();g.lineCap='butt';
+  if(ph==='drive'){const tg=pts[ps.i];g.strokeStyle='#EEF1F5';g.lineWidth=2;g.setLineDash([4,4]);g.beginPath();g.moveTo(V.X(R[0]),V.Y(R[1]));g.lineTo(V.X(tg[0]),V.Y(tg[1]));g.stroke();g.setLineDash([]);g.fillStyle='#EEF1F5';g.beginPath();g.arc(V.X(tg[0]),V.Y(tg[1]),6,0,6.283);g.fill()}}
+ const tp=cellXY(T);drawGoal(V,tp[0],tp[1],t,(ph!=='goal'&&ph!=='grid')?'':(mode==='auto'?'Grandma':'target'));
+ drawRobi(V,R[0],R[1],R[2],{r:0.36,tea:ph!=='arrive',t:t});
+ if(ph==='arrive'){drawCup(V.X(tp[0])+18,V.Y(tp[1])-16,20,t)}
+ if(ph==='reach'){bubble(V.X(tp[0]),V.Y(tp[1])-CS*0.5,'Found Grandma: '+A.len+' steps',14,1)}
+ if(ph==='goal'&&u>0.8){bubble(V.X(1.5),V.Y(6.5)-CS*0.5,'I’m here. Which way?',13,1)}
+ /* ---- caption ---- */
+ const N=A&&A.found?A.len:'?';let n='1',txt='Grandma is waiting for her tea. Robi knows its own tile and Grandma’s tile. To find the way it uses A* (say “A-star”).',ci=0;
+ if(ph==='grid'){n='2';ci=1;txt='Robi’s map is made of floor tiles: free (dark) or blocked (white walls, table, bed). Walls get a padded edge (amber), so Robi never scrapes them.'}
+ if(ph==='search'){n='3';ci=2;txt=K<=6?'A* gives each tile it reaches a score: steps walked from Robi + steps still to go if there were no walls (dashed line).':'Lowest score first: A* always checks the most promising tile next (bright), so it heads for Grandma and only spreads out where walls block the way.'}
+ if(ph==='reach'){n='3';ci=2;txt='Found Grandma after checking '+K+' tiles (without the “to go” guess: about '+A.dj+'). Every checked tile remembers which neighbour it came from (small arrows).'}
+ if(ph==='trace'){n='4';ci=3;txt='Follow the “came from” arrows back, from Grandma to Robi. That chain is the shortest path: '+N+' steps.'}
+ if(ph==='drive'){n='5';ci=4;txt='Robi rounds off the corners and drives, aiming at a point a little ahead (white dot), while its laser keeps checking where it is.'}
+ if(ph==='arrive'){n='✓';ci=4;txt=mode==='auto'?'Tea delivered! Score the tiles (walked + to go), check the lowest first, follow the arrows back, drive: that is A*.':'Arrived! Click another tile, or right-click to drop a box.'}
+ if(boxMsg&&(ph==='search'||ph==='reach'||ph==='trace')){n='!';txt='A box in the hallway! The laser sees it, those tiles become blocked, and Robi runs A* again from where it is now.'}
+ if(mode==='user'&&msg&&ph!=='arrive')txt=msg;
+ caption(n,txt);chips(ci)});
+</script>
+</template></div>
+<p class="under">Plays by itself. <i>Blue numbers</i>: each tile’s A* score (walked + still to go); bright = being checked now. <b>Amber</b>: the path traced back from Grandma. <b>Your turn</b>: click a tile to move the target, right-click to drop a box.</p>
+<div class="foot"><p>Part 1 · Robi’s story</p><p class="pg"></p></div>
+<aside>Robi knows where it is and it has a map. Grandma is waiting. Now the last question of the night: which way? Robi uses the most famous path-finding method in robotics and video games: A star. The animation shows exactly what the computer does, step by step, so narrate along.
+
+Step 1, which way? Robi is in the kitchen with the tea, Grandma is in her room. A person just "sees" the way; a robot has to work it out.
+
+Step 2, floor tiles. Robi's map is made of floor tiles, each one free or blocked: walls, the kitchen table, the bed. Tiles next to walls get a padded edge, so Robi keeps a safety gap. Here the tiles are big so we can read them; on a real robot they are about five centimetres.
+
+Step 3, the A star search. A star gives every tile it reaches a score with two parts. First: how many steps Robi has walked to get there. Second: a guess of how many steps are still to go, counted as if there were no walls at all; that's the dashed line, and you can see it goes straight through walls. Add them up: for example 3 walked plus 12 to go is 15. The rule is simple: always check the tile with the lowest score next. The bright tile is the one being checked now; its neighbours get their scores, the blue outlines. Because the guess pulls towards Grandma, the search leans towards her room, and spreads out only where walls force a detour. Here it even peeks into the living room, because through there the way also looks short until the walls say otherwise.
+
+When the search reaches Grandma's tile, it stops. The caption shows how many tiles it checked, and how many it would have checked without the "to go" guess, which is the plain flood called Dijkstra. On a real map with millions of tiles, that difference is what makes A star fast. And every tile it checked remembers one thing: which neighbour it came from. Those are the small arrows.
+
+Step 4, the path back. Start at Grandma and follow the "came from" arrows, tile by tile, back to Robi. That chain is the shortest path. It's guaranteed shortest because the guess never claims a tile is closer than it really is.
+
+Step 5, drive. The staircase of tiles is rounded off into a smooth curve, and Robi steers towards a point a little ahead, the white dot, the way you look ahead when you ride a bike. All the time the laser keeps checking where Robi really is.
+
+Then someone drops a box in the hallway. Robi's laser sees it, those tiles become blocked, and Robi simply runs A star again from where it is now. New path, tea delivered.
+
+For the engineers: f equals g plus h; g is the cost so far, h the heuristic, here the Manhattan distance on a four-connected grid, which is admissible and consistent, so the first time the goal is expanded the path is optimal. Without h you get Dijkstra, which floods the whole map. In Nav2 this runs on a costmap with inflated obstacles, in the NavFn planner with A star enabled or the Smac planner.
+
+[Interactive: press "Your turn". Click any tile to move the target and watch A star search again; right-click to drop boxes, and block the doorway completely to show what happens when there is no way through.]
+
+Textbook link: planning uses the belief’s best single guess, the mean pose, as Robi’s start. If localization is uncertain, the costmap inflation gives a safety margin.</aside>
+</section>

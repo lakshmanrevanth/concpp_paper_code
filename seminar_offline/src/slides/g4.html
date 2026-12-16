@@ -1,0 +1,39 @@
+<section id="g4">
+<div class="stage"></div>
+<img src="assets/media/lab_map_first.png" alt="First lab occupancy map from SLAM Toolbox: black obstacles, white free space, grey unknown, with the blue 14.8 m teleoperated mapping drive" style="position:absolute; left:1300px; top:300px; width:480px; height:524px; object-fit:contain; background:#EEF1F5; border-radius:8px">
+<p class="eyebrow r" style="--i:0">Go2-W · 4 · Mapping the lab</p>
+<h2 class="t r" style="--i:1">Stitching sweeps into a map</h2>
+<div class="col">
+<p class="pt r" style="--i:2">One L1 sweep sees only about <b>8%</b> of the directions around the robot.</p>
+<p class="pt r" style="--i:3"><b>Scan builder</b>: half a second of sweeps, corrected for the robot’s motion, becomes one 720-beam scan.</p>
+<p class="pt r" style="--i:4">We drove by keyboard (hold a key to move) while <b>SLAM Toolbox</b> drew the map from 673 scans.</p>
+<p class="pt key r" style="--i:5">Localization on the map: <b>2–3 cm</b> median error. The AMCL alternative: 5–8 cm.</p>
+</div>
+<div class="xe" style="position:absolute; left:852px; top:300px; width:440px; height:524px"><template><style>html,body{margin:0;height:100%;background:#0A1120;overflow:hidden}canvas{width:100%;height:100%;display:block}</style><canvas></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=440,H=524;let k=1,ox=0,oy=0;
+function fit(){const r=devicePixelRatio||1;c.width=innerWidth*r;c.height=innerHeight*r;k=Math.min(c.width/W,c.height/H);ox=(c.width-W*k)/2;oy=(c.height-H*k)/2}
+addEventListener('resize',fit);fit();
+const PG=[[40,60],[300,40],[310,120],[400,130],[405,380],[330,400],[320,470],[60,480],[30,300],[80,280],[70,200],[40,190]];const S=[];for(let i=0;i<PG.length;i++){const a=PG[i],b=PG[(i+1)%PG.length];S.push([a[0],a[1],b[0],b[1]])}S.push([150,150,190,150],[190,150,190,190],[190,190,150,190],[150,190,150,150]);
+function cast(px,py,a,m){const dx=Math.cos(a),dy=Math.sin(a);let best=m;for(const s of S){const ex=s[2]-s[0],ey=s[3]-s[1];const den=dx*ey-dy*ex;if(Math.abs(den)<1e-9)continue;const t=((s[0]-px)*ey-(s[1]-py)*ex)/den,u=((s[0]-px)*dy-(s[1]-py)*dx)/den;if(t>0&&u>=0&&u<=1&&t<best)best=t}return best}
+const RX=230,RY=280,NB=180,perm=[0,5,10,3,8,1,6,11,4,9,2,7];const D=[];for(let b=0;b<NB;b++)D.push(cast(RX,RY,b*6.283/NB,600));
+const SW=1/15,WIN=8,CYC=WIN*SW*4+2.6;
+function draw(t){const u=t%CYC,slow=u/4,ns=Math.min(WIN,Math.floor(slow/SW)+1),built=u>WIN*SW*4+0.2;
+g.strokeStyle='rgba(238,241,245,0.16)';g.lineWidth=2;for(const s of S){g.beginPath();g.moveTo(s[0],s[1]);g.lineTo(s[2],s[3]);g.stroke()}
+const fill=new Uint8Array(NB);for(let i=0;i<ns;i++){for(let b=0;b<NB;b++)if(b%12===perm[i])fill[b]=i+1}
+let cnt=0;for(let b=0;b<NB;b++){if(!fill[b])continue;cnt++;const a=b*6.283/NB,d=D[b],x=RX+Math.cos(a)*d,y=RY+Math.sin(a)*d;const fresh=fill[b]===ns&&!built;if(fresh){g.strokeStyle='rgba(92,200,245,0.35)';g.lineWidth=1;g.beginPath();g.moveTo(RX,RY);g.lineTo(x,y);g.stroke()}g.fillStyle=built?'#F2A93B':fresh?'#EEF1F5':'#5CC8F5';g.beginPath();g.arc(x,y,built?4:3.5,0,6.283);g.fill()}
+if(built){const z=Math.min(1,(u-WIN*SW*4-0.2)/0.8);g.globalAlpha=z;g.strokeStyle='#F2A93B';g.lineWidth=3;g.beginPath();for(let b=0;b<=NB;b++){const bb=b%NB;if(!fill[bb])continue;const a=bb*6.283/NB,x=RX+Math.cos(a)*D[bb],y=RY+Math.sin(a)*D[bb];b?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();g.globalAlpha=1}
+g.fillStyle='#F2A93B';g.beginPath();g.arc(RX,RY,12,0,6.283);g.fill();
+const pct=Math.round(cnt/NB*100);g.fillStyle='#1B2846';g.fillRect(40,494,360,14);g.fillStyle=built?'#F2A93B':'#5CC8F5';g.fillRect(40,494,360*cnt/NB,14);
+g.font='600 26px system-ui, sans-serif';g.fillStyle='#EEF1F5';g.textAlign='left';g.fillText(ns+' sweep'+(ns>1?'s':'')+' · '+pct+'% of directions',40,32)}
+function loop(t){g.setTransform(1,0,0,1,0,0);g.fillStyle='#0A1120';g.fillRect(0,0,c.width,c.height);g.setTransform(k,0,0,k,ox,oy);draw(t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></template></div>
+<p class="under">Left, slowed down: each sweep (white) adds ~8% of the directions; together they form one scan (amber). Right: the first lab map, route in blue.</p>
+<div class="foot"><p>Part 4 · Go2-W</p><p class="pg"></p></div>
+<aside>With the data fixed, we could make a map of the lab with SLAM, the idea from part 1.
+
+One more mismatch first. SLAM Toolbox expects a classic 2D laser scan: one distance for every direction around the robot, all at once. The L1 LiDAR doesn't work like that: it sweeps a 3D pattern, and one sweep, cut down to the horizontal slice we care about, covers only about 8 percent of the directions. The animation on the left is slowed down: each sweep, white, fills in a few more directions. So we wrote a scan builder that takes half a second of sweeps, shifts each one to account for how far the robot moved in the meantime, and combines them into one 720-beam scan, the amber ring.
+
+Then we drove the robot around the lab with a keyboard tool: the robot moves only while a key is held, at 0.15 metres per second, and stops within 0.7 seconds of letting go, with the handheld remote as a backup. SLAM Toolbox built the map on the right from 673 scans: black is obstacles, white is free floor, the blue line is our 14.8 metre route. A check: the first straight measured 2.09 metres in the SLAM map versus 2.10 by independent scan matching.
+
+A lesson labs never mention: furniture moves. A week later only 50% of the LiDAR points matched the map, so we re-mapped; on the new map 84 to 100% match. Localizing on the map, SLAM Toolbox gave a 2 to 3 centimetre median error, better than the AMCL particle filter at 5 to 8 centimetres.</aside>
+</section>
