@@ -1,0 +1,50 @@
+{
+  "lobby_polygon": [
+    [
+      20.5,
+      -5.0
+    ],
+    [
+      27.0,
+      -5.0
+    ],
+    [
+      30.2,
+      -5.3
+    ],
+    [
+      30.2,
+      -8.6
+    ],
+    [
+      34.1,
+      -8.6
+    ],
+    [
+      33.0,
+      -16.9
+    ],
+    [
+      24.0,
+      -16.7
+    ],
+    [
+      20.5,
+      -15.0
+    ]
+  ],
+  "lanes": 9,
+  "lanes_done": 9,
+  "lanes_skipped": 0,
+  "lane_spacing_m": 1.2,
+  "coverage_percent": 82.2,
+  "time_s": 242.8,
+  "distance_m": 105.8,
+  "map_saves": 19,
+  "map_files": [
+    "lobby_map.pgm",
+    "lobby_map.yaml",
+    "lobby_posegraph.posegraph",
+    "lobby_posegraph.data"
+  ]
+}
