@@ -1,0 +1,1492 @@
+[INFO] [launch]: All log files can be found below /home/dell/.ros/log/2026-12-10-15-23-42-113390-dell-Alienware-18-Area-51-AA18250-18542
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz_server-1]: process started with pid [18566]
+[INFO] [gz_gui-2]: process started with pid [18567]
+[INFO] [parameter_bridge-3]: process started with pid [18568]
+[INFO] [static_transform_publisher-4]: process started with pid [18569]
+[INFO] [static_transform_publisher-5]: process started with pid [18570]
+[INFO] [scan_from_cloud-6]: process started with pid [18571]
+[static_transform_publisher-5] [INFO] [1796896422.253750477] [camera_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.350000', '0.000000', '0.030000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'camera'
+[static_transform_publisher-4] [INFO] [1796896422.254163318] [lidar_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.280000', '0.000000', '0.120000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'lidar'
+[parameter_bridge-3] [INFO] [1796896422.284276712] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera (gz.msgs.Image) -> /camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796896422.287665383] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796896422.288735344] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796896422.290557038] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/lidar/points (gz.msgs.PointCloudPacked) -> /lidar/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796896422.291157035] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796896422.292885966] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[gz_server-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base_link"]/sensor[@name="front_camera"]/gz_frame_id:/home/dell/go2w_ws/living_labs_gazebo/models/go2w/model.sdf:L30]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz_server-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:/home/dell/go2w_ws/living_labs_gazebo/models/go2w/model.sdf:L48]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz_gui-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base_link"]/sensor[@name="front_camera"]/gz_frame_id:<data-string>:L73]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz_gui-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="go2w"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<data-string>:L107]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [async_slam_toolbox_node-7]: process started with pid [18767]
+[async_slam_toolbox_node-7] [INFO] [1796896425.425455424] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-7] [INFO] [1796896425.910662800] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-7] [INFO] [1796896425.917452489] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-7] [INFO] [1796896425.917659104] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-7] [INFO] [1796896425.947359161] [slam_toolbox]: Activating
+[async_slam_toolbox_node-7] Registering sensor: [Custom Described Lidar]
+[INFO] [controller_server-8]: process started with pid [18829]
+[INFO] [smoother_server-9]: process started with pid [18830]
+[INFO] [planner_server-10]: process started with pid [18831]
+[INFO] [route_server-11]: process started with pid [18832]
+[INFO] [behavior_server-12]: process started with pid [18833]
+[INFO] [bt_navigator-13]: process started with pid [18834]
+[INFO] [waypoint_follower-14]: process started with pid [18835]
+[INFO] [velocity_smoother-15]: process started with pid [18836]
+[INFO] [collision_monitor-16]: process started with pid [18837]
+[INFO] [opennav_docking-17]: process started with pid [18838]
+[INFO] [lifecycle_manager-18]: process started with pid [18839]
+[INFO] [rviz2-19]: process started with pid [18840]
+[lifecycle_manager-18] [INFO] [1796896428.429537980] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-18] [INFO] [1796896428.432477435] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[opennav_docking-17] [INFO] [1796896428.470648849] [docking_server]: 
+[opennav_docking-17] 	docking_server lifecycle node launched. 
+[opennav_docking-17] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-17] [INFO] [1796896428.470735451] [docking_server]: Creating docking_server
+[bt_navigator-13] [INFO] [1796896428.496481179] [bt_navigator]: 
+[bt_navigator-13] 	bt_navigator lifecycle node launched. 
+[bt_navigator-13] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-13] [INFO] [1796896428.500128549] [bt_navigator]: Creating
+[controller_server-8] [INFO] [1796896428.502842568] [controller_server]: 
+[controller_server-8] 	controller_server lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1796896428.507315023] [controller_server]: Creating controller server
+[waypoint_follower-14] [INFO] [1796896428.516552029] [waypoint_follower]: 
+[waypoint_follower-14] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-14] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-14] [INFO] [1796896428.517141917] [waypoint_follower]: Creating
+[behavior_server-12] [INFO] [1796896428.518321849] [behavior_server]: 
+[behavior_server-12] 	behavior_server lifecycle node launched. 
+[behavior_server-12] 	Waiting on external lifecycle transitions to activate
+[behavior_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-16] [INFO] [1796896428.521234588] [collision_monitor]: 
+[collision_monitor-16] 	collision_monitor lifecycle node launched. 
+[collision_monitor-16] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[route_server-11] [INFO] [1796896428.522045836] [route_server]: 
+[route_server-11] 	route_server lifecycle node launched. 
+[route_server-11] 	Waiting on external lifecycle transitions to activate
+[route_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-9] [INFO] [1796896428.524199154] [smoother_server]: 
+[smoother_server-9] 	smoother_server lifecycle node launched. 
+[smoother_server-9] 	Waiting on external lifecycle transitions to activate
+[smoother_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-9] [INFO] [1796896428.525954579] [smoother_server]: Creating smoother server
+[planner_server-10] [INFO] [1796896428.528229254] [planner_server]: 
+[planner_server-10] 	planner_server lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-10] [INFO] [1796896428.529152291] [planner_server]: Creating
+[controller_server-8] [INFO] [1796896428.534134181] [local_costmap.local_costmap]: 
+[controller_server-8] 	local_costmap lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[velocity_smoother-15] [INFO] [1796896428.534206801] [velocity_smoother]: 
+[velocity_smoother-15] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-15] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1796896428.534452842] [local_costmap.local_costmap]: Creating Costmap
+[planner_server-10] [INFO] [1796896428.548161773] [global_costmap.global_costmap]: 
+[planner_server-10] 	global_costmap lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-10] [INFO] [1796896428.548426838] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-18] [INFO] [1796896428.625840886] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-18] [INFO] [1796896428.625894803] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-8] [INFO] [1796896428.626309872] [controller_server]: Configuring controller interface
+[controller_server-8] [INFO] [1796896428.626332388] [controller_server]: getting progress checker plugins..
+[controller_server-8] [INFO] [1796896428.626477097] [controller_server]: getting goal checker plugins..
+[controller_server-8] [INFO] [1796896428.626549847] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-8] [INFO] [1796896428.626572842] [local_costmap.local_costmap]: Configuring
+[controller_server-8] [INFO] [1796896428.635045763] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-8] [INFO] [1796896428.637996157] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-8] [INFO] [1796896428.641194938] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-8] [INFO] [1796896428.641214776] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-8] [INFO] [1796896428.641572048] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-8] [INFO] [1796896428.663344117] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-8] [INFO] [1796896428.663566592] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-8] [INFO] [1796896428.663928720] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-8] [INFO] [1796896428.664139081] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-8] [INFO] [1796896428.664840035] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796896428.668888580] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-18] [INFO] [1796896428.676365249] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-9] [INFO] [1796896428.676845154] [smoother_server]: Configuring smoother server
+[smoother_server-9] [INFO] [1796896428.696192338] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-9] [INFO] [1796896428.696769349] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-18] [INFO] [1796896428.708545375] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-10] [INFO] [1796896428.708907445] [planner_server]: Configuring
+[planner_server-10] [INFO] [1796896428.708940066] [global_costmap.global_costmap]: Configuring
+[planner_server-10] [INFO] [1796896428.717041617] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-10] [INFO] [1796896428.719951949] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-10] [INFO] [1796896428.721724701] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-10] [INFO] [1796896428.721743227] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-10] [INFO] [1796896428.722002512] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-10] [INFO] [1796896428.724905479] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-10] [INFO] [1796896428.724923689] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-10] [INFO] [1796896428.725338477] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-10] [INFO] [1796896428.749375131] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 515 X 399 at 0.050000 m/pix
+[planner_server-10] [INFO] [1796896428.749474089] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-10] [INFO] [1796896428.749501496] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796896428.750179452] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-18] [INFO] [1796896428.763051297] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[route_server-11] [INFO] [1796896428.763293940] [route_server]: Configuring
+[route_server-11] [INFO] [1796896428.790678328] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[route_server-11] [INFO] [1796896428.790705726] [route_server]: Configuring geojson graph file loader
+[route_server-11] [INFO] [1796896428.790711368] [route_server]: No graph file provided to load yet.
+[route_server-11] [INFO] [1796896428.792244583] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[route_server-11] [INFO] [1796896428.792258996] [route_server]: Configuring distance scorer.
+[route_server-11] [INFO] [1796896428.792474362] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[route_server-11] [INFO] [1796896428.792479768] [route_server]: Configuring costmap scorer.
+[route_server-11] [INFO] [1796896428.793955852] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[route_server-11] [INFO] [1796896428.793968357] [route_server]: Configuring Adjust speed limit operation.
+[route_server-11] [INFO] [1796896428.795196627] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[route_server-11] [INFO] [1796896428.795215262] [route_server]: Configuring Rerouting service operation.
+[route_server-11] [INFO] [1796896428.796541303] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[route_server-11] [INFO] [1796896428.796618977] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[lifecycle_manager-18] [INFO] [1796896428.800184497] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-12] [INFO] [1796896428.800446699] [behavior_server]: Configuring
+[behavior_server-12] [INFO] [1796896428.806942247] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-12] [INFO] [1796896428.808309492] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-12] [INFO] [1796896428.809463113] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-12] [INFO] [1796896428.810623399] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-12] [INFO] [1796896428.813103578] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[rviz2-19] [INFO] [1796896428.814823910] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-19] [INFO] [1796896428.814953090] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[behavior_server-12] [INFO] [1796896428.826520708] [behavior_server]: Configuring spin
+[rviz2-19] [INFO] [1796896428.827122921] [rviz2]: Stereo is NOT SUPPORTED
+[behavior_server-12] [INFO] [1796896428.836134571] [behavior_server]: Configuring backup
+[behavior_server-12] [INFO] [1796896428.843523223] [behavior_server]: Configuring drive_on_heading
+[behavior_server-12] [INFO] [1796896428.851305658] [behavior_server]: Configuring assisted_teleop
+[behavior_server-12] [INFO] [1796896428.861034266] [behavior_server]: Configuring wait
+[lifecycle_manager-18] [INFO] [1796896428.866735627] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-15] [INFO] [1796896428.866958027] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-18] [INFO] [1796896428.870743595] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-16] [INFO] [1796896428.870986509] [collision_monitor]: Configuring
+[collision_monitor-16] [INFO] [1796896428.878371720] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-16] [INFO] [1796896428.881679051] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[collision_monitor-16] [INFO] [1796896428.881834768] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[collision_monitor-16] [INFO] [1796896428.882461679] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[lifecycle_manager-18] [INFO] [1796896428.900957926] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796896428.901283722] [bt_navigator]: Configuring
+[bt_navigator-13] [INFO] [1796896428.907956338] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-13] [INFO] [1796896428.970021481] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-18] [INFO] [1796896428.999219235] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-14] [INFO] [1796896428.999447122] [waypoint_follower]: Configuring
+[rviz2-19] [INFO] [1796896429.027185346] [rviz2]: Trying to create a map of size 515 x 399 using 1 swatches
+[waypoint_follower-14] [INFO] [1796896429.028830910] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-18] [INFO] [1796896429.029504974] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[opennav_docking-17] [INFO] [1796896429.029750596] [docking_server]: Configuring docking_server
+[opennav_docking-17] [INFO] [1796896429.029786705] [docking_server]: Controller frequency set to 50.0000Hz
+[opennav_docking-17] [INFO] [1796896429.053772003] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[opennav_docking-17] [WARN] [1796896429.059490071] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[opennav_docking-17] [INFO] [1796896429.059529319] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[lifecycle_manager-18] [INFO] [1796896429.062155628] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-8] [INFO] [1796896429.062342508] [controller_server]: Activating
+[controller_server-8] [INFO] [1796896429.062375449] [local_costmap.local_costmap]: Activating
+[controller_server-8] [INFO] [1796896429.062380781] [local_costmap.local_costmap]: Checking transform
+[controller_server-8] [INFO] [1796896429.062510385] [local_costmap.local_costmap]: start
+[controller_server-8] [INFO] [1796896429.263823243] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796896429.263866836] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896429.372048164] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796896429.372100741] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-9] [INFO] [1796896429.372433499] [smoother_server]: Activating
+[smoother_server-9] [INFO] [1796896429.372474481] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896429.480381321] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796896429.480430672] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-10] [INFO] [1796896429.480803610] [planner_server]: Activating
+[planner_server-10] [INFO] [1796896429.480852680] [global_costmap.global_costmap]: Activating
+[planner_server-10] [INFO] [1796896429.480862315] [global_costmap.global_costmap]: Checking transform
+[planner_server-10] [INFO] [1796896429.481003816] [global_costmap.global_costmap]: start
+[planner_server-10] [INFO] [1796896430.533192090] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796896430.535189788] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896430.643091277] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796896430.643139832] [lifecycle_manager_navigation]: [34m[1mActivating route_server[0m[0m
+[route_server-11] [INFO] [1796896430.643503193] [route_server]: Activating
+[route_server-11] [INFO] [1796896430.643721221] [route_server]: Creating bond (route_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896430.752282397] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796896430.752321771] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-12] [INFO] [1796896430.752921661] [behavior_server]: Activating
+[behavior_server-12] [INFO] [1796896430.752948179] [behavior_server]: Activating spin
+[behavior_server-12] [INFO] [1796896430.752956190] [behavior_server]: Activating backup
+[behavior_server-12] [INFO] [1796896430.752962843] [behavior_server]: Activating drive_on_heading
+[behavior_server-12] [INFO] [1796896430.752969378] [behavior_server]: Activating assisted_teleop
+[behavior_server-12] [INFO] [1796896430.752975893] [behavior_server]: Activating wait
+[behavior_server-12] [INFO] [1796896430.752985885] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896430.860199648] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796896430.860249675] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-15] [INFO] [1796896430.860591810] [velocity_smoother]: Activating
+[velocity_smoother-15] [INFO] [1796896430.860674864] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896430.971365756] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-18] [INFO] [1796896430.971415085] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-16] [INFO] [1796896430.972002109] [collision_monitor]: Activating
+[collision_monitor-16] [INFO] [1796896430.972048090] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896431.079476157] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-18] [INFO] [1796896431.079523886] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796896431.079910259] [bt_navigator]: Activating
+[bt_navigator-13] [INFO] [1796896431.183589361] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896431.291545237] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-18] [INFO] [1796896431.291591073] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-14] [INFO] [1796896431.292131163] [waypoint_follower]: Activating
+[waypoint_follower-14] [INFO] [1796896431.292172554] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896431.398983219] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-18] [INFO] [1796896431.399026690] [lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[opennav_docking-17] [INFO] [1796896431.399861588] [docking_server]: Activating docking_server
+[opennav_docking-17] [INFO] [1796896431.409445313] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796896431.516055044] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796896431.516106552] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-18] [INFO] [1796896431.516117335] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [lobby_coverage-20]: process started with pid [19105]
+[lobby_coverage-20] [INFO] [1796896434.951297333] [lobby_coverage]: waiting for /map, /global_costmap/costmap, robot pose and Nav2...
+[lobby_coverage-20] [INFO] [1796896435.471899167] [lobby_coverage]: Map saved #1 at t=0 s  ->  lobby_map.pgm  (515x399 cells, 4 m2 known)
+[lobby_coverage-20] [INFO] [1796896436.967137358] [lobby_coverage]: LOOK AROUND: robot turns once so SLAM Toolbox gets its first scans
+[rviz2-19] [INFO] [1796896439.065039487] [rviz2]: Message Filter dropping message: frame 'lidar' at time 2.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[parameter_bridge-3] [INFO] [1796896441.009461466] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[rviz2-19] [INFO] [1796896443.967189632] [rviz2]: Trying to create a map of size 517 x 399 using 1 swatches
+[planner_server-10] [INFO] [1796896444.481172407] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 517 X 399 at 0.050000 m/pix
+[rviz2-19] [INFO] [1796896446.975868091] [rviz2]: Trying to create a map of size 517 x 404 using 1 swatches
+[planner_server-10] [INFO] [1796896447.481168083] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 517 X 404 at 0.050000 m/pix
+[planner_server-10] [INFO] [1796896449.481169049] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 517 X 404 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896450.463761690] [lobby_coverage]: Map saved #2 at t=0 s  ->  lobby_map.pgm  (517x404 cells, 78 m2 known)
+[lobby_coverage-20] [INFO] [1796896451.618335731] [lobby_coverage]: map ready: 78 m2 known
+[lobby_coverage-20] [INFO] [1796896451.639831017] [lobby_coverage]: COVERAGE START: 98 lobby cells of 1.2 m (10 x 12 grid), 97 free so far
+[lobby_coverage-20] [INFO] [1796896451.680005571] [lobby_coverage]: goal cell (4, 3) cost 0, 97 cells left
+[bt_navigator-13] [INFO] [1796896451.681723052] [bt_navigator]: Begin navigating from current location (24.66, -10.01) to (24.60, -10.50)
+[controller_server-8] [INFO] [1796896451.703180170] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [WARN] [1796896451.703239196] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-8] [WARN] [1796896451.703254817] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-8] [INFO] [1796896452.753354351] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896452.991370021] [rviz2]: Trying to create a map of size 517 x 436 using 1 swatches
+[planner_server-10] [INFO] [1796896453.481164094] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 517 X 436 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896453.803351603] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896454.371560531] [lobby_coverage]: goal cell (5, 3) cost 1, 96 cells left
+[bt_navigator-13] [INFO] [1796896454.382178173] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896454.382973744] [bt_navigator]: Begin navigating from current location (24.49, -10.08) to (24.60, -11.70)
+[controller_server-8] [INFO] [1796896454.803351438] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896455.853351949] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896456.853350418] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896457.140576388] [lobby_coverage]: goal cell (6, 3) cost 1, 95 cells left
+[bt_navigator-13] [INFO] [1796896457.142360143] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896457.142898140] [bt_navigator]: Begin navigating from current location (24.51, -11.28) to (24.60, -12.90)
+[controller_server-8] [INFO] [1796896457.553388282] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896457.582531026] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896457.615272709] [bt_navigator]: Begin navigating from current location (24.51, -11.43) to (24.60, -12.90)
+[controller_server-8] [INFO] [1796896457.636381780] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896458.686652110] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896459.736682216] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896459.986966726] [lobby_coverage]: goal cell (7, 3) cost 1, 95 cells left
+[bt_navigator-13] [INFO] [1796896459.995889126] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896459.996329325] [bt_navigator]: Begin navigating from current location (24.54, -12.51) to (24.60, -14.10)
+[rviz2-19] [INFO] [1796896459.999246500] [rviz2]: Trying to create a map of size 539 x 436 using 1 swatches
+[controller_server-8] [INFO] [1796896460.336566715] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896460.366139589] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896460.417686358] [bt_navigator]: Begin navigating from current location (24.54, -12.64) to (24.60, -14.10)
+[controller_server-8] [INFO] [1796896460.438541651] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896460.481173776] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 539 X 436 at 0.050000 m/pix
+[rviz2-19] [INFO] [1796896460.991590547] [rviz2]: Trying to create a map of size 540 x 436 using 1 swatches
+[planner_server-10] [INFO] [1796896461.481159010] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 540 X 436 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896461.488696611] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896462.538690387] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896462.762299507] [lobby_coverage]: goal cell (8, 3) cost 1, 93 cells left
+[bt_navigator-13] [INFO] [1796896462.768259142] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896462.768660089] [bt_navigator]: Begin navigating from current location (24.56, -13.70) to (24.60, -15.30)
+[rviz2-19] [INFO] [1796896462.975016537] [rviz2]: Trying to create a map of size 541 x 436 using 1 swatches
+[controller_server-8] [INFO] [1796896463.138722319] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896463.168621954] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896463.219843401] [bt_navigator]: Begin navigating from current location (24.57, -13.83) to (24.60, -15.30)
+[controller_server-8] [INFO] [1796896463.240585109] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896463.481163329] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 541 X 436 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896464.290819796] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896465.290736234] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896465.472777959] [lobby_coverage]: Map saved #3 at t=14 s  ->  lobby_map.pgm  (541x436 cells, 247 m2 known)
+[lobby_coverage-20] [INFO] [1796896465.521845775] [lobby_coverage]: goal cell (9, 3) cost 1, 92 cells left
+[bt_navigator-13] [INFO] [1796896465.530292219] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896465.530819631] [bt_navigator]: Begin navigating from current location (24.55, -14.88) to (24.60, -16.10)
+[controller_server-8] [INFO] [1796896465.940769271] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896465.970719835] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896466.017995734] [bt_navigator]: Begin navigating from current location (24.55, -15.03) to (24.60, -16.10)
+[controller_server-8] [INFO] [1796896466.039221350] [controller_server]: Received a goal, begin computing control effort.
+[rviz2-19] [INFO] [1796896466.975687694] [rviz2]: Trying to create a map of size 541 x 455 using 1 swatches
+[controller_server-8] [INFO] [1796896467.089356577] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896467.478081370] [lobby_coverage]: goal cell (8, 2) cost 2, 91 cells left
+[planner_server-10] [INFO] [1796896467.481183957] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 541 X 455 at 0.050000 m/pix
+[bt_navigator-13] [INFO] [1796896467.488458637] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896467.489587315] [bt_navigator]: Begin navigating from current location (24.58, -15.67) to (23.40, -15.30)
+[controller_server-8] [INFO] [1796896467.889410478] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896467.918636611] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896467.944971921] [bt_navigator]: Begin navigating from current location (24.58, -15.82) to (23.40, -15.30)
+[controller_server-8] [INFO] [1796896467.965829732] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896469.015962114] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896470.065961112] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896470.974994866] [rviz2]: Trying to create a map of size 541 x 502 using 1 swatches
+[controller_server-8] [INFO] [1796896471.065957483] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896471.481177839] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 541 X 502 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896472.065950392] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896472.267492198] [lobby_coverage]: goal cell (8, 1) cost 1, 91 cells left
+[bt_navigator-13] [INFO] [1796896472.275541193] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896472.276104770] [bt_navigator]: Begin navigating from current location (23.69, -15.57) to (22.20, -15.30)
+[controller_server-8] [INFO] [1796896472.565984638] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896472.595663104] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896472.638340947] [bt_navigator]: Begin navigating from current location (23.61, -15.50) to (22.20, -15.30)
+[controller_server-8] [INFO] [1796896472.659128588] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896473.709272700] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896473.983938515] [rviz2]: Trying to create a map of size 545 x 502 using 1 swatches
+[planner_server-10] [INFO] [1796896474.481172263] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 545 X 502 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896474.709273433] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896475.007096214] [rviz2]: Trying to create a map of size 553 x 502 using 1 swatches
+[lobby_coverage-20] [INFO] [1796896475.356337486] [lobby_coverage]: goal cell (8, 0) cost 1, 89 cells left
+[bt_navigator-13] [INFO] [1796896475.359010470] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896475.359578733] [bt_navigator]: Begin navigating from current location (22.60, -15.23) to (21.00, -15.10)
+[planner_server-10] [INFO] [1796896475.481177245] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 553 X 502 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896475.709394909] [controller_server]: Reached the goal!
+[controller_server-8] [INFO] [1796896475.719195578] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896476.769343977] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896477.819313881] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896477.974309768] [lobby_coverage]: goal cell (7, 0) cost 2, 88 cells left
+[bt_navigator-13] [INFO] [1796896477.978867837] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896477.979462301] [bt_navigator]: Begin navigating from current location (21.41, -15.20) to (21.00, -14.10)
+[controller_server-8] [INFO] [1796896478.419374389] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896478.449303599] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896478.456198310] [bt_navigator]: Begin navigating from current location (21.26, -15.17) to (21.00, -14.10)
+[controller_server-8] [INFO] [1796896478.477292476] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [WARN] [1796896479.477614501] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-8] [INFO] [1796896479.527425525] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896480.527423844] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896480.708015120] [lobby_coverage]: Map saved #4 at t=29 s  ->  lobby_map.pgm  (553x502 cells, 262 m2 known)
+[lobby_coverage-20] [INFO] [1796896481.139225395] [lobby_coverage]: goal cell (6, 0) cost 1, 87 cells left
+[bt_navigator-13] [INFO] [1796896481.146663819] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896481.147505897] [bt_navigator]: Begin navigating from current location (21.01, -14.53) to (21.00, -12.90)
+[controller_server-8] [INFO] [1796896481.527589516] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896481.556989657] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896481.608812735] [bt_navigator]: Begin navigating from current location (21.00, -14.39) to (21.00, -12.90)
+[controller_server-8] [INFO] [1796896481.629652285] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896481.679800830] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896482.679797169] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896483.679787468] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896483.920301159] [lobby_coverage]: goal cell (5, 0) cost 1, 86 cells left
+[bt_navigator-13] [INFO] [1796896483.929757424] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896483.930638052] [bt_navigator]: Begin navigating from current location (21.00, -13.32) to (21.00, -11.70)
+[controller_server-8] [INFO] [1796896484.329909039] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896484.359768963] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896484.391705276] [bt_navigator]: Begin navigating from current location (21.03, -13.18) to (21.00, -11.70)
+[controller_server-8] [INFO] [1796896484.412442294] [controller_server]: Received a goal, begin computing control effort.
+[rviz2-19] [INFO] [1796896484.991365081] [rviz2]: Trying to create a map of size 559 x 502 using 1 swatches
+[controller_server-8] [INFO] [1796896485.462716459] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896485.481183093] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 559 X 502 at 0.050000 m/pix
+[rviz2-19] [INFO] [1796896485.983376602] [rviz2]: Trying to create a map of size 575 x 516 using 1 swatches
+[controller_server-8] [INFO] [1796896486.462582439] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896486.481179428] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 575 X 516 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896486.668223859] [lobby_coverage]: goal cell (4, 0) cost 1, 85 cells left
+[bt_navigator-13] [INFO] [1796896486.672448144] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896486.673085514] [bt_navigator]: Begin navigating from current location (21.02, -12.13) to (21.00, -10.50)
+[controller_server-8] [INFO] [1796896487.112670653] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896487.142685984] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896487.192365084] [bt_navigator]: Begin navigating from current location (21.00, -11.97) to (21.00, -10.50)
+[controller_server-8] [INFO] [1796896487.213165211] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896488.263309629] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[async_slam_toolbox_node-7] W20261210 15:24:48.466032 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:24:48.973222 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896489.023074617] [rviz2]: Trying to create a map of size 575 x 535 using 1 swatches
+[controller_server-8] [INFO] [1796896489.263306303] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:24:49.471614 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896489.481189536] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 575 X 535 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896489.500858103] [lobby_coverage]: goal cell (3, 0) cost 1, 84 cells left
+[bt_navigator-13] [INFO] [1796896489.502814480] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896489.503538181] [bt_navigator]: Begin navigating from current location (21.04, -10.92) to (21.00, -9.30)
+[controller_server-8] [INFO] [1796896489.863344370] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896489.893106275] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896489.920743954] [bt_navigator]: Begin navigating from current location (21.04, -10.79) to (21.00, -9.30)
+[controller_server-8] [INFO] [1796896489.941549361] [controller_server]: Received a goal, begin computing control effort.
+[rviz2-19] [INFO] [1796896489.983278042] [rviz2]: Trying to create a map of size 575 x 537 using 1 swatches
+[planner_server-10] [INFO] [1796896490.481191490] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 575 X 537 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:24:50.569253 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896490.975051447] [rviz2]: Trying to create a map of size 582 x 537 using 1 swatches
+[controller_server-8] [INFO] [1796896490.991750756] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:24:51.079653 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896491.481170677] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 582 X 537 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:24:51.569391 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896492.041723107] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:24:52.086426 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896492.168147679] [lobby_coverage]: goal cell (2, 0) cost 1, 84 cells left
+[bt_navigator-13] [INFO] [1796896492.171174074] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896492.171954868] [bt_navigator]: Begin navigating from current location (21.05, -9.73) to (21.00, -8.10)
+[planner_server-10] [INFO] [1796896492.481196413] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 582 X 537 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896492.591753089] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896492.621340499] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896492.657353573] [bt_navigator]: Begin navigating from current location (21.03, -9.57) to (21.00, -8.10)
+[controller_server-8] [INFO] [1796896492.678117166] [controller_server]: Received a goal, begin computing control effort.
+[rviz2-19] [INFO] [1796896492.991595350] [rviz2]: Trying to create a map of size 582 x 538 using 1 swatches
+[async_slam_toolbox_node-7] W20261210 15:24:53.289984 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896493.481177722] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 582 X 538 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896493.728265442] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:24:53.776517 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896494.014832628] [rviz2]: Trying to create a map of size 582 x 559 using 1 swatches
+[async_slam_toolbox_node-7] W20261210 15:24:54.283732 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896494.481179355] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 582 X 559 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896494.728257721] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:24:54.783711 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896495.007341534] [rviz2]: Trying to create a map of size 582 x 560 using 1 swatches
+[lobby_coverage-20] [INFO] [1796896495.093375745] [lobby_coverage]: goal cell (1, 0) cost 1, 83 cells left
+[bt_navigator-13] [INFO] [1796896495.097760618] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896495.099013274] [bt_navigator]: Begin navigating from current location (21.01, -8.49) to (21.00, -6.90)
+[controller_server-8] [INFO] [1796896495.428307220] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896495.458996423] [bt_navigator]: Goal succeeded
+[planner_server-10] [INFO] [1796896495.481172086] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 582 X 560 at 0.050000 m/pix
+[bt_navigator-13] [INFO] [1796896495.542631584] [bt_navigator]: Begin navigating from current location (21.01, -8.36) to (21.00, -6.90)
+[controller_server-8] [INFO] [1796896495.563792448] [controller_server]: Received a goal, begin computing control effort.
+[lobby_coverage-20] [INFO] [1796896495.890395036] [lobby_coverage]: Map saved #5 at t=44 s  ->  lobby_map.pgm  (582x560 cells, 279 m2 known)
+[controller_server-8] [INFO] [1796896496.613934405] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896497.023169424] [rviz2]: Trying to create a map of size 582 x 562 using 1 swatches
+[planner_server-10] [INFO] [1796896497.481209219] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 582 X 562 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896497.663936704] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896497.937657236] [lobby_coverage]: goal cell (0, 0) cost 1, 82 cells left
+[bt_navigator-13] [INFO] [1796896497.943063115] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896497.943618365] [bt_navigator]: Begin navigating from current location (21.02, -7.30) to (21.00, -5.70)
+[controller_server-8] [INFO] [1796896498.313985412] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896498.343617572] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896498.411144625] [bt_navigator]: Begin navigating from current location (21.03, -7.16) to (21.00, -5.70)
+[controller_server-8] [INFO] [1796896498.431750386] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896499.481891548] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896499.999833892] [rviz2]: Trying to create a map of size 594 x 562 using 1 swatches
+[planner_server-10] [INFO] [1796896500.481198240] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 594 X 562 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896500.481896701] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896500.693851070] [lobby_coverage]: goal cell (0, 1) cost 2, 81 cells left
+[bt_navigator-13] [INFO] [1796896500.701593142] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896500.702648504] [bt_navigator]: Begin navigating from current location (21.04, -6.11) to (22.20, -5.70)
+[controller_server-8] [INFO] [1796896501.131932917] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896501.162244690] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896501.212480235] [bt_navigator]: Begin navigating from current location (21.06, -5.97) to (22.20, -5.70)
+[controller_server-8] [INFO] [1796896501.233424003] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896502.283575832] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896503.333674162] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896504.333579474] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896505.322010379] [lobby_coverage]: goal cell (0, 2) cost 1, 78 cells left
+[bt_navigator-13] [INFO] [1796896505.323310032] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896505.323745421] [bt_navigator]: Begin navigating from current location (21.80, -5.70) to (23.40, -5.70)
+[controller_server-8] [INFO] [1796896505.383578667] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896505.683620696] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896505.713093169] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896505.756709818] [bt_navigator]: Begin navigating from current location (21.93, -5.69) to (23.40, -5.70)
+[controller_server-8] [INFO] [1796896505.777566745] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896506.827721918] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896507.877710949] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896508.052614804] [lobby_coverage]: goal cell (0, 3) cost 1, 76 cells left
+[bt_navigator-13] [INFO] [1796896508.057148817] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896508.058184506] [bt_navigator]: Begin navigating from current location (22.99, -5.70) to (24.60, -5.70)
+[controller_server-8] [INFO] [1796896508.477759024] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896508.508087521] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896508.589158103] [bt_navigator]: Begin navigating from current location (23.13, -5.70) to (24.60, -5.70)
+[controller_server-8] [INFO] [1796896508.610328238] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896509.660475594] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:25:10.283068 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896510.710478185] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:25:10.774821 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896510.988158455] [lobby_coverage]: goal cell (0, 4) cost 1, 77 cells left
+[bt_navigator-13] [INFO] [1796896510.989564890] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896510.990045820] [bt_navigator]: Begin navigating from current location (24.16, -5.71) to (25.80, -5.70)
+[lobby_coverage-20] [INFO] [1796896511.077291423] [lobby_coverage]: Map saved #6 at t=59 s  ->  lobby_map.pgm  (594x562 cells, 315 m2 known)
+[controller_server-8] [INFO] [1796896511.360540735] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896511.389742119] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896511.413015325] [bt_navigator]: Begin navigating from current location (24.32, -5.71) to (25.80, -5.70)
+[controller_server-8] [INFO] [1796896511.433859165] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896511.481378989] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 594 X 562 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:25:11.879781 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:25:12.385429 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896512.484118178] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:25:12.889595 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:25:13.387254 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896513.534007803] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896513.721043611] [lobby_coverage]: goal cell (0, 5) cost 1, 75 cells left
+[bt_navigator-13] [INFO] [1796896513.723456965] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896513.724251317] [bt_navigator]: Begin navigating from current location (25.39, -5.70) to (27.00, -5.70)
+[async_slam_toolbox_node-7] W20261210 15:25:13.885968 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896514.084032284] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896514.113743632] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896514.148311015] [bt_navigator]: Begin navigating from current location (25.53, -5.71) to (27.00, -5.70)
+[controller_server-8] [INFO] [1796896514.169088021] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-7] W20261210 15:25:14.575845 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:25:15.090265 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896515.219243120] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:25:15.582350 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:25:16.088718 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896516.269242089] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896516.514146537] [lobby_coverage]: goal cell (0, 6) cost 1, 75 cells left
+[bt_navigator-13] [INFO] [1796896516.518756472] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896516.519718458] [bt_navigator]: Begin navigating from current location (26.60, -5.71) to (28.20, -5.70)
+[async_slam_toolbox_node-7] W20261210 15:25:16.589884 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896516.869281569] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896516.899287007] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896516.981825989] [bt_navigator]: Begin navigating from current location (26.74, -5.70) to (28.20, -5.70)
+[controller_server-8] [INFO] [1796896517.002614394] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896518.052753645] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896519.102792984] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896519.306324340] [lobby_coverage]: goal cell (0, 7) cost 1, 74 cells left
+[bt_navigator-13] [INFO] [1796896519.312729301] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896519.313272946] [bt_navigator]: Begin navigating from current location (27.78, -5.74) to (29.40, -5.70)
+[controller_server-8] [INFO] [1796896519.702893040] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896519.732425568] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896519.743927445] [bt_navigator]: Begin navigating from current location (27.91, -5.75) to (29.40, -5.70)
+[controller_server-8] [INFO] [1796896519.764879793] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896520.815129750] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896521.865091321] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896522.150146714] [lobby_coverage]: goal cell (1, 7) cost 2, 73 cells left
+[bt_navigator-13] [INFO] [1796896522.154368729] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896522.155297426] [bt_navigator]: Begin navigating from current location (29.00, -5.76) to (29.40, -6.70)
+[controller_server-8] [INFO] [1796896522.465243281] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896522.494846466] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896522.524365086] [bt_navigator]: Begin navigating from current location (29.12, -5.76) to (29.40, -6.70)
+[controller_server-8] [INFO] [1796896522.545194705] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896523.595338881] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896524.645330010] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896525.645331392] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896526.074296487] [lobby_coverage]: goal cell (2, 7) cost 1, 72 cells left
+[bt_navigator-13] [INFO] [1796896526.084914433] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896526.085743640] [bt_navigator]: Begin navigating from current location (29.41, -6.30) to (29.40, -8.10)
+[lobby_coverage-20] [INFO] [1796896526.133235125] [lobby_coverage]: Map saved #7 at t=74 s  ->  lobby_map.pgm  (594x562 cells, 324 m2 known)
+[controller_server-8] [INFO] [1796896526.395377475] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896526.425134096] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896526.443311461] [bt_navigator]: Begin navigating from current location (29.41, -6.42) to (29.40, -8.10)
+[controller_server-8] [INFO] [1796896526.464010424] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896527.514159184] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896528.564158035] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896529.272876287] [lobby_coverage]: goal cell (3, 7) cost 1, 71 cells left
+[bt_navigator-13] [INFO] [1796896529.283660236] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896529.284176582] [bt_navigator]: Begin navigating from current location (29.25, -7.73) to (29.40, -9.30)
+[controller_server-8] [INFO] [1796896529.564164120] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896530.614168144] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896531.614168294] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896532.005007140] [lobby_coverage]: goal cell (4, 7) cost 1, 70 cells left
+[bt_navigator-13] [INFO] [1796896532.013751796] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896532.014551335] [bt_navigator]: Begin navigating from current location (29.34, -8.95) to (29.40, -10.50)
+[controller_server-8] [INFO] [1796896532.214196185] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896532.244015045] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896532.258188702] [bt_navigator]: Begin navigating from current location (29.35, -9.02) to (29.40, -10.50)
+[controller_server-8] [INFO] [1796896532.279034513] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896533.329169607] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896534.329306019] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896534.495133564] [lobby_coverage]: goal cell (5, 7) cost 1, 69 cells left
+[bt_navigator-13] [INFO] [1796896534.498677326] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896534.499537634] [bt_navigator]: Begin navigating from current location (29.38, -10.05) to (29.40, -11.70)
+[controller_server-8] [INFO] [1796896534.929211487] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896534.959190607] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896535.014793535] [bt_navigator]: Begin navigating from current location (29.38, -10.24) to (29.40, -11.70)
+[controller_server-8] [INFO] [1796896535.035556257] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896536.085707753] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896537.023672122] [rviz2]: Trying to create a map of size 594 x 566 using 1 swatches
+[controller_server-8] [INFO] [1796896537.085709734] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896537.385530353] [lobby_coverage]: goal cell (6, 7) cost 1, 68 cells left
+[bt_navigator-13] [INFO] [1796896537.395428342] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896537.396308351] [bt_navigator]: Begin navigating from current location (29.38, -11.30) to (29.40, -12.90)
+[planner_server-10] [INFO] [1796896537.481170904] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 594 X 566 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896537.735746991] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896537.765729885] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896537.818343979] [bt_navigator]: Begin navigating from current location (29.37, -11.43) to (29.40, -12.90)
+[controller_server-8] [INFO] [1796896537.839322933] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896538.481169374] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 594 X 566 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896538.889469282] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896539.939465250] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896540.162969359] [lobby_coverage]: goal cell (7, 7) cost 1, 66 cells left
+[bt_navigator-13] [INFO] [1796896540.168879300] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896540.170081825] [bt_navigator]: Begin navigating from current location (29.37, -12.50) to (29.40, -14.10)
+[planner_server-10] [INFO] [1796896540.481176831] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 594 X 566 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896540.539510348] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896540.569565275] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896540.580570762] [bt_navigator]: Begin navigating from current location (29.34, -12.62) to (29.40, -14.10)
+[controller_server-8] [INFO] [1796896540.601505364] [controller_server]: Received a goal, begin computing control effort.
+[lobby_coverage-20] [INFO] [1796896541.313007209] [lobby_coverage]: Map saved #8 at t=90 s  ->  lobby_map.pgm  (594x566 cells, 329 m2 known)
+[controller_server-8] [INFO] [1796896541.651630252] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896542.046891700] [rviz2]: Trying to create a map of size 595 x 566 using 1 swatches
+[planner_server-10] [INFO] [1796896542.481162408] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 595 X 566 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896542.701631349] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896542.974008991] [lobby_coverage]: goal cell (8, 7) cost 1, 66 cells left
+[bt_navigator-13] [INFO] [1796896542.981007971] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896542.982148695] [bt_navigator]: Begin navigating from current location (29.35, -13.73) to (29.40, -15.30)
+[controller_server-8] [INFO] [1796896543.251673986] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896543.281479442] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896543.355382304] [bt_navigator]: Begin navigating from current location (29.34, -13.85) to (29.40, -15.30)
+[controller_server-8] [INFO] [1796896543.376071661] [controller_server]: Received a goal, begin computing control effort.
+[rviz2-19] [INFO] [1796896544.031561519] [rviz2]: Trying to create a map of size 595 x 567 using 1 swatches
+[controller_server-8] [INFO] [1796896544.426246797] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896544.481168710] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 595 X 567 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896545.476244438] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896545.732840833] [lobby_coverage]: goal cell (8, 6) cost 2, 65 cells left
+[bt_navigator-13] [INFO] [1796896545.735945897] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896545.736511972] [bt_navigator]: Begin navigating from current location (29.35, -14.89) to (28.80, -14.70)
+[controller_server-8] [INFO] [1796896546.076278816] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896546.106030935] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896546.155833964] [bt_navigator]: Begin navigating from current location (29.34, -15.02) to (28.80, -14.70)
+[controller_server-8] [INFO] [1796896546.176825499] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896547.226971376] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896548.276971935] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896549.276967316] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896550.228703159] [lobby_coverage]: goal cell (8, 5) cost 2, 65 cells left
+[bt_navigator-13] [INFO] [1796896550.236719916] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896550.237276591] [bt_navigator]: Begin navigating from current location (29.03, -15.04) to (26.60, -14.70)
+[controller_server-8] [INFO] [1796896550.326970031] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896551.326971104] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896552.376965001] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896553.376964517] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896554.426971539] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:25:54.898267 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896555.039151657] [rviz2]: Trying to create a map of size 594 x 567 using 1 swatches
+[async_slam_toolbox_node-7] W20261210 15:25:55.404691 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896555.427076494] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896555.481170717] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 594 X 567 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:25:55.913554 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:25:56.403262 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896556.476962834] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896556.526409711] [lobby_coverage]: Map saved #9 at t=105 s  ->  lobby_map.pgm  (594x567 cells, 334 m2 known)
+[async_slam_toolbox_node-7] W20261210 15:25:56.915952 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:25:57.401850 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896557.476960502] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896558.015631983] [rviz2]: Trying to create a map of size 595 x 565 using 1 swatches
+[controller_server-8] [INFO] [1796896558.476963971] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896558.481188226] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 595 X 565 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896559.197552275] [lobby_coverage]: goal cell (7, 4) cost 0, 60 cells left
+[bt_navigator-13] [INFO] [1796896559.206383346] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896559.207661974] [bt_navigator]: Begin navigating from current location (26.42, -14.32) to (25.80, -14.10)
+[controller_server-8] [INFO] [1796896559.526973125] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896560.576964109] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896561.576960183] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896562.626970868] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896563.627187228] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896563.673500544] [lobby_coverage]: goal cell (6, 4) cost 2, 59 cells left
+[bt_navigator-13] [INFO] [1796896563.676310080] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896563.677333016] [bt_navigator]: Begin navigating from current location (26.01, -14.48) to (25.80, -12.90)
+[controller_server-8] [INFO] [1796896564.277000704] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896564.306851050] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896564.355482331] [bt_navigator]: Begin navigating from current location (25.88, -14.37) to (25.80, -12.90)
+[controller_server-8] [INFO] [1796896564.376609994] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896565.426924532] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896566.476752321] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896566.874088407] [lobby_coverage]: goal cell (5, 4) cost 1, 58 cells left
+[bt_navigator-13] [INFO] [1796896566.876189034] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896566.877152043] [bt_navigator]: Begin navigating from current location (25.76, -13.31) to (25.80, -11.70)
+[controller_server-8] [INFO] [1796896567.226799912] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896567.256336685] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896567.286894887] [bt_navigator]: Begin navigating from current location (25.77, -13.18) to (25.80, -11.70)
+[controller_server-8] [INFO] [1796896567.307661265] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-7] W20261210 15:26:08.219502 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896568.357798667] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:26:08.726788 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:08.754189 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896569.055406785] [rviz2]: Trying to create a map of size 595 x 564 using 1 swatches
+[async_slam_toolbox_node-7] W20261210 15:26:09.222800 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:09.249963 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896569.407802712] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896569.481169184] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 595 X 564 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896569.527950629] [lobby_coverage]: goal cell (4, 4) cost 1, 57 cells left
+[bt_navigator-13] [INFO] [1796896569.537349069] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896569.538214892] [bt_navigator]: Begin navigating from current location (25.81, -12.12) to (25.80, -10.50)
+[async_slam_toolbox_node-7] W20261210 15:26:09.715966 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896569.957830219] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896569.987800504] [bt_navigator]: Goal succeeded
+[rviz2-19] [INFO] [1796896570.046705518] [rviz2]: Trying to create a map of size 596 x 564 using 1 swatches
+[bt_navigator-13] [INFO] [1796896570.055765471] [bt_navigator]: Begin navigating from current location (25.82, -11.97) to (25.80, -10.50)
+[controller_server-8] [INFO] [1796896570.076548608] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896570.481175463] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:26:10.531596 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896571.126702017] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896571.481180632] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:26:11.534871 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:11.563124 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896571.732173426] [lobby_coverage]: Map saved #10 at t=120 s  ->  lobby_map.pgm  (596x564 cells, 336 m2 known)
+[async_slam_toolbox_node-7] W20261210 15:26:12.074205 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:12.100355 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896572.176707125] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896572.464360422] [lobby_coverage]: goal cell (3, 4) cost 1, 56 cells left
+[bt_navigator-13] [INFO] [1796896572.466167594] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896572.466672598] [bt_navigator]: Begin navigating from current location (25.80, -10.91) to (25.80, -9.30)
+[planner_server-10] [INFO] [1796896572.481180753] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:26:12.542963 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:12.569885 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896572.776745864] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896572.806697325] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896572.847651385] [bt_navigator]: Begin navigating from current location (25.80, -10.78) to (25.80, -9.30)
+[controller_server-8] [INFO] [1796896572.868542686] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896573.481180302] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:26:13.723228 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:13.744922 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896573.918739869] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:26:14.238817 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:14.266116 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896574.481173639] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:26:14.734957 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:26:14.764169 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896574.968666606] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896575.007125056] [rviz2]: Trying to create a map of size 596 x 563 using 1 swatches
+[lobby_coverage-20] [INFO] [1796896575.147850856] [lobby_coverage]: goal cell (2, 4) cost 1, 55 cells left
+[bt_navigator-13] [INFO] [1796896575.158065577] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896575.158627919] [bt_navigator]: Begin navigating from current location (25.79, -9.73) to (25.80, -8.10)
+[async_slam_toolbox_node-7] W20261210 15:26:15.245260 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896575.481161140] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 563 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896575.568748527] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896575.598285933] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896575.641152220] [bt_navigator]: Begin navigating from current location (25.80, -9.56) to (25.80, -8.10)
+[controller_server-8] [INFO] [1796896575.662018367] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896576.481166908] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 563 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:26:16.541476 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896576.712156658] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:26:17.103003 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896577.481167181] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 563 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896577.712175331] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896578.017717022] [lobby_coverage]: goal cell (1, 4) cost 1, 54 cells left
+[bt_navigator-13] [INFO] [1796896578.021816775] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896578.022407481] [bt_navigator]: Begin navigating from current location (25.79, -8.53) to (25.80, -6.90)
+[controller_server-8] [INFO] [1796896578.362188788] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896578.392331582] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896578.435803458] [bt_navigator]: Begin navigating from current location (25.79, -8.39) to (25.80, -6.90)
+[controller_server-8] [INFO] [1796896578.456778473] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896578.481260487] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 563 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896579.506928044] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896580.556923370] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896580.743420748] [lobby_coverage]: goal cell (1, 3) cost 2, 53 cells left
+[bt_navigator-13] [INFO] [1796896580.746231395] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896580.746718964] [bt_navigator]: Begin navigating from current location (25.77, -7.30) to (24.60, -6.90)
+[controller_server-8] [INFO] [1796896581.106975593] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896581.136555251] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896581.208533242] [bt_navigator]: Begin navigating from current location (25.78, -7.17) to (24.60, -6.90)
+[controller_server-8] [INFO] [1796896581.229139242] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896582.279275324] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896583.329286020] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896584.329287116] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:26:24.746582 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896585.055588370] [rviz2]: Trying to create a map of size 595 x 564 using 1 swatches
+[lobby_coverage-20] [INFO] [1796896585.173893689] [lobby_coverage]: goal cell (1, 2) cost 1, 52 cells left
+[bt_navigator-13] [INFO] [1796896585.178938602] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896585.179810722] [bt_navigator]: Begin navigating from current location (25.01, -6.93) to (23.40, -6.90)
+[async_slam_toolbox_node-7] W20261210 15:26:25.239998 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896585.379282069] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896585.481161042] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 595 X 564 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896586.379322467] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896586.481161377] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 595 X 564 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896586.736634097] [lobby_coverage]: Map saved #11 at t=135 s  ->  lobby_map.pgm  (595x564 cells, 337 m2 known)
+[controller_server-8] [INFO] [1796896587.429285701] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896587.700836164] [lobby_coverage]: goal cell (1, 1) cost 1, 51 cells left
+[bt_navigator-13] [INFO] [1796896587.709085349] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896587.709953221] [bt_navigator]: Begin navigating from current location (23.82, -6.91) to (22.20, -6.90)
+[controller_server-8] [INFO] [1796896588.129308735] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896588.159138299] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896588.248475063] [bt_navigator]: Begin navigating from current location (23.65, -6.91) to (22.20, -6.90)
+[controller_server-8] [INFO] [1796896588.269351466] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896589.319506443] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896590.369504988] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896590.556806896] [lobby_coverage]: goal cell (2, 1) cost 2, 50 cells left
+[bt_navigator-13] [INFO] [1796896590.558905131] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896590.559745440] [bt_navigator]: Begin navigating from current location (22.63, -6.89) to (22.20, -8.10)
+[controller_server-8] [INFO] [1796896590.969541738] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896590.999462033] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896591.042789648] [bt_navigator]: Begin navigating from current location (22.47, -6.90) to (22.20, -8.10)
+[controller_server-8] [INFO] [1796896591.063691029] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896592.113832275] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896593.163830557] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896594.163840072] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896594.940749587] [lobby_coverage]: goal cell (3, 1) cost 1, 49 cells left
+[bt_navigator-13] [INFO] [1796896594.943239221] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896594.944184269] [bt_navigator]: Begin navigating from current location (22.20, -7.70) to (22.20, -9.30)
+[controller_server-8] [INFO] [1796896595.213837684] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896596.213842758] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896597.263841458] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896597.468998158] [lobby_coverage]: goal cell (4, 1) cost 1, 48 cells left
+[bt_navigator-13] [INFO] [1796896597.473381295] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896597.474232328] [bt_navigator]: Begin navigating from current location (22.19, -8.87) to (22.20, -10.50)
+[controller_server-8] [INFO] [1796896597.863872124] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896597.893394939] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896597.953445147] [bt_navigator]: Begin navigating from current location (22.18, -9.03) to (22.20, -10.50)
+[controller_server-8] [INFO] [1796896597.974288203] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896599.024445778] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896600.074443015] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896600.323451091] [lobby_coverage]: goal cell (5, 1) cost 1, 47 cells left
+[bt_navigator-13] [INFO] [1796896600.334068681] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896600.334686154] [bt_navigator]: Begin navigating from current location (22.19, -10.10) to (22.20, -11.70)
+[controller_server-8] [INFO] [1796896600.674480533] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896600.704523248] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896600.762750077] [bt_navigator]: Begin navigating from current location (22.20, -10.24) to (22.20, -11.70)
+[controller_server-8] [INFO] [1796896600.783550732] [controller_server]: Received a goal, begin computing control effort.
+[lobby_coverage-20] [INFO] [1796896601.787979188] [lobby_coverage]: Map saved #12 at t=150 s  ->  lobby_map.pgm  (595x564 cells, 340 m2 known)
+[controller_server-8] [INFO] [1796896601.833745794] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896602.833723700] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896603.032312637] [lobby_coverage]: goal cell (6, 1) cost 1, 46 cells left
+[bt_navigator-13] [INFO] [1796896603.043308121] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896603.044196528] [bt_navigator]: Begin navigating from current location (22.19, -11.29) to (22.20, -12.90)
+[controller_server-8] [INFO] [1796896603.433841349] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896603.464091961] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896603.471840188] [bt_navigator]: Begin navigating from current location (22.19, -11.42) to (22.20, -12.90)
+[controller_server-8] [INFO] [1796896603.492597652] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896604.542744173] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896605.592747440] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896605.763551214] [lobby_coverage]: goal cell (7, 1) cost 1, 45 cells left
+[bt_navigator-13] [INFO] [1796896605.772262833] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896605.773044661] [bt_navigator]: Begin navigating from current location (22.19, -12.48) to (22.20, -14.10)
+[controller_server-8] [INFO] [1796896606.092778689] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896606.122677047] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896606.124758796] [bt_navigator]: Begin navigating from current location (22.19, -12.60) to (22.20, -14.10)
+[controller_server-8] [INFO] [1796896606.145467901] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896607.195617583] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896608.245620155] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896608.415279351] [lobby_coverage]: goal cell (7, 2) cost 2, 44 cells left
+[bt_navigator-13] [INFO] [1796896608.425147970] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896608.425631611] [bt_navigator]: Begin navigating from current location (22.20, -13.67) to (23.40, -14.10)
+[controller_server-8] [INFO] [1796896608.795617335] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896608.825471522] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896608.835453760] [bt_navigator]: Begin navigating from current location (22.21, -13.80) to (23.40, -14.10)
+[controller_server-8] [INFO] [1796896608.856309047] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896609.906452663] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896610.906444301] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896611.956546964] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896612.511664095] [lobby_coverage]: goal cell (6, 2) cost 2, 43 cells left
+[bt_navigator-13] [INFO] [1796896612.516080914] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896612.516584253] [bt_navigator]: Begin navigating from current location (22.99, -14.10) to (23.40, -12.90)
+[controller_server-8] [INFO] [1796896612.856472252] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896612.886402837] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896612.925626743] [bt_navigator]: Begin navigating from current location (23.11, -14.09) to (23.40, -12.90)
+[controller_server-8] [INFO] [1796896612.947245455] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896613.997381405] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896615.047380960] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896616.047378674] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896616.635103710] [lobby_coverage]: goal cell (5, 2) cost 1, 42 cells left
+[bt_navigator-13] [INFO] [1796896616.636562821] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896616.637202650] [bt_navigator]: Begin navigating from current location (23.42, -13.33) to (23.40, -11.70)
+[lobby_coverage-20] [INFO] [1796896616.942756298] [lobby_coverage]: Map saved #13 at t=165 s  ->  lobby_map.pgm  (595x564 cells, 345 m2 known)
+[controller_server-8] [INFO] [1796896617.047430174] [controller_server]: Reached the goal!
+[controller_server-8] [INFO] [1796896617.056292853] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896618.106448605] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896619.106436997] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896619.313277990] [lobby_coverage]: goal cell (4, 2) cost 1, 41 cells left
+[bt_navigator-13] [INFO] [1796896619.316226013] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896619.316667562] [bt_navigator]: Begin navigating from current location (23.41, -12.13) to (23.40, -10.50)
+[controller_server-8] [INFO] [1796896619.706462599] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896619.736433908] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896619.777626704] [bt_navigator]: Begin navigating from current location (23.41, -11.99) to (23.40, -10.50)
+[controller_server-8] [INFO] [1796896619.798590350] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896620.848850162] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896621.848740634] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896622.130458390] [lobby_coverage]: goal cell (3, 2) cost 1, 40 cells left
+[bt_navigator-13] [INFO] [1796896622.138222344] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896622.138774939] [bt_navigator]: Begin navigating from current location (23.40, -10.90) to (23.40, -9.30)
+[controller_server-8] [INFO] [1796896622.498757428] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896622.528299044] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896622.537540866] [bt_navigator]: Begin navigating from current location (23.41, -10.79) to (23.40, -9.30)
+[controller_server-8] [INFO] [1796896622.558503779] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896623.608657711] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896624.658633555] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896624.838114729] [lobby_coverage]: goal cell (2, 2) cost 1, 39 cells left
+[bt_navigator-13] [INFO] [1796896624.847967519] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896624.848403001] [bt_navigator]: Begin navigating from current location (23.41, -9.71) to (23.40, -8.10)
+[controller_server-8] [INFO] [1796896625.208701001] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896625.238671726] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896625.270010420] [bt_navigator]: Begin navigating from current location (23.41, -9.58) to (23.40, -8.10)
+[controller_server-8] [INFO] [1796896625.290864764] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896626.341014562] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896627.391016501] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896627.597014144] [lobby_coverage]: goal cell (2, 3) cost 2, 38 cells left
+[bt_navigator-13] [INFO] [1796896627.600608857] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896627.601422700] [bt_navigator]: Begin navigating from current location (23.41, -8.52) to (24.60, -8.10)
+[controller_server-8] [INFO] [1796896627.991052768] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896628.020859523] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896628.076293549] [bt_navigator]: Begin navigating from current location (23.40, -8.38) to (24.60, -8.10)
+[controller_server-8] [INFO] [1796896628.096911737] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896629.147067454] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896630.197061554] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896631.197205920] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896631.716702173] [lobby_coverage]: goal cell (2, 5) cost 2, 37 cells left
+[bt_navigator-13] [INFO] [1796896631.726745282] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896631.727584432] [bt_navigator]: Begin navigating from current location (24.17, -8.14) to (27.00, -8.10)
+[controller_server-8] [INFO] [1796896632.097093798] [controller_server]: Reached the goal!
+[lobby_coverage-20] [INFO] [1796896632.126847201] [lobby_coverage]: Map saved #14 at t=180 s  ->  lobby_map.pgm  (595x564 cells, 347 m2 known)
+[bt_navigator-13] [INFO] [1796896632.127245176] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896632.141320672] [bt_navigator]: Begin navigating from current location (24.32, -8.13) to (27.00, -8.10)
+[controller_server-8] [INFO] [1796896632.162254839] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896633.212398335] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896634.212405531] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896635.262403270] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:27:15.463208 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[rviz2-19] [INFO] [1796896636.094986170] [rviz2]: Trying to create a map of size 596 x 564 using 1 swatches
+[controller_server-8] [INFO] [1796896636.312407275] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896636.481174967] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[lobby_coverage-20] [INFO] [1796896636.896954370] [lobby_coverage]: goal cell (2, 6) cost 1, 36 cells left
+[bt_navigator-13] [INFO] [1796896636.901919266] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896636.902682129] [bt_navigator]: Begin navigating from current location (26.59, -8.16) to (28.20, -8.10)
+[controller_server-8] [INFO] [1796896637.262427680] [controller_server]: Reached the goal!
+[planner_server-10] [INFO] [1796896637.283660147] [planner_server]: Goal was canceled. Canceling planning action.
+[planner_server-10] [INFO] [1796896637.283717442] [planner_server]: [compute_path_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796896637.292314544] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896637.339285926] [bt_navigator]: Begin navigating from current location (26.72, -8.15) to (28.20, -8.10)
+[controller_server-8] [INFO] [1796896637.360151820] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896638.410432114] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896639.410294157] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896639.619929167] [lobby_coverage]: goal cell (1, 6) cost 2, 35 cells left
+[bt_navigator-13] [INFO] [1796896639.629663882] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896639.630202222] [bt_navigator]: Begin navigating from current location (27.78, -8.15) to (28.20, -6.90)
+[controller_server-8] [INFO] [1796896639.960326374] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896639.989911447] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896640.008897470] [bt_navigator]: Begin navigating from current location (27.92, -8.14) to (28.20, -6.90)
+[controller_server-8] [INFO] [1796896640.029872397] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896641.080013568] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896642.130030176] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896643.130019644] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896643.741390405] [lobby_coverage]: goal cell (1, 5) cost 2, 34 cells left
+[bt_navigator-13] [INFO] [1796896643.749351662] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896643.750192562] [bt_navigator]: Begin navigating from current location (28.15, -7.30) to (27.00, -6.90)
+[controller_server-8] [INFO] [1796896644.130064243] [controller_server]: Reached the goal!
+[controller_server-8] [INFO] [1796896644.139814650] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896645.189956154] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896646.239962511] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896647.176439681] [lobby_coverage]: Map saved #15 at t=195 s  ->  lobby_map.pgm  (596x564 cells, 347 m2 known)
+[controller_server-8] [INFO] [1796896647.239949370] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896648.185883909] [lobby_coverage]: goal cell (3, 5) cost 3, 33 cells left
+[bt_navigator-13] [INFO] [1796896648.189318814] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896648.190153673] [bt_navigator]: Begin navigating from current location (27.43, -6.91) to (27.00, -9.30)
+[controller_server-8] [INFO] [1796896648.289951089] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896649.290103874] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896650.339950424] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896651.339949846] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896652.390022527] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896653.389944680] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896654.439953704] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896654.492137920] [lobby_coverage]: goal cell (4, 5) cost 1, 32 cells left
+[bt_navigator-13] [INFO] [1796896654.499486855] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896654.500307712] [bt_navigator]: Begin navigating from current location (27.07, -8.89) to (27.00, -10.50)
+[controller_server-8] [INFO] [1796896654.889981859] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896654.919842388] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896654.966792802] [bt_navigator]: Begin navigating from current location (27.05, -9.04) to (27.00, -10.50)
+[controller_server-8] [INFO] [1796896654.987360698] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896656.037529322] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896657.037532666] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896657.246353876] [lobby_coverage]: goal cell (5, 5) cost 1, 31 cells left
+[bt_navigator-13] [INFO] [1796896657.257208239] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896657.258034847] [bt_navigator]: Begin navigating from current location (27.02, -10.07) to (27.00, -11.70)
+[controller_server-8] [INFO] [1796896657.687712671] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896657.717547806] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896657.743255810] [bt_navigator]: Begin navigating from current location (27.02, -10.23) to (27.00, -11.70)
+[controller_server-8] [INFO] [1796896657.764295986] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896658.814631907] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896659.814555110] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896660.086877900] [lobby_coverage]: goal cell (6, 5) cost 1, 30 cells left
+[bt_navigator-13] [INFO] [1796896660.093723156] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896660.094462456] [bt_navigator]: Begin navigating from current location (26.97, -11.27) to (27.00, -12.90)
+[controller_server-8] [INFO] [1796896660.464613417] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896660.493922935] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896660.512187989] [bt_navigator]: Begin navigating from current location (26.99, -11.41) to (27.00, -12.90)
+[controller_server-8] [INFO] [1796896660.533249571] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896661.583391560] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896662.346480244] [lobby_coverage]: Map saved #16 at t=211 s  ->  lobby_map.pgm  (596x564 cells, 348 m2 known)
+[controller_server-8] [INFO] [1796896662.583391789] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896662.791875718] [lobby_coverage]: goal cell (9, 5) cost 3, 29 cells left
+[bt_navigator-13] [INFO] [1796896662.802699770] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896662.803506347] [bt_navigator]: Begin navigating from current location (26.99, -12.49) to (27.00, -16.50)
+[controller_server-8] [INFO] [1796896663.183418903] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896663.213248267] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896663.273209149] [bt_navigator]: Begin navigating from current location (26.99, -12.64) to (27.00, -16.50)
+[controller_server-8] [INFO] [1796896663.294341107] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896664.344486638] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896665.394495665] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896666.394624204] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896667.444487904] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896668.444491769] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896669.494484289] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896670.494489974] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896670.992463636] [lobby_coverage]: goal cell (9, 6) cost 1, 28 cells left
+[bt_navigator-13] [INFO] [1796896671.003722535] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896671.004212291] [bt_navigator]: Begin navigating from current location (26.65, -16.30) to (28.00, -16.50)
+[controller_server-8] [INFO] [1796896671.394536183] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896671.424184829] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896671.441163677] [bt_navigator]: Begin navigating from current location (26.73, -16.39) to (28.00, -16.50)
+[controller_server-8] [INFO] [1796896671.461806548] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896672.511957841] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896673.530203257] [lobby_coverage]: goal cell (9, 4) cost 3, 27 cells left
+[bt_navigator-13] [INFO] [1796896673.531586136] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896673.532141613] [bt_navigator]: Begin navigating from current location (27.57, -16.56) to (26.00, -16.50)
+[controller_server-8] [INFO] [1796896673.561959827] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896673.911978046] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896673.941888301] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896673.999921981] [bt_navigator]: Begin navigating from current location (27.73, -16.56) to (26.00, -16.50)
+[controller_server-8] [INFO] [1796896674.020680693] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896675.070825281] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896676.120820046] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896677.120828552] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896677.356750712] [lobby_coverage]: Map saved #17 at t=226 s  ->  lobby_map.pgm  (596x564 cells, 350 m2 known)
+[controller_server-8] [INFO] [1796896678.170830539] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896679.171011585] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896680.220826187] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896680.482459776] [lobby_coverage]: goal cell (8, 4) cost 2, 26 cells left
+[bt_navigator-13] [INFO] [1796896680.490345509] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896680.491207112] [bt_navigator]: Begin navigating from current location (26.42, -16.48) to (25.80, -15.30)
+[controller_server-8] [INFO] [1796896680.871114626] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896680.901204507] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896680.951577749] [bt_navigator]: Begin navigating from current location (26.26, -16.46) to (25.80, -15.30)
+[controller_server-8] [INFO] [1796896680.972659308] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896682.022804962] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896683.072800761] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896684.072805291] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896684.848080319] [lobby_coverage]: goal cell (9, 2) cost 5, 25 cells left
+[bt_navigator-13] [INFO] [1796896684.851995175] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896684.852865838] [bt_navigator]: Begin navigating from current location (25.90, -15.69) to (23.40, -15.90)
+[controller_server-8] [INFO] [1796896685.122794926] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896686.122798505] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896687.172803884] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896688.172804539] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896689.222802292] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896690.223043360] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896691.142035887] [lobby_coverage]: goal cell (3, 3) cost 8, 24 cells left
+[bt_navigator-13] [INFO] [1796896691.152016230] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896691.153144909] [bt_navigator]: Begin navigating from current location (23.76, -15.67) to (24.60, -9.30)
+[controller_server-8] [INFO] [1796896691.272802114] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896692.272791201] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896692.350432797] [lobby_coverage]: Map saved #18 at t=241 s  ->  lobby_map.pgm  (596x564 cells, 354 m2 known)
+[controller_server-8] [INFO] [1796896693.272805070] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896694.322770279] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896695.372794817] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896696.372802952] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896697.422799906] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896698.422936148] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896699.472794206] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896700.472801714] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896701.522794014] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896702.522803088] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896703.572922243] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896704.572801940] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896705.622900427] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896706.622804128] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896706.742850385] [lobby_coverage]: goal cell (3, 6) cost 4, 23 cells left
+[bt_navigator-13] [INFO] [1796896706.752030347] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896706.753167419] [bt_navigator]: Begin navigating from current location (24.41, -9.65) to (28.20, -9.30)
+[controller_server-8] [INFO] [1796896707.072841556] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896707.102920629] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896707.118863775] [bt_navigator]: Begin navigating from current location (24.46, -9.55) to (28.20, -9.30)
+[controller_server-8] [INFO] [1796896707.139703247] [controller_server]: Received a goal, begin computing control effort.
+[lobby_coverage-20] [INFO] [1796896707.367117274] [lobby_coverage]: Map saved #19 at t=256 s  ->  lobby_map.pgm  (596x564 cells, 355 m2 known)
+[controller_server-8] [INFO] [1796896708.189860624] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896709.239848326] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896710.239842755] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:30.916359 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896711.289843060] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:31.413940 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[planner_server-10] [INFO] [1796896711.481362222] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896712.289851413] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896712.481176334] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896713.289843438] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896714.339974709] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896715.078972934] [lobby_coverage]: goal cell (3, 8) cost 2, 22 cells left
+[bt_navigator-13] [INFO] [1796896715.089299820] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896715.089784672] [bt_navigator]: Begin navigating from current location (27.78, -9.31) to (30.60, -9.30)
+[controller_server-8] [INFO] [1796896715.389952861] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896716.389966613] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896717.439854426] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896718.439856563] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896719.489845501] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896720.084246783] [lobby_coverage]: goal cell (3, 9) cost 1, 21 cells left
+[bt_navigator-13] [INFO] [1796896720.089488027] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896720.090074465] [bt_navigator]: Begin navigating from current location (30.19, -9.32) to (31.80, -9.30)
+[controller_server-8] [INFO] [1796896720.489865591] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896721.539846475] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896722.539852706] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896722.554393269] [lobby_coverage]: Map saved #20 at t=271 s  ->  lobby_map.pgm  (596x564 cells, 355 m2 known)
+[lobby_coverage-20] [INFO] [1796896722.774153319] [lobby_coverage]: goal cell (3, 10) cost 1, 20 cells left
+[bt_navigator-13] [INFO] [1796896722.779352540] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896722.779965500] [bt_navigator]: Begin navigating from current location (31.39, -9.31) to (33.00, -9.30)
+[controller_server-8] [INFO] [1796896723.139890765] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896723.169503183] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896723.276475331] [bt_navigator]: Begin navigating from current location (31.54, -9.31) to (33.00, -9.30)
+[controller_server-8] [INFO] [1796896723.297330869] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896724.347462932] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896725.397468120] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896725.623072819] [lobby_coverage]: goal cell (4, 10) cost 2, 19 cells left
+[bt_navigator-13] [INFO] [1796896725.627105654] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896725.627674819] [bt_navigator]: Begin navigating from current location (32.59, -9.30) to (33.00, -10.50)
+[controller_server-8] [INFO] [1796896725.997503432] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896726.027822819] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896726.048012777] [bt_navigator]: Begin navigating from current location (32.74, -9.30) to (33.00, -10.50)
+[controller_server-8] [INFO] [1796896726.068762786] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896727.118902073] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896728.169009665] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896729.168909261] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:49.335605 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:28:49.836269 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896729.889877956] [lobby_coverage]: goal cell (5, 10) cost 1, 18 cells left
+[bt_navigator-13] [INFO] [1796896729.898460427] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896729.899263663] [bt_navigator]: Begin navigating from current location (32.97, -10.09) to (33.00, -11.70)
+[controller_server-8] [INFO] [1796896730.218939961] [controller_server]: Passing new path to controller.
+[planner_server-10] [INFO] [1796896730.481174493] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[async_slam_toolbox_node-7] W20261210 15:28:50.932343 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896731.218981314] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:51.440289 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:28:51.942095 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896732.218896942] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:52.447013 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896732.494648378] [lobby_coverage]: goal cell (6, 10) cost 1, 17 cells left
+[bt_navigator-13] [INFO] [1796896732.498460918] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896732.499348549] [bt_navigator]: Begin navigating from current location (32.96, -11.29) to (33.00, -12.90)
+[controller_server-8] [INFO] [1796896732.868941606] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896732.898946906] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896732.921144231] [bt_navigator]: Begin navigating from current location (32.96, -11.42) to (33.00, -12.90)
+[controller_server-8] [INFO] [1796896732.942006107] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-7] W20261210 15:28:53.551286 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896733.992157405] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:54.085847 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:28:54.548545 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896734.992150693] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:55.083731 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896735.389876845] [lobby_coverage]: goal cell (7, 10) cost 1, 16 cells left
+[bt_navigator-13] [INFO] [1796896735.392034410] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896735.392655495] [bt_navigator]: Begin navigating from current location (32.96, -12.51) to (33.00, -14.10)
+[async_slam_toolbox_node-7] W20261210 15:28:55.551115 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896735.692185370] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896735.722019143] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896735.787957360] [bt_navigator]: Begin navigating from current location (32.95, -12.62) to (33.00, -14.10)
+[controller_server-8] [INFO] [1796896735.808769443] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-7] W20261210 15:28:56.242534 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:28:56.753649 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896736.859058541] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:28:57.251713 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[lobby_coverage-20] [INFO] [1796896737.556436145] [lobby_coverage]: Map saved #21 at t=286 s  ->  lobby_map.pgm  (596x564 cells, 357 m2 known)
+[async_slam_toolbox_node-7] W20261210 15:28:57.751521 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896737.908913878] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896738.041814882] [lobby_coverage]: goal cell (8, 10) cost 1, 15 cells left
+[bt_navigator-13] [INFO] [1796896738.048493501] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896738.049347917] [bt_navigator]: Begin navigating from current location (32.91, -13.69) to (32.80, -15.30)
+[async_slam_toolbox_node-7] W20261210 15:28:58.252556 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896738.559072628] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896738.588636288] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896738.610146151] [bt_navigator]: Begin navigating from current location (32.87, -13.85) to (32.80, -15.30)
+[controller_server-8] [INFO] [1796896738.630951886] [controller_server]: Received a goal, begin computing control effort.
+[async_slam_toolbox_node-7] W20261210 15:28:59.160279 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:28:59.665539 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896739.681135839] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:29:00.158196 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[async_slam_toolbox_node-7] W20261210 15:29:00.664652 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896740.681094541] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896741.053246326] [lobby_coverage]: goal cell (8, 9) cost 2, 14 cells left
+[bt_navigator-13] [INFO] [1796896741.060609985] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896741.061133896] [bt_navigator]: Begin navigating from current location (32.75, -14.88) to (31.80, -15.30)
+[async_slam_toolbox_node-7] W20261210 15:29:01.160120 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896741.481117094] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896741.511100520] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896741.518501537] [bt_navigator]: Begin navigating from current location (32.70, -15.02) to (31.80, -15.30)
+[controller_server-8] [INFO] [1796896741.539182837] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896742.589327898] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:29:03.084668 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896743.639332906] [controller_server]: Passing new path to controller.
+[async_slam_toolbox_node-7] W20261210 15:29:04.167378 18767 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 20.  Bounding to maximum number available.
+[controller_server-8] [INFO] [1796896744.639473646] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896744.793566963] [lobby_coverage]: goal cell (8, 8) cost 1, 13 cells left
+[bt_navigator-13] [INFO] [1796896744.799103840] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896744.800083161] [bt_navigator]: Begin navigating from current location (32.22, -15.38) to (30.60, -15.30)
+[controller_server-8] [INFO] [1796896745.039355162] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896745.069123714] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896745.105358968] [bt_navigator]: Begin navigating from current location (32.13, -15.38) to (30.60, -15.30)
+[controller_server-8] [INFO] [1796896745.126304033] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-10] [INFO] [1796896745.481171431] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 564 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896746.176447457] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896747.176450238] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896747.504688539] [lobby_coverage]: goal cell (7, 8) cost 2, 12 cells left
+[bt_navigator-13] [INFO] [1796896747.515743717] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896747.516355372] [bt_navigator]: Begin navigating from current location (31.03, -15.33) to (30.60, -14.10)
+[controller_server-8] [INFO] [1796896747.876480357] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896747.906434978] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896747.936089387] [bt_navigator]: Begin navigating from current location (30.88, -15.34) to (30.60, -14.10)
+[controller_server-8] [INFO] [1796896747.956838426] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896749.006975107] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896750.056990352] [controller_server]: Passing new path to controller.
+[rviz2-19] [INFO] [1796896750.079758594] [rviz2]: Trying to create a map of size 596 x 565 using 1 swatches
+[planner_server-10] [INFO] [1796896750.481172432] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 596 X 565 at 0.050000 m/pix
+[controller_server-8] [INFO] [1796896751.056977635] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896751.297259212] [lobby_coverage]: goal cell (6, 8) cost 1, 11 cells left
+[bt_navigator-13] [INFO] [1796896751.306548158] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896751.307352801] [bt_navigator]: Begin navigating from current location (30.58, -14.53) to (30.60, -12.90)
+[controller_server-8] [INFO] [1796896751.707014403] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896751.736880676] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896751.767831754] [bt_navigator]: Begin navigating from current location (30.58, -14.38) to (30.60, -12.90)
+[controller_server-8] [INFO] [1796896751.788563834] [controller_server]: Received a goal, begin computing control effort.
+[lobby_coverage-20] [INFO] [1796896752.806874765] [lobby_coverage]: Map saved #22 at t=301 s  ->  lobby_map.pgm  (596x565 cells, 358 m2 known)
+[controller_server-8] [INFO] [1796896752.838834337] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896753.888711982] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896754.095890371] [lobby_coverage]: goal cell (5, 8) cost 1, 10 cells left
+[bt_navigator-13] [INFO] [1796896754.098372098] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896754.098868271] [bt_navigator]: Begin navigating from current location (30.59, -13.31) to (30.60, -11.70)
+[controller_server-8] [INFO] [1796896754.488739646] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896754.518793696] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896754.570962759] [bt_navigator]: Begin navigating from current location (30.60, -13.18) to (30.60, -11.70)
+[controller_server-8] [INFO] [1796896754.591799456] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896755.641944059] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896756.692116923] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896756.823096711] [lobby_coverage]: goal cell (4, 8) cost 1, 9 cells left
+[bt_navigator-13] [INFO] [1796896756.831382839] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896756.831881379] [bt_navigator]: Begin navigating from current location (30.61, -12.13) to (30.60, -10.50)
+[controller_server-8] [INFO] [1796896757.241971218] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896757.271745755] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896757.315220216] [bt_navigator]: Begin navigating from current location (30.61, -11.98) to (30.60, -10.50)
+[controller_server-8] [INFO] [1796896757.336433689] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896758.386565875] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896759.436570197] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896759.670365214] [lobby_coverage]: goal cell (4, 9) cost 2, 8 cells left
+[bt_navigator-13] [INFO] [1796896759.675606213] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896759.676184617] [bt_navigator]: Begin navigating from current location (30.63, -10.92) to (31.80, -10.50)
+[controller_server-8] [INFO] [1796896760.036636199] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896760.065869033] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896760.096531653] [bt_navigator]: Begin navigating from current location (30.62, -10.78) to (31.80, -10.50)
+[controller_server-8] [INFO] [1796896760.117364775] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896761.167507697] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896762.217531647] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896763.217502221] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896764.001094650] [lobby_coverage]: goal cell (5, 9) cost 2, 7 cells left
+[bt_navigator-13] [INFO] [1796896764.006981722] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896764.007794581] [bt_navigator]: Begin navigating from current location (31.40, -10.55) to (31.80, -11.70)
+[controller_server-8] [INFO] [1796896764.267507665] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896765.267694667] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896766.317509924] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896767.317480664] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896767.764961875] [lobby_coverage]: Map saved #23 at t=316 s  ->  lobby_map.pgm  (596x565 cells, 358 m2 known)
+[controller_server-8] [INFO] [1796896768.317722395] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896768.327540658] [lobby_coverage]: goal cell (6, 9) cost 1, 6 cells left
+[bt_navigator-13] [INFO] [1796896768.337069689] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896768.338740714] [bt_navigator]: Begin navigating from current location (31.75, -11.33) to (31.80, -12.90)
+[controller_server-8] [INFO] [1796896768.617535917] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896768.647456012] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896768.689260628] [bt_navigator]: Begin navigating from current location (31.75, -11.43) to (31.80, -12.90)
+[controller_server-8] [INFO] [1796896768.710364431] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896769.760516667] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896770.810503164] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896771.038695444] [lobby_coverage]: goal cell (7, 9) cost 1, 5 cells left
+[bt_navigator-13] [INFO] [1796896771.039663076] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896771.040175371] [bt_navigator]: Begin navigating from current location (31.77, -12.49) to (31.80, -14.10)
+[controller_server-8] [INFO] [1796896771.410538512] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896771.439867837] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896771.528548021] [bt_navigator]: Begin navigating from current location (31.77, -12.63) to (31.80, -14.10)
+[controller_server-8] [INFO] [1796896771.549366065] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896772.599517768] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896773.649761114] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896773.828139880] [lobby_coverage]: goal cell (9, 9) cost 2, 4 cells left
+[bt_navigator-13] [INFO] [1796896773.839027580] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896773.840255927] [bt_navigator]: Begin navigating from current location (31.76, -13.70) to (31.80, -16.30)
+[controller_server-8] [INFO] [1796896774.199549723] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896774.229489206] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896774.248359424] [bt_navigator]: Begin navigating from current location (31.76, -13.83) to (31.80, -16.30)
+[controller_server-8] [INFO] [1796896774.269291951] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896775.319447504] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896776.319433989] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896777.369436630] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896778.369431613] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896778.643360335] [lobby_coverage]: goal cell (9, 8) cost 2, 3 cells left
+[bt_navigator-13] [INFO] [1796896778.648831145] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896778.649586050] [bt_navigator]: Begin navigating from current location (31.73, -15.91) to (30.60, -16.50)
+[controller_server-8] [INFO] [1796896778.969558478] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896778.999300836] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896779.061551167] [bt_navigator]: Begin navigating from current location (31.72, -16.03) to (30.60, -16.50)
+[controller_server-8] [INFO] [1796896779.082227900] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896780.132376359] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896781.182373813] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896782.182371806] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896782.403751621] [lobby_coverage]: goal cell (5, 6) cost 8, 2 cells left
+[bt_navigator-13] [INFO] [1796896782.412072278] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896782.412942715] [bt_navigator]: Begin navigating from current location (31.00, -16.46) to (28.20, -11.70)
+[controller_server-8] [INFO] [1796896782.732395114] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896782.762550759] [bt_navigator]: Goal succeeded
+[lobby_coverage-20] [INFO] [1796896782.789615419] [lobby_coverage]: Map saved #24 at t=331 s  ->  lobby_map.pgm  (596x565 cells, 358 m2 known)
+[bt_navigator-13] [INFO] [1796896782.881401868] [bt_navigator]: Begin navigating from current location (30.86, -16.46) to (28.20, -11.70)
+[controller_server-8] [INFO] [1796896782.902556144] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896783.952713713] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896785.002750215] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896786.002708335] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896787.052701757] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896788.052698022] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896789.052700029] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896790.102703940] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896791.152710894] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896792.152707702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896793.202713593] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896794.202871213] [controller_server]: Passing new path to controller.
+[lobby_coverage-20] [INFO] [1796896794.354329074] [lobby_coverage]: goal cell (4, 6) cost 1, 1 cells left
+[bt_navigator-13] [INFO] [1796896794.362009405] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896794.362879664] [bt_navigator]: Begin navigating from current location (28.47, -12.03) to (28.20, -10.50)
+[controller_server-8] [INFO] [1796896794.752735289] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896794.782197505] [bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796896794.822841397] [bt_navigator]: Begin navigating from current location (28.39, -11.91) to (28.20, -10.50)
+[controller_server-8] [INFO] [1796896794.843578570] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1796896795.893753425] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796896796.943751214] [controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796896797.393225739] [bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796896797.393717874] [bt_navigator]: Begin navigating from current location (28.17, -10.93) to (28.17, -10.95)
+[controller_server-8] [INFO] [1796896797.794671613] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796896797.823472805] [bt_navigator]: Goal succeeded
+[lobby_coverage-20] [INFO] [1796896797.948224005] [lobby_coverage]: FINAL Map saved #25 at t=346 s  ->  lobby_map.pgm  (596x565 cells, 359 m2 known)
+[lobby_coverage-20] [INFO] [1796896798.261798707] [lobby_coverage]: pose graph saved: /home/dell/go2w_ws/living_labs_gazebo/lobby_demo/output/run_20261210_152341/lobby_posegraph.posegraph/.data
+[lobby_coverage-20] [INFO] [1796896798.271948181] [lobby_coverage]: LOBBY COVERAGE DONE: 97/96 free cells visited (2 obstacle, 0 blocked, 0 unknown), floor 95.4 %, 346 s, 137 m, report in /home/dell/go2w_ws/living_labs_gazebo/lobby_demo/output/run_20261210_152341
+[async_slam_toolbox_node-7] Save To File /home/dell/go2w_ws/living_labs_gazebo/lobby_demo/output/run_20261210_152341/lobby_posegraph.posegraph 
+[async_slam_toolbox_node-7] Mapper <- Module
+[async_slam_toolbox_node-7] Mapper <- m_pSequentialScanMatcher
+[async_slam_toolbox_node-7] Mapper <- m_pGraph
+[async_slam_toolbox_node-7] MapperGraph <- Graph; Graph <- m_Edges; Graph <- m_Vertices
+[async_slam_toolbox_node-7] MapperGraph <- m_pMapper; MapperGraph <- m_pLoopScanMatcher; MapperGraph <- m_pTraversal
+[async_slam_toolbox_node-7] Mapper <- m_pMapperSensorManager
+[async_slam_toolbox_node-7] MapperSensorManager <- m_ScanManagers; MapperSensorManager <- m_Scans
+[async_slam_toolbox_node-7] Mapper <- m_Listeners
+[async_slam_toolbox_node-7] **Finished serializing Mapper**
+[async_slam_toolbox_node-7] Save To File
+[async_slam_toolbox_node-7] **Serializing Dataset**
+[async_slam_toolbox_node-7] Dataset <- m_SensorNameLookup
+[async_slam_toolbox_node-7] Dataset <- m_Data
+[async_slam_toolbox_node-7] Dataset <- m_Lasers
+[async_slam_toolbox_node-7] Dataset <- m_pDatasetInfo
+[async_slam_toolbox_node-7] **Finished serializing Dataset**
+[lifecycle_manager-18] [INFO] [1796896802.615375434] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-18] [INFO] [1796896802.615471711] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-18] [INFO] [1796896802.615508590] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[behavior_server-12] [INFO] [1796896802.615385395] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-12] [INFO] [1796896802.615469158] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-12] [INFO] [1796896802.615526041] [behavior_server]: Deactivating
+[behavior_server-12] [INFO] [1796896802.615556314] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[bt_navigator-13] [INFO] [1796896802.615396504] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-13] [INFO] [1796896802.615466638] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-13] [INFO] [1796896802.615526294] [bt_navigator]: Deactivating
+[bt_navigator-13] [INFO] [1796896802.615552673] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[waypoint_follower-14] [INFO] [1796896802.615404529] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-14] [INFO] [1796896802.615468440] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-14] [INFO] [1796896802.615663334] [waypoint_follower]: Deactivating
+[waypoint_follower-14] [INFO] [1796896802.615682882] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[async_slam_toolbox_node-7] [INFO] [1796896802.615404819] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-9] [INFO] [1796896802.615420845] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-9] [INFO] [1796896802.615515284] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-9] [INFO] [1796896802.615581071] [smoother_server]: Deactivating
+[smoother_server-9] [INFO] [1796896802.615611771] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[static_transform_publisher-4] [INFO] [1796896802.615430420] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-19] [INFO] [1796896802.615522923] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-16] [INFO] [1796896802.615522179] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-16] [INFO] [1796896802.615625644] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[planner_server-10] [INFO] [1796896802.615532292] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-10] [INFO] [1796896802.615584755] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-10] [INFO] [1796896802.615636790] [planner_server]: Deactivating
+[planner_server-10] [INFO] [1796896802.615657668] [global_costmap.global_costmap]: Deactivating
+[lobby_coverage-20] Exception in thread Thread-1 (spin):
+[lobby_coverage-20] Traceback (most recent call last):
+[lobby_coverage-20]   File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+[parameter_bridge-3] [INFO] [1796896802.615649256] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1796896802.615688499] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-17] [INFO] [1796896802.615747427] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-17] [INFO] [1796896802.615854069] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[controller_server-8] [INFO] [1796896802.615807804] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-8] [INFO] [1796896802.615862132] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-8] [INFO] [1796896802.615911389] [controller_server]: Deactivating
+[controller_server-8] [INFO] [1796896802.615933220] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796896802.615953793] [local_costmap.local_costmap]: Deactivating
+[opennav_docking-17] [INFO] [1796896802.615908141] [docking_server]: Deactivating docking_server
+[route_server-11] [INFO] [1796896802.616004368] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[route_server-11] [INFO] [1796896802.616075119] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[route_server-11] [INFO] [1796896802.616127755] [route_server]: Deactivating
+[route_server-11] [INFO] [1796896802.616147372] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[collision_monitor-16] [INFO] [1796896802.616099242] [collision_monitor]: Deactivating
+[collision_monitor-16] [INFO] [1796896802.616128686] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-15] [INFO] [1796896802.616438968] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-15] [INFO] [1796896802.616518678] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-15] [INFO] [1796896802.616572927] [velocity_smoother]: Deactivating
+[velocity_smoother-15] [INFO] [1796896802.616595260] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[lobby_coverage-20]     self.run()
+[lobby_coverage-20]   File "/usr/lib/python3.12/threading.py", line 1010, in run
+[lobby_coverage-20]     self._target(*self._args, **self._kwargs)
+[lobby_coverage-20]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 367, in spin
+[lobby_coverage-20]     self._spin_once_impl()
+[lobby_coverage-20]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 999, in _spin_once_impl
+[lobby_coverage-20]     handler, entity, node = self.wait_for_ready_callbacks(
+[lobby_coverage-20]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[lobby_coverage-20]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[lobby_coverage-20]     return next(self._cb_iter)
+[lobby_coverage-20]            ^^^^^^^^^^^^^^^^^^^
+[lobby_coverage-20]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 765, in _wait_for_ready_callbacks
+[lobby_coverage-20]     wait_set = _rclpy.WaitSet(
+[lobby_coverage-20]                ^^^^^^^^^^^^^^^
+[lobby_coverage-20] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[async_slam_toolbox_node-7] Unregistering sensor: Custom Described Lidar
+[opennav_docking-17] [INFO] [1796896802.623412735] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[waypoint_follower-14] [INFO] [1796896802.625889448] [waypoint_follower]: Cleaning up
+[smoother_server-9] [INFO] [1796896802.625890381] [smoother_server]: Cleaning up
+[bt_navigator-13] [INFO] [1796896802.625898216] [bt_navigator]: Cleaning up
+[route_server-11] [INFO] [1796896802.626412156] [route_server]: Cleaning up
+[collision_monitor-16] [INFO] [1796896802.626812473] [collision_monitor]: Cleaning up
+[collision_monitor-16] [INFO] [1796896802.626847192] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[collision_monitor-16] [INFO] [1796896802.626860114] [collision_monitor]: [scan]: Destroying Scan
+[velocity_smoother-15] [INFO] [1796896802.626874008] [velocity_smoother]: Cleaning up
+[velocity_smoother-15] [INFO] [1796896802.626908436] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[behavior_server-12] [INFO] [1796896802.627195812] [behavior_server]: Cleaning up
+[behavior_server-12] [INFO] [1796896802.628286332] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[collision_monitor-16] [INFO] [1796896802.628709244] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[smoother_server-9] [INFO] [1796896802.630305087] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[velocity_smoother-15] [INFO] [1796896802.632709154] [velocity_smoother]: Destroying
+[opennav_docking-17] [INFO] [1796896802.634299331] [docking_server]: Cleaning up docking_server
+[waypoint_follower-14] [INFO] [1796896802.634428165] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[smoother_server-9] [INFO] [1796896802.635020101] [smoother_server]: Destroying
+[collision_monitor-16] [INFO] [1796896802.642577767] [collision_monitor]: Destroying
+[opennav_docking-17] [INFO] [1796896802.646368914] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[route_server-11] [INFO] [1796896802.648460942] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[waypoint_follower-14] [INFO] [1796896802.648967199] [waypoint_follower]: Destroying
+[opennav_docking-17] [INFO] [1796896802.653821472] [docking_server]: Destroying
+[route_server-11] [INFO] [1796896802.655548236] [route_server]: Destroying
+[behavior_server-12] [INFO] [1796896802.657375213] [behavior_server]: Destroying
+[controller_server-8] [INFO] [1796896802.662800470] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[scan_from_cloud-6] Traceback (most recent call last):
+[scan_from_cloud-6]   File "/home/dell/go2w_ws/living_labs_gazebo/lobby_demo/scan_from_cloud.py", line 74, in <module>
+[scan_from_cloud-6]     main()
+[scan_from_cloud-6]   File "/home/dell/go2w_ws/living_labs_gazebo/lobby_demo/scan_from_cloud.py", line 68, in main
+[scan_from_cloud-6]     rclpy.spin(node)
+[scan_from_cloud-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[scan_from_cloud-6]     executor.spin_once()
+[scan_from_cloud-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[scan_from_cloud-6]     self._spin_once_impl(timeout_sec)
+[scan_from_cloud-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[scan_from_cloud-6]     handler, entity, node = self.wait_for_ready_callbacks(
+[scan_from_cloud-6]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[scan_from_cloud-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[scan_from_cloud-6]     return next(self._cb_iter)
+[scan_from_cloud-6]            ^^^^^^^^^^^^^^^^^^^
+[scan_from_cloud-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[scan_from_cloud-6]     raise ExternalShutdownException()
+[scan_from_cloud-6] rclpy.executors.ExternalShutdownException
+[controller_server-8] [INFO] [1796896802.673116408] [controller_server]: Cleaning up
+[controller_server-8] [INFO] [1796896802.673153141] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796896802.673210308] [local_costmap.local_costmap]: Cleaning up
+[controller_server-8] [INFO] [1796896802.686770202] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-8] [INFO] [1796896802.688884949] [local_costmap.local_costmap]: Destroying
+[controller_server-8] [INFO] [1796896802.694130901] [controller_server]: Destroying
+[bt_navigator-13] [INFO] [1796896802.696357736] [bt_navigator]: Completed Cleaning up
+[bt_navigator-13] [INFO] [1796896802.696395903] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-13] [INFO] [1796896802.700504643] [bt_navigator]: Destroying
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 18570]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 18568]
+[INFO] [static_transform_publisher-4]: process has finished cleanly [pid 18569]
+[lifecycle_manager-18] [INFO] [1796896802.741187992] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[INFO] [smoother_server-9]: process has finished cleanly [pid 18830]
+[INFO] [velocity_smoother-15]: process has finished cleanly [pid 18836]
+[INFO] [collision_monitor-16]: process has finished cleanly [pid 18837]
+[INFO] [opennav_docking-17]: process has finished cleanly [pid 18838]
+[INFO] [waypoint_follower-14]: process has finished cleanly [pid 18835]
+[INFO] [behavior_server-12]: process has finished cleanly [pid 18833]
+[INFO] [route_server-11]: process has finished cleanly [pid 18832]
+[INFO] [async_slam_toolbox_node-7]: process has finished cleanly [pid 18767]
+[INFO] [controller_server-8]: process has finished cleanly [pid 18829]
+[INFO] [bt_navigator-13]: process has finished cleanly [pid 18834]
+[ERROR] [scan_from_cloud-6]: process has died [pid 18571, exit code 1, cmd 'python3 /home/dell/go2w_ws/living_labs_gazebo/lobby_demo/scan_from_cloud.py --ros-args -p use_sim_time:=true'].
+[INFO] [lifecycle_manager-18]: process has finished cleanly [pid 18839]
+[INFO] [gz_server-1]: process has finished cleanly [pid 18566]
+[INFO] [rviz2-19]: process has finished cleanly [pid 18840]
+[INFO] [lobby_coverage-20]: process has finished cleanly [pid 19105]
+[INFO] [gz_gui-2]: process has finished cleanly [pid 18567]
+[planner_server-10] [INFO] [1796896803.481395423] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796896803.481450358] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-10] [INFO] [1796896803.491695399] [planner_server]: Cleaning up
+[planner_server-10] [INFO] [1796896803.500118941] [global_costmap.global_costmap]: Cleaning up
+[planner_server-10] [INFO] [1796896803.508198424] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796896803.508287386] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796896803.523694534] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-10] [INFO] [1796896803.533337544] [global_costmap.global_costmap]: Destroying
+[planner_server-10] [INFO] [1796896803.549827811] [planner_server]: Destroying
+[INFO] [planner_server-10]: process has finished cleanly [pid 18831]
